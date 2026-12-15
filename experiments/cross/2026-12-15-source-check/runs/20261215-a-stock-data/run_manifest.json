@@ -1,0 +1,499 @@
+{
+ "run_id": "20261215-a-stock-data",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "a-stock-data",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-15 Asia/Shanghai",
+ "reference": "simonlin1212/a-stock-data SKILL.md blob b80f0186e890137ab3fd7e73fa9d4455d28ab272",
+ "requests": {
+  "hs300": {
+   "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20261116&endDate=20261215",
+   "body": null
+  },
+  "lpr": {
+   "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPTA_WEB_RATE&columns=TRADE_DATE%2CLPR1Y%2CLPR5Y&sortColumns=TRADE_DATE&sortTypes=-1&pageNumber=1&pageSize=18&source=WEB&client=WEB",
+   "body": null
+  },
+  "base": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=&code=1",
+   "body": null
+  },
+  "groups": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=fc982599aa684be7969d7b90b1bd0e84&code=1",
+   "body": null
+  },
+  "invest": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=c3079d221d2943888b87d47c28abf64e&code=1",
+   "body": null
+  },
+  "invest0_ids": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=5129067b149d4ddfbec1ffc478d35bfb&dt=&name=",
+   "body": null
+  },
+  "invest1_ids": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=aac38c7aa152478ebea254ac412aa0a1&dt=&name=",
+   "body": null
+  },
+  "invest2_ids": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=9002859582574437a91914e0fd50166b&dt=&name=",
+   "body": null
+  },
+  "service": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=f58d0d6448f644ba9ed295b2681e393e&code=1",
+   "body": null
+  },
+  "service0_ids": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=2eb7c0ebd79a4225887d5ea68c7aed4c&dt=&name=",
+   "body": null
+  },
+  "estate": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=a7d36f218969426daaeeddd1c6c5823a&code=1",
+   "body": null
+  },
+  "trade": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=73f0f0fafb31475ab48a309cc25dedd9&code=1",
+   "body": null
+  },
+  "trade0_ids": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=7e11b47c828d4e4e925f1c5a98305558&dt=&name=",
+   "body": null
+  },
+  "trade1_ids": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=aea8dbdf934e4b6ea154e679c8d4a0e9&dt=&name=",
+   "body": null
+  },
+  "price": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=3c9c459384c74f578f3541b2198aac70&code=1",
+   "body": null
+  },
+  "estate0_ids": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=9206137ccf03460daa74b7799e0f3c31&dt=&name=",
+   "body": null
+  },
+  "estate6_ids": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=0ae633cdb85f4a8397650831b2b27e50&dt=&name=",
+   "body": null
+  },
+  "cpi": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=5b434e4d5e634a39b27a95f8251e9aae&code=1",
+   "body": null
+  },
+  "mom": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=7318f3bae40b4b4badbf519bcd2c79c9&code=1",
+   "body": null
+  },
+  "ppi": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=55de73673b3d440585cff051fb2e8694&code=1",
+   "body": null
+  },
+  "cpi0_ids": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=5c7452825c7c4dcba391db5ca7f335c5&dt=&name=",
+   "body": null
+  },
+  "mom0_ids": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=b4fad2cf9e0e4af7815b7e9e2e95c5c7&dt=&name=",
+   "body": null
+  },
+  "ppi6_ids": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=677cfbb4f06941af8c1761c4804e58cf&dt=&name=",
+   "body": null
+  },
+  "service0_values": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+   "body": {
+    "cid": "2eb7c0ebd79a4225887d5ea68c7aed4c",
+    "indicatorIds": [
+     "3fc5439f03ec46a5a76e8032036e8c17",
+     "6efd45f6154649adb4f0176f016d3a36"
+    ],
+    "daCatalogId": "",
+    "showType": "1",
+    "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+    "das": [
+     {
+      "text": "全国",
+      "value": "000000000000"
+     }
+    ],
+    "dts": [
+     "202501MM-202611MM"
+    ]
+   }
+  },
+  "invest2_values": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+   "body": {
+    "cid": "9002859582574437a91914e0fd50166b",
+    "indicatorIds": [
+     "d17718248ba14e2ba7b34d39623001ea"
+    ],
+    "daCatalogId": "",
+    "showType": "1",
+    "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+    "das": [
+     {
+      "text": "全国",
+      "value": "000000000000"
+     }
+    ],
+    "dts": [
+     "202501MM-202611MM"
+    ]
+   }
+  },
+  "estate0_values": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+   "body": {
+    "cid": "9206137ccf03460daa74b7799e0f3c31",
+    "indicatorIds": [
+     "205e08cba8c2409980db58c98da91b6f"
+    ],
+    "daCatalogId": "",
+    "showType": "1",
+    "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+    "das": [
+     {
+      "text": "全国",
+      "value": "000000000000"
+     }
+    ],
+    "dts": [
+     "202501MM-202611MM"
+    ]
+   }
+  },
+  "estate6_values": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+   "body": {
+    "cid": "0ae633cdb85f4a8397650831b2b27e50",
+    "indicatorIds": [
+     "50a37fbef1d04be68f15d82b711783bf"
+    ],
+    "daCatalogId": "",
+    "showType": "1",
+    "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+    "das": [
+     {
+      "text": "全国",
+      "value": "000000000000"
+     }
+    ],
+    "dts": [
+     "202501MM-202611MM"
+    ]
+   }
+  },
+  "trade0_values": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+   "body": {
+    "cid": "7e11b47c828d4e4e925f1c5a98305558",
+    "indicatorIds": [
+     "788f44b0f310403fbd308b77d6f83890",
+     "cc1ac699bc4f4cd7aa5c2b7a1e643259"
+    ],
+    "daCatalogId": "",
+    "showType": "1",
+    "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+    "das": [
+     {
+      "text": "全国",
+      "value": "000000000000"
+     }
+    ],
+    "dts": [
+     "202501MM-202611MM"
+    ]
+   }
+  },
+  "cpi0_values": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+   "body": {
+    "cid": "5c7452825c7c4dcba391db5ca7f335c5",
+    "indicatorIds": [
+     "53180dfb9c14411ba4b762307c85920c",
+     "71be3d43d2fb44188199840272463ae0"
+    ],
+    "daCatalogId": "",
+    "showType": "1",
+    "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+    "das": [
+     {
+      "text": "全国",
+      "value": "000000000000"
+     }
+    ],
+    "dts": [
+     "202501MM-202611MM"
+    ]
+   }
+  },
+  "mom0_values": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+   "body": {
+    "cid": "b4fad2cf9e0e4af7815b7e9e2e95c5c7",
+    "indicatorIds": [
+     "f3904a1f5a384d54a3944ec6e2df3d1c",
+     "fd305ca8db6244aeb0ada038de465eb8"
+    ],
+    "daCatalogId": "",
+    "showType": "1",
+    "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+    "das": [
+     {
+      "text": "全国",
+      "value": "000000000000"
+     }
+    ],
+    "dts": [
+     "202501MM-202611MM"
+    ]
+   }
+  },
+  "ppi6_values": {
+   "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+   "body": {
+    "cid": "677cfbb4f06941af8c1761c4804e58cf",
+    "indicatorIds": [
+     "e64079bae9064aebad1c4c5fe0c8a6ef"
+    ],
+    "daCatalogId": "",
+    "showType": "1",
+    "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+    "das": [
+     {
+      "text": "全国",
+      "value": "000000000000"
+     }
+    ],
+    "dts": [
+     "202501MM-202611MM"
+    ]
+   }
+  }
+ },
+ "official_releases": [
+  {
+   "month": "202611",
+   "indicator": "服务业生产指数当月同比增速 (%)",
+   "pct": "4.3",
+   "published": "2026-12-15",
+   "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966094.html"
+  },
+  {
+   "month": "202611",
+   "indicator": "制造业固定资产投资额累计增长 (%)",
+   "pct": "-3.7",
+   "published": "2026-12-15",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html"
+  },
+  {
+   "month": "202611",
+   "indicator": "房地产投资_累计增长 (%)",
+   "pct": "-22.1",
+   "published": "2026-12-15",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html"
+  },
+  {
+   "month": "202611",
+   "indicator": "新建商品房销售面积累计增长 (%)",
+   "pct": "-14.6",
+   "published": "2026-12-15",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html"
+  }
+ ],
+ "inputs": [
+  "../20261215-chinabond/raw/curve.json"
+ ],
+ "history": [
+  "统计局部分 11 月为空，按公开发布补录 4 条，未覆盖原响应。"
+ ],
+ "limits": [
+  "无窄口径基建、AA 企业债、AA+ 中票或全历史首发值",
+  "中证 peg 仅保留原字段",
+  "LPR 仅近期 18 条"
+ ],
+ "raw": [
+  {
+   "path": "raw/base.json",
+   "sha256": "f084953f679008b0c564710a9106823748290884c5a0a14160932849ab7c86b0",
+   "bytes": 463
+  },
+  {
+   "path": "raw/cpi.json",
+   "sha256": "d91a957698665b84aeddeb323e54d052015d609280f3a859d2f388f74f1f2660",
+   "bytes": 13208
+  },
+  {
+   "path": "raw/cpi0_ids.json",
+   "sha256": "1162d607e35edcc8ed6d63ec372244208b3e27b4951eacdf3d886b81b153a37b",
+   "bytes": 13772
+  },
+  {
+   "path": "raw/cpi0_values.json",
+   "sha256": "2d3630e4498cc9cf9f8dd7835ae6987e19eafff071611d20c87e055463314f8e",
+   "bytes": 14999
+  },
+  {
+   "path": "raw/estate.json",
+   "sha256": "b9ebf3a1b238c6025b3d9289849997330176d464614816b5d9838f44a94ad10c",
+   "bytes": 8346
+  },
+  {
+   "path": "raw/estate0_ids.json",
+   "sha256": "ebb245a9f412f6b542d390a63af95ad03730d8c7893dabe29d4a8663cdb11155",
+   "bytes": 8633
+  },
+  {
+   "path": "raw/estate0_values.json",
+   "sha256": "99e8e3d4ddf147a0cea0697aeac668db57af11c2cdd6e82f8cbf4737b218ec93",
+   "bytes": 14697
+  },
+  {
+   "path": "raw/estate6_ids.json",
+   "sha256": "66c3c2d56e3fb6ce565e632cd3603cbe92d07206e49dd75c5f681153162eeea8",
+   "bytes": 2590
+  },
+  {
+   "path": "raw/estate6_values.json",
+   "sha256": "3b31c147781fbb2d8b7c74164209e349743de93790f9d33f14bf9c2187d0dbc8",
+   "bytes": 14757
+  },
+  {
+   "path": "raw/groups.json",
+   "sha256": "0b6f8a667c2c756c4b7cfe2b4b852106388f9dbc068335ab67d7b5668a74304f",
+   "bytes": 6228
+  },
+  {
+   "path": "raw/hs300.json",
+   "sha256": "67586f45891c2bf97e379bdb2a22b89075b22a83655655cf644c161d2236a57f",
+   "bytes": 7466
+  },
+  {
+   "path": "raw/invest.json",
+   "sha256": "7a311a1fe7ed4f448f5a64ed7e92d3d3542f951b7bea8e3a8eb28b167cb90da9",
+   "bytes": 6055
+  },
+  {
+   "path": "raw/invest0_ids.json",
+   "sha256": "130b4cc2cb5bef84a57118468765955b76194afbe08722b4ab047cb9aee8f6ca",
+   "bytes": 6079
+  },
+  {
+   "path": "raw/invest1_ids.json",
+   "sha256": "2a80f4519c3f466f1fbc1f784b6346a3439753ddaef0ccbd89f03858d1183a53",
+   "bytes": 8855
+  },
+  {
+   "path": "raw/invest2_ids.json",
+   "sha256": "9df1f94d2d0e67da69163d2da677bc763e421dccfde816b926231eeb958a4696",
+   "bytes": 98516
+  },
+  {
+   "path": "raw/invest2_values.json",
+   "sha256": "5c038c41b02660fdd9a41a0c5c914e2f03ad7ee51aa28548d594961b8971b743",
+   "bytes": 15286
+  },
+  {
+   "path": "raw/lpr.json",
+   "sha256": "f00475e17f9656c9202918b2c99e6bc32b573821fb7f3de67587da66a938e9ad",
+   "bytes": 1191
+  },
+  {
+   "path": "raw/mom.json",
+   "sha256": "d532c6306d78b98df5c87da6358b52721c4a1a4f05ca532a136ee09680a15014",
+   "bytes": 12950
+  },
+  {
+   "path": "raw/mom0_ids.json",
+   "sha256": "800cd5432ad38c4ad9b892dacfcc504a3b80d9c3926587a42ee85b3c2f5bbc6f",
+   "bytes": 13408
+  },
+  {
+   "path": "raw/mom0_values.json",
+   "sha256": "222de9c4cb665ce33cad3af75b324e18e0b8145f18415cb546e40ec8d8f8a260",
+   "bytes": 13692
+  },
+  {
+   "path": "raw/ppi.json",
+   "sha256": "b967aa1789d1131f9ffa699b381e60e9421283f9d1ac7c220694db56d3694f2e",
+   "bytes": 8498
+  },
+  {
+   "path": "raw/ppi6_ids.json",
+   "sha256": "016b7d460e5b4e1482d26f9f069082c1151aae02b26ea3060e5d4644950ba442",
+   "bytes": 4841
+  },
+  {
+   "path": "raw/ppi6_values.json",
+   "sha256": "13073678888fbad637a9ec6a093c473ef488b4d346840fc8fbb327738e1502c8",
+   "bytes": 13554
+  },
+  {
+   "path": "raw/price.json",
+   "sha256": "c5c62c7080e916703bb33bcb0065628de5fbcf3f9310b7492da0820962fda107",
+   "bytes": 11031
+  },
+  {
+   "path": "raw/service.json",
+   "sha256": "f31f0b2464dda128679f75066a3ddc19692bb8e604b23d185a6e7cbeb2d4bf0b",
+   "bytes": 1158
+  },
+  {
+   "path": "raw/service0_ids.json",
+   "sha256": "fae88d9e530d39e79a44484eadb6aeca31866b27206dec867940fef6a1edcc97",
+   "bytes": 3741
+  },
+  {
+   "path": "raw/service0_values.json",
+   "sha256": "aaca60870b02899e62c2e53de0bd8f7d4a0b7373474424709d83d548a5486853",
+   "bytes": 26998
+  },
+  {
+   "path": "raw/trade.json",
+   "sha256": "2f19a48766cfa1d22c2bbb761bdda9457dd366f3e74376d7861a1621a68ad565",
+   "bytes": 1334
+  },
+  {
+   "path": "raw/trade0_ids.json",
+   "sha256": "1b9a5e9178c93361c4fc06b890cd07ee4bfed21427052bc0bce048983d1282e6",
+   "bytes": 17459
+  },
+  {
+   "path": "raw/trade0_values.json",
+   "sha256": "7486a2361512b013dfcc5120f391ac8136d77b6371b7f14f703675c12a3dc084",
+   "bytes": 27500
+  },
+  {
+   "path": "raw/trade1_ids.json",
+   "sha256": "caa9e23c24e1337695cb73d9dded85102f2debff642d9261a4bda376d2b13cd7",
+   "bytes": 29646
+  }
+ ],
+ "outputs": [
+  {
+   "path": "release.csv",
+   "sha256": "83b7e34271f965a9ab365e34a9aa99731af3b7b75616965eadd0680e1fac308c",
+   "bytes": 550
+  },
+  {
+   "path": "requests.json",
+   "sha256": "9cc82ec2cf4b567f1cd4f13c188215a09f0cb43e8434fa831899810dcefcf9e0",
+   "bytes": 8606
+  },
+  {
+   "path": "../../reports/月度补充-a-stock-data.csv",
+   "sha256": "446f8a35be0e904f6ec5d98f2a616b4c638a28a24e8ac2aee3679e4ee805bcb3",
+   "bytes": 19506
+  },
+  {
+   "path": "../../reports/日度补充-a-stock-data.csv",
+   "sha256": "fd29fe002e7aa47175dfb6e4fa354b3390ce214f9a8641f8321cc4d5fa269187",
+   "bytes": 650
+  },
+  {
+   "path": "../../reports/能力验证-a-stock-data.md",
+   "sha256": "deb7f8a8d794ac02c8d7d63b2faa62e80547419beff003f511edb6c21e9ad197",
+   "bytes": 2945
+  }
+ ]
+}

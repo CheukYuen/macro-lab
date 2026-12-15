@@ -1,0 +1,266 @@
+{
+  "hs300": {
+    "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20261116&endDate=20261215",
+    "body": null
+  },
+  "lpr": {
+    "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPTA_WEB_RATE&columns=TRADE_DATE%2CLPR1Y%2CLPR5Y&sortColumns=TRADE_DATE&sortTypes=-1&pageNumber=1&pageSize=18&source=WEB&client=WEB",
+    "body": null
+  },
+  "base": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=&code=1",
+    "body": null
+  },
+  "groups": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=fc982599aa684be7969d7b90b1bd0e84&code=1",
+    "body": null
+  },
+  "invest": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=c3079d221d2943888b87d47c28abf64e&code=1",
+    "body": null
+  },
+  "invest0_ids": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=5129067b149d4ddfbec1ffc478d35bfb&dt=&name=",
+    "body": null
+  },
+  "invest1_ids": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=aac38c7aa152478ebea254ac412aa0a1&dt=&name=",
+    "body": null
+  },
+  "invest2_ids": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=9002859582574437a91914e0fd50166b&dt=&name=",
+    "body": null
+  },
+  "service": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=f58d0d6448f644ba9ed295b2681e393e&code=1",
+    "body": null
+  },
+  "service0_ids": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=2eb7c0ebd79a4225887d5ea68c7aed4c&dt=&name=",
+    "body": null
+  },
+  "estate": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=a7d36f218969426daaeeddd1c6c5823a&code=1",
+    "body": null
+  },
+  "trade": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=73f0f0fafb31475ab48a309cc25dedd9&code=1",
+    "body": null
+  },
+  "trade0_ids": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=7e11b47c828d4e4e925f1c5a98305558&dt=&name=",
+    "body": null
+  },
+  "trade1_ids": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=aea8dbdf934e4b6ea154e679c8d4a0e9&dt=&name=",
+    "body": null
+  },
+  "price": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=3c9c459384c74f578f3541b2198aac70&code=1",
+    "body": null
+  },
+  "estate0_ids": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=9206137ccf03460daa74b7799e0f3c31&dt=&name=",
+    "body": null
+  },
+  "estate6_ids": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=0ae633cdb85f4a8397650831b2b27e50&dt=&name=",
+    "body": null
+  },
+  "cpi": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=5b434e4d5e634a39b27a95f8251e9aae&code=1",
+    "body": null
+  },
+  "mom": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=7318f3bae40b4b4badbf519bcd2c79c9&code=1",
+    "body": null
+  },
+  "ppi": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=55de73673b3d440585cff051fb2e8694&code=1",
+    "body": null
+  },
+  "cpi0_ids": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=5c7452825c7c4dcba391db5ca7f335c5&dt=&name=",
+    "body": null
+  },
+  "mom0_ids": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=b4fad2cf9e0e4af7815b7e9e2e95c5c7&dt=&name=",
+    "body": null
+  },
+  "ppi6_ids": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=677cfbb4f06941af8c1761c4804e58cf&dt=&name=",
+    "body": null
+  },
+  "service0_values": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "2eb7c0ebd79a4225887d5ea68c7aed4c",
+      "indicatorIds": [
+        "3fc5439f03ec46a5a76e8032036e8c17",
+        "6efd45f6154649adb4f0176f016d3a36"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202501MM-202611MM"
+      ]
+    }
+  },
+  "invest2_values": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "9002859582574437a91914e0fd50166b",
+      "indicatorIds": [
+        "d17718248ba14e2ba7b34d39623001ea"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202501MM-202611MM"
+      ]
+    }
+  },
+  "estate0_values": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "9206137ccf03460daa74b7799e0f3c31",
+      "indicatorIds": [
+        "205e08cba8c2409980db58c98da91b6f"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202501MM-202611MM"
+      ]
+    }
+  },
+  "estate6_values": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "0ae633cdb85f4a8397650831b2b27e50",
+      "indicatorIds": [
+        "50a37fbef1d04be68f15d82b711783bf"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202501MM-202611MM"
+      ]
+    }
+  },
+  "trade0_values": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "7e11b47c828d4e4e925f1c5a98305558",
+      "indicatorIds": [
+        "788f44b0f310403fbd308b77d6f83890",
+        "cc1ac699bc4f4cd7aa5c2b7a1e643259"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202501MM-202611MM"
+      ]
+    }
+  },
+  "cpi0_values": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "5c7452825c7c4dcba391db5ca7f335c5",
+      "indicatorIds": [
+        "53180dfb9c14411ba4b762307c85920c",
+        "71be3d43d2fb44188199840272463ae0"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202501MM-202611MM"
+      ]
+    }
+  },
+  "mom0_values": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "b4fad2cf9e0e4af7815b7e9e2e95c5c7",
+      "indicatorIds": [
+        "f3904a1f5a384d54a3944ec6e2df3d1c",
+        "fd305ca8db6244aeb0ada038de465eb8"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202501MM-202611MM"
+      ]
+    }
+  },
+  "ppi6_values": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "677cfbb4f06941af8c1761c4804e58cf",
+      "indicatorIds": [
+        "e64079bae9064aebad1c4c5fe0c8a6ef"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202501MM-202611MM"
+      ]
+    }
+  }
+}
