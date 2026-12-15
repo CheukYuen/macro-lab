@@ -43,7 +43,13 @@
 ## 进展记录（2026-10-22）：宏观指标体系评估与重构初稿
 
 - 已对 `docs/imports/landing-zone-macro/01-宏观指标体系.md` 做系统评估（实测停更/空值、名实不符、统计断点、中国宏观机制漏项、时点与变换缺陷），并面向「判断经济周期 + 大类资产配置」整理了六模块重构初稿，写入 **`docs/cn-macro-indicators.md`**。
-- 下一步由用户结合 Codex + Claude 对 `docs/cn-macro-indicators.md`（特别是文末第 6 节的 6 个焦点问题）做交叉审阅与完善。
+- 下一步由用户结合 Codex + Claude 对 `docs/cn-macro-indicators.md`（见文末第 6 节，目前剩 5 个焦点问题）做交叉审阅与完善。
+
+## 用户已定（2026-12-15）：中国线研究范围
+
+- 核心指标体系及当前数据建设不纳入机构一致预期。取消预测序列检索、发布前预测快照和预期差计算，也无需构造替代预测。
+- 保留实际公布值的首发时间、初值与修订记录，用于历史回测。市场估值、风险溢价和调查指标中的企业经营预期仍按各自口径处理。
+- [数据源复测](experiments/cross/2026-12-15-source-check/README.md) 中的预测查询仅保留作历史记录。
 
 ## 下一步：中国线第一次讨论
 
@@ -68,3 +74,9 @@
 - 宿主与角色：是否沿用 invest-lab 的 `.codex` 结构（Codex 子会话）；本仓库暂无 `.codex/`。
 - 给 invest-lab 的交接口径：等结论成熟后再定。
 - 两份设计稿：不作为基线，讨论时逐条对照引用。
+
+## 2026-12-15 公共数据接口与 GitHub 同步
+
+- 用户确认将 [a-stock-data](https://github.com/simonlin1212/a-stock-data) 作为接口技术参考，逐步接入实测通过的功能。上游以 Git 子模块保存在 `references/a-stock-data`，跟踪 main。新克隆后执行 `git submodule update --init references/a-stock-data`。
+- GitHub Dependabot 配置为每周一北京时间 09:00 检查子模块更新。更新通过 PR 审阅。接收上游版本后，按变更复测对应接口，再调整本地模块。上游代码不自动执行。既有实验保留原始版本记录。
+- 首批接入[统计局月度接口](docs/data-ids/a-stock-data.md)，用 `uv run python -m unittest discover -s tests` 回放 8 组请求。其余接口见[补充实验](experiments/cross/2026-12-15-source-check/reports/能力验证-a-stock-data.md)。

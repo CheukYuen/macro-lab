@@ -1,0 +1,4 @@
+[submodule "references/a-stock-data"]
+	path = references/a-stock-data
+	url = https://github.com/simonlin1212/a-stock-data.git
+	branch = main
