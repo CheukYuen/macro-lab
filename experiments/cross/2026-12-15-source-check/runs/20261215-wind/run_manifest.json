@@ -1,0 +1,96 @@
+{
+ "run_id": "20261215-wind",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "wind",
+ "information_cutoff": "2026-12-15 Asia/Shanghai",
+ "status": "DONE_WITH_LIMITS",
+ "requests": [
+  {
+   "query_key": "alternate",
+   "script": "run.py",
+   "observation": 3,
+   "request_id": "d25f25bcb13a7634be988b9e10356f1c",
+   "summary": "受限指标已剔除：无权限：【中债国债到期收益率:10年(S0059749)、中债国债到期收益率:3年(S0059746)、中债国债到期收益率:2年(S0059745)、中债国债到期收益率:2年(M1000159)、中债国债到期收益率:3年(M1000160)、中债国债到期收益率:10年(M1000166)】，当前账号无这些指标的数据权限，请联系客服：400-820-9463 开通后再查询，或改用其他有权限的同类指标"
+  },
+  {
+   "query_key": "forecast",
+   "script": "run.py",
+   "observation": 3,
+   "request_id": "2c7b98095e6ec0646da0015dcb453217",
+   "summary": "单次最多提取10个指标数据，请按主题或地区拆分，并针对未覆盖范围继续调用"
+  },
+  {
+   "query_key": "invest",
+   "script": "run.py",
+   "observation": 3,
+   "request_id": "c52ae425e0f03b246b93e816de1305c5",
+   "summary": null
+  },
+  {
+   "query_key": "narrow",
+   "script": "run.py",
+   "observation": 3,
+   "request_id": "5dc616d60a1d31a735e062bfd9c7f387",
+   "summary": "单次最多提取10个指标数据，请按主题或地区拆分，并针对未覆盖范围继续调用"
+  },
+  {
+   "query_key": "pmi",
+   "script": "run.py",
+   "observation": 3,
+   "request_id": "c516a0fedfc475e6fd20509ddd66adae",
+   "summary": null
+  },
+  {
+   "query_key": "rates",
+   "script": "run.py",
+   "observation": 3,
+   "request_id": "a14752b77b3f2c9aea4ceb0ea5aac6d0",
+   "summary": "受限指标已剔除：无权限：【中债国债到期收益率:10年(S0059749)、中债国债到期收益率:3年(S0059746)、中债国债到期收益率:2年(S0059745)】，当前账号无这些指标的数据权限，请联系客服：400-820-9463 开通后再查询，或改用其他有权限的同类指标；单次最多提取10个指标数据，请按主题或地区拆分，并针对未覆盖范围继续调用"
+  }
+ ],
+ "history": [
+  "先查 rates/invest/forecast，补查 narrow/pmi/alternate。CLI 自动更新产生的仓库改动已还原。"
+ ],
+ "limits": [
+  "中债权限不足，未匹配窄口径基建与 PMI 一致预测，未验证历史预测快照"
+ ],
+ "raw": [
+  {
+   "path": "raw/alternate.json",
+   "sha256": "371140c1bcc9b538a8fe8e955b9bf5d9a0bfefa94775a3e30d779cdfc1a44828",
+   "bytes": 1144
+  },
+  {
+   "path": "raw/forecast.json",
+   "sha256": "bd31a24ece92eca3ae65e1f8c944ba33ce92a4a14d09eaa6e1b0de0e5febd6c9",
+   "bytes": 8321
+  },
+  {
+   "path": "raw/invest.json",
+   "sha256": "8a4b02a0861cb90ef33b55ae14a5eb2ce45938ed81a052710ec62bf181048a88",
+   "bytes": 1546
+  },
+  {
+   "path": "raw/narrow.json",
+   "sha256": "af1a9f03a3b8a5a06234a3594c774adf1f5f7cb4ddb17e66e6c3fada2a808f37",
+   "bytes": 10947
+  },
+  {
+   "path": "raw/pmi.json",
+   "sha256": "d84bfeb14a32e469ee756a5a3402817e6feb530f1853e233a256b5c93f1e64d1",
+   "bytes": 3239
+  },
+  {
+   "path": "raw/rates.json",
+   "sha256": "db387d57cef4c371ee13c17ca16aca22263ff7a34e1305f3339492e445b7bbf3",
+   "bytes": 14400
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/能力验证-wind.md",
+   "sha256": "0569c837c037764537046a6320182aea0d9009192d44e5582855f1193aaf2b8d",
+   "bytes": 1357
+  }
+ ]
+}

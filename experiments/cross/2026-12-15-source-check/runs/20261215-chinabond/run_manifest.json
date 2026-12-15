@@ -1,0 +1,34 @@
+{
+ "run_id": "20261215-chinabond",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "chinabond",
+ "information_cutoff": "2026-12-15 Asia/Shanghai",
+ "status": "DONE_WITH_LIMITS",
+ "requests": [
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2026-12-01&endDate=2026-12-15&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-czb-web/czb/moreInfo?locale=cn_ZH&nameType=1"
+ ],
+ "history": [],
+ "limits": [
+  "2 年期仅验当日，两位小数"
+ ],
+ "raw": [
+  {
+   "path": "raw/curve.json",
+   "sha256": "b819271c9672fe097c5375d4a3cf2dbd68f497f27a96fea746d41db3023de553",
+   "bytes": 21991
+  },
+  {
+   "path": "raw/mof.json",
+   "sha256": "0cec8ba2fafb856a4022f101b6efa48be26bb44c6a82676d54aa2efd3b4f348d",
+   "bytes": 31046
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/能力验证-chinabond.md",
+   "sha256": "c8e694588bd31ef1955ff1c98607e465e647a8e5f90537f16ccf9da43fb09e1b",
+   "bytes": 795
+  }
+ ]
+}

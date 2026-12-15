@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "requestId": "d25f25bcb13a7634be988b9e10356f1c"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"summary\":\"受限指标已剔除：无权限：【中债国债到期收益率:10年(S0059749)、中债国债到期收益率:3年(S0059746)、中债国债到期收益率:2年(S0059745)、中债国债到期收益率:2年(M1000159)、中债国债到期收益率:3年(M1000160)、中债国债到期收益率:10年(M1000166)】，当前账号无这些指标的数据权限，请联系客服：400-820-9463 开通后再查询，或改用其他有权限的同类指标\",\"metrics\":[{\"meta\":{\"code\":\"M1002716\",\"name\":\"中国:国债远期收益率:10年\",\"unit\":\"%\",\"source\":\"中国货币网\",\"updateDate\":\"20261215\",\"beginDate\":\"20080701\",\"endDate\":\"20261215\",\"freq\":\"日\"},\"date\":[\"20261214\",\"20261215\"],\"value\":[2.1755,2.1704]}]}"
+    }
+  ],
+  "isError": false,
+  "cli_meta": {
+    "schema_version": "1.0",
+    "server_type": "economic_data",
+    "tool_name": "query_economic_indicator_data",
+    "completeness": "not_asserted",
+    "tables": [],
+    "warnings": []
+  }
+}

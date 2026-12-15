@@ -1,0 +1,648 @@
+{
+ "run_id": "20261215-choice",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "choice",
+ "information_cutoff": "2026-12-15 Asia/Shanghai",
+ "status": "DONE_WITH_LIMITS",
+ "requests": [
+  {
+   "id": "E1000172",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": "2026-06-01",
+   "errors": {
+    "E1000172": "10000009 no data"
+   }
+  },
+  {
+   "id": "E1000174",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": "2026-06-01",
+   "errors": {
+    "E1000174": "10000009 no data"
+   }
+  },
+  {
+   "id": "E1000469",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": "2026-06-01",
+   "errors": {
+    "E1000469": "10000009 no data"
+   }
+  },
+  {
+   "id": "E1300004",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": "2026-06-01",
+   "errors": {
+    "E1300004": "10000009 no data"
+   }
+  },
+  {
+   "id": "EMG00002651",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMI00135328",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMI01778678",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00000012",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-01-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00008445",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00027220",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00058124",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00058496",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00063225",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00072301",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00073348",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00087084",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00087086",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00087117",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2024-01-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00121996",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00121999",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00122009",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00122031",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00166462",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": "2026-06-01",
+   "errors": {
+    "EMM00166462": "10000009 no data"
+   }
+  },
+  {
+   "id": "EMM00166466",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": "2026-06-01",
+   "errors": {
+    "EMM00166466": "10000009 no data"
+   }
+  },
+  {
+   "id": "EMM00166469",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": "2026-06-01",
+   "errors": {
+    "EMM00166469": "10000009 no data"
+   }
+  },
+  {
+   "id": "EMM00183406",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00183407",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00588704",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": "2026-06-01",
+   "errors": {
+    "EMM00588704": "10000009 no data"
+   }
+  },
+  {
+   "id": "EMM00597048",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-01-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00597116",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00631597",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00634721",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM00877640",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM01259587",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM01280574",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM01430555",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2024-01-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM01588169",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  },
+  {
+   "id": "EMM02326278",
+   "methods": [
+    "edbquery",
+    "edb"
+   ],
+   "start": "2025-11-01",
+   "end": "2026-12-15",
+   "retry_from": null,
+   "errors": {}
+  }
+ ],
+ "history": [
+  "首次 SDK 因缺少 .pth 加载失败，使用 out 内临时路径后单次登录完成。"
+ ],
+ "limits": [
+  "8 项无数据，2 项停更，返回当前版本"
+ ],
+ "raw": [
+  {
+   "path": "raw/E1000172.json",
+   "sha256": "c2528f7f10dadd2eaa5759ed4cf6a0cd0207df715768271d63b8ea9a135428e2",
+   "bytes": 794
+  },
+  {
+   "path": "raw/E1000174.json",
+   "sha256": "cce6c6f13d6eded61bfa9da4f62fd0f16e598cf67316dee7f587c0ce7a5eb00e",
+   "bytes": 794
+  },
+  {
+   "path": "raw/E1000469.json",
+   "sha256": "13bb7259374641a53af402d288b6c53950342195ab3f73d26358c7b1345841d1",
+   "bytes": 801
+  },
+  {
+   "path": "raw/E1300004.json",
+   "sha256": "5731b152d13766d75152fa166a92d0e9cf6209383626a48e40d0de9e2889cf27",
+   "bytes": 764
+  },
+  {
+   "path": "raw/EMG00002651.json",
+   "sha256": "e84731adf428e0da1ba631e130d6816bf73f3625fd3016884e0cf83d4c5da0e9",
+   "bytes": 1146
+  },
+  {
+   "path": "raw/EMI00135328.json",
+   "sha256": "e0dc2e5f0e3b3f09065a85a4bb7b30bcddced464b6a1dc21af6c4b3235af813e",
+   "bytes": 1170
+  },
+  {
+   "path": "raw/EMI01778678.json",
+   "sha256": "7bbfbc0caa4edfeea7fbfd972b66d4c47f7dfd18fb0c2f2eda0251567c38dddc",
+   "bytes": 1177
+  },
+  {
+   "path": "raw/EMM00000012.json",
+   "sha256": "fdfe36cf4d8a8301d5b2f8c77d6371ea599375ffd927861f789fb3458b0b2e03",
+   "bytes": 1039
+  },
+  {
+   "path": "raw/EMM00008445.json",
+   "sha256": "229ee2f97f58c35360056be148db14def3bae81db041fecc3134d0e2d8bef491",
+   "bytes": 1182
+  },
+  {
+   "path": "raw/EMM00027220.json",
+   "sha256": "8389e1b808bb0885e655e2d7f09ca1759aaa9e19c5865ef06df1e73b84b0fe51",
+   "bytes": 1049
+  },
+  {
+   "path": "raw/EMM00058124.json",
+   "sha256": "dc7f7c79d6e885bb4c73ddd08098e9403f2c1593cf7f561a1e94843b1f3faba1",
+   "bytes": 1201
+  },
+  {
+   "path": "raw/EMM00058496.json",
+   "sha256": "c81a9be15d5f1b3c15e19d34507899939d897c62ce887b1b681d94ae05479134",
+   "bytes": 1160
+  },
+  {
+   "path": "raw/EMM00063225.json",
+   "sha256": "a50374dd01b96e14b7ee756a333a0c75c77f7a7a4d413b1fff535828bc520178",
+   "bytes": 1204
+  },
+  {
+   "path": "raw/EMM00072301.json",
+   "sha256": "e8929dfdaee36571e83a72fccb07ec66eef244eb98774792a0ad711b9d0f35ba",
+   "bytes": 1203
+  },
+  {
+   "path": "raw/EMM00073348.json",
+   "sha256": "ced3c122130b5b38aa887b5428708ee2bba25e76b47542ed876d1b1bf8546b0b",
+   "bytes": 1223
+  },
+  {
+   "path": "raw/EMM00087084.json",
+   "sha256": "f302601a973c4494594b9e968a549bb79cf379b89e3b1b6e91f163022b0cf7ac",
+   "bytes": 1205
+  },
+  {
+   "path": "raw/EMM00087086.json",
+   "sha256": "eebe9d16a7ea4d3e7c60808146bb852aa6fc5936c20f1dba3a281b3d4e975695",
+   "bytes": 1205
+  },
+  {
+   "path": "raw/EMM00087117.json",
+   "sha256": "bda626be4cfa379372536f7defd7381f9bff29bb30c17053be8ba99fe82806db",
+   "bytes": 879
+  },
+  {
+   "path": "raw/EMM00121996.json",
+   "sha256": "6314fc58ac8d07f25143e79442a96f25d023ac74345f489a59b81d7f48f0e6f9",
+   "bytes": 1209
+  },
+  {
+   "path": "raw/EMM00121999.json",
+   "sha256": "b9a6312d09914ca5d8ecaf97c37a2691ebd937372e05d418767b3d53aaab0c04",
+   "bytes": 1225
+  },
+  {
+   "path": "raw/EMM00122009.json",
+   "sha256": "c3d3c7e2ad2fd69b3d11626b4b478659fc2f5b4d9a9b73696eb4ce37d4f123d5",
+   "bytes": 1234
+  },
+  {
+   "path": "raw/EMM00122031.json",
+   "sha256": "23108b2e976e08bb5140653b35546d518eea250089dea7f8fd77dc1799327943",
+   "bytes": 1197
+  },
+  {
+   "path": "raw/EMM00166462.json",
+   "sha256": "66e37dc0dc6d0192600890f401ca54436cbf469a57d8ad8602364bfd031a993e",
+   "bytes": 808
+  },
+  {
+   "path": "raw/EMM00166466.json",
+   "sha256": "53efba2010ea1452431bc10fb22c090684096f371dd5f4441a763662169acea2",
+   "bytes": 809
+  },
+  {
+   "path": "raw/EMM00166469.json",
+   "sha256": "e623beb148614d926ffa0bc494c9d0323b7ba74d548db06cef232c8731e01f92",
+   "bytes": 809
+  },
+  {
+   "path": "raw/EMM00183406.json",
+   "sha256": "e0cb04149390055ade28b4166f559f6d008dfe251ba716dc585a282a0b230f1d",
+   "bytes": 1232
+  },
+  {
+   "path": "raw/EMM00183407.json",
+   "sha256": "c70043b9d4ef629fc222867671be0fd1dea00ddb1de0ac573229202328681f50",
+   "bytes": 1234
+  },
+  {
+   "path": "raw/EMM00588704.json",
+   "sha256": "334311ab78f832f1a789549420bfce412e8eb3a9c02d63451e7c243d92369107",
+   "bytes": 808
+  },
+  {
+   "path": "raw/EMM00597048.json",
+   "sha256": "dc5397c8c0668861d53129ee994bc045428b589350c0e256c4451abbc25dbbdc",
+   "bytes": 1071
+  },
+  {
+   "path": "raw/EMM00597116.json",
+   "sha256": "3b93240bedc8265f33285a5cb2161ee7ebcd4228ae2485c62dd12d2015ca0b9d",
+   "bytes": 957
+  },
+  {
+   "path": "raw/EMM00631597.json",
+   "sha256": "bcda962959c0de5d693445573128b569ab7ed78a9c7e973ed5071981126bd61b",
+   "bytes": 1214
+  },
+  {
+   "path": "raw/EMM00634721.json",
+   "sha256": "6ad04b6e3029f437beb027dadf699c0804a32847297f8a0d7baf4f8bbefd96ce",
+   "bytes": 1227
+  },
+  {
+   "path": "raw/EMM00877640.json",
+   "sha256": "13441ca48709cacee5597e37ea68a6ff67f47ae0fe6fb02941f7b642ea1718f5",
+   "bytes": 1219
+  },
+  {
+   "path": "raw/EMM01259587.json",
+   "sha256": "70c3fc10c2ebf47f665849e2f6c3c65bbd5d74fca47035c3d73480de068e664d",
+   "bytes": 1284
+  },
+  {
+   "path": "raw/EMM01280574.json",
+   "sha256": "735e55b9fa2b1f736c4d9b4cfeae7c8e6a7c505414c5c2841fdfc04828766c05",
+   "bytes": 1256
+  },
+  {
+   "path": "raw/EMM01430555.json",
+   "sha256": "ce000f0145e55a233c3e957989fc2a3613564ad4e65645be8f3ec04debb3876f",
+   "bytes": 935
+  },
+  {
+   "path": "raw/EMM01588169.json",
+   "sha256": "14b85a6c79c0777bc82548978a7ce98b5bde41195ca734baa1d71555471a6efa",
+   "bytes": 1162
+  },
+  {
+   "path": "raw/EMM02326278.json",
+   "sha256": "4edf537e992e5c3acda5ad57e5b727cce483bd3ef3bcf8df4571ae00c1aa74ee",
+   "bytes": 1223
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/能力验证-choice.md",
+   "sha256": "39a71a0eae364b53a10571e86d2822a9ce9607ef4a6797baf707c0f208e87fae",
+   "bytes": 3710
+  }
+ ]
+}

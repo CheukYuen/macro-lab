@@ -1,0 +1,58 @@
+{
+ "run_id": "20261215-fred",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "fred",
+ "information_cutoff": "2026-12-15 Asia/Shanghai",
+ "status": "DONE",
+ "requests": [
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS&cosd=2025-10-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2025-10-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2025-10-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2025-10-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2025-10-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2025-10-01"
+ ],
+ "history": [],
+ "limits": [
+  "仅普通 CSV，未验证历史首发值"
+ ],
+ "raw": [
+  {
+   "path": "raw/CPIAUCNS.csv",
+   "sha256": "7fa00967c85718242a1449fe27da30b7924703ad1ec1ad152ebb4aa85758899e",
+   "bytes": 273
+  },
+  {
+   "path": "raw/DCOILBRENTEU.csv",
+   "sha256": "e52ea3487e9aca549c7ae7209888ef51223adc171f52b8c2e25b579985581ff9",
+   "bytes": 5358
+  },
+  {
+   "path": "raw/DFF.csv",
+   "sha256": "e6120342ae250c44d919a34074d895c8270ef034d3d8ba8a30d249f7dbb49d4c",
+   "bytes": 7013
+  },
+  {
+   "path": "raw/DGS10.csv",
+   "sha256": "696609ebf9a532f3924bdf4d9c795510ce29cdb186ca30057667961bedeae678",
+   "bytes": 4975
+  },
+  {
+   "path": "raw/DGS2.csv",
+   "sha256": "f0d3af660f5c670310128dc49277c742f383653fcd26ce25c2670a54dfbbd75a",
+   "bytes": 4974
+  },
+  {
+   "path": "raw/PAYEMS.csv",
+   "sha256": "f934a6f3ec251446bf2cead1e20a22aae0805591be4ed14964baae757cbe77e9",
+   "bytes": 276
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/能力验证-fred.md",
+   "sha256": "5d46a96516292ca2eef3ccb4b26fa3531de7fe63c0d28512deb641ca0ed01cfa",
+   "bytes": 612
+  }
+ ]
+}
