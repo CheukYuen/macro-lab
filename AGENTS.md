@@ -48,3 +48,17 @@ experiments/<区域>/<YYYY-MM[-DD]-slug>/
 - shell 为 C locale：sed、tr 按字节处理会损坏中文；替换中文用 Python 或编辑工具。
 - 原始资料保存在 `/Users/leon/Stock/invest-sources`，按资料 ID＋定位引用，不在本仓库重复保存原件。写入登记的规则待定，见 `HANDOFF.md`。
 - 数据凭据只从环境变量或终端登录取得，不写入仓库。
+
+## 同花顺 Financial-API
+
+- 查找 REST API 或 MCP 工具时，先看官方[文档索引 llms.txt](https://fuyao.aicubes.cn/llms.txt)。需要核对请求参数、返回字段或限流规则时，在[完整文档 llms-full.txt](https://fuyao.aicubes.cn/llms-full.txt) 中按接口路径或工具名检索。
+- 查询 A 股、指数、基金、期货等市场数据时，可使用本机用户级 Skill `~/.codex/skills/hithink-finance-cli/SKILL.md`。宏观经济序列仍先查 `docs/data-ids/`。
+- 临时查询用 CLI，先运行 `hithink-finance auth status --format json`。本机 CLI 使用已保存的登录，修改项目 `.env` 不会自动更新 CLI 登录。检查退出码、`ok` 和实际返回的标的。
+- Python 批量取数用独立环境中的 `fuyao_client`。从仓库根目录运行下方命令，显式加载项目 `.env` 中的 `HITHINK_FINANCE_API_KEY`。不要输出密钥、提交凭据或把密钥值写进命令行和运行记录。
+
+```sh
+hithink-finance market snapshot --thscodes 600519.SH --format json
+uv run --no-project --python "$HOME/.local/share/hithink-financial-api/.venv/bin/python" --env-file .env python -c 'import fuyao_client as f; print(f.prices_snapshot(["600519.SH"])[0]["thscode"])'
+```
+
+以上安装仅限本机用户。其他机器需按[官方说明](https://github.com/Hithink-Tech-Org/Financial-API)安装并授权，确保 Python 能导入 `python/toolkit/fuyao/scripts/` 下的 `fuyao_client`。

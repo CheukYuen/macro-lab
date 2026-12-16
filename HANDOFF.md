@@ -93,3 +93,9 @@
 ## 2026-12-16 国内黄金与第二轮追补
 
 用户指定国内黄金改用上期所黄金主力连续。采用新浪 AU0 未复权收盘价，保留 Au99.99 旧样本作现货对照。换月价格跳变不能当作持仓收益。[本轮结果](experiments/cross/2026-12-15-source-check/README.md)另含财政部 2 年曲线、中证同源信用利差、中央债、70 城房价与 43 期投资发布。央行 34 个操作日与 Wind 对应固定利率一致。
+
+## 2026-12-16 同花顺市场数据接入
+
+本机已安装 CLI 0.2.9、Codex 用户级 Skill 和独立 Python 3.12 SDK。项目 `.env` 的 `HITHINK_FINANCE_API_KEY` 已通过标的检索，CLI 和 SDK 均已查到 600519.SH 行情。其他接口权限和历史覆盖待按需验证。后续 Agent 参见 [AGENTS.md 中的调用示例](AGENTS.md#同花顺-financial-api)。
+
+同花顺官方提供[接口索引](https://fuyao.aicubes.cn/llms.txt)和[完整文档](https://fuyao.aicubes.cn/llms-full.txt)，可按需查阅。
