@@ -1,5 +1,7 @@
 # 实验索引
 
+[数据总览（本地 HTML）](cross/2026-12-15-source-check/reports/数据总览.html) · [详细台账](cross/2026-12-15-source-check/reports/数据台账.csv)
+
 一个实验一行。新建实验先在这里登记，状态变化时同步更新。
 
 | 区域 | 实验 | 日期 | 问题 | 状态 | 版本 |

@@ -99,3 +99,7 @@
 本机已安装 CLI 0.2.9、Codex 用户级 Skill 和独立 Python 3.12 SDK。项目 `.env` 的 `HITHINK_FINANCE_API_KEY` 已通过标的检索，CLI 和 SDK 均已查到 600519.SH 行情。[同花顺补测](experiments/cross/2026-12-15-source-check/reports/补充-hithink.md)已取沪铜主连 2898 日、沪金及四个指数各 715 日。沪铜缺 2026-12-11，黄金与新浪有 97 日不同。全 A 成交额不能填换手率，宏观历史接口未找到。后续 Agent 参见 [AGENTS.md 中的调用示例](AGENTS.md#同花顺-financial-api)。
 
 同花顺官方提供[接口索引](https://fuyao.aicubes.cn/llms.txt)和[完整文档](https://fuyao.aicubes.cn/llms-full.txt)，可按需查阅。
+
+## 2026-12-16 项目数据目录
+
+查看数据家底先打开[数据总览](experiments/cross/2026-12-15-source-check/reports/数据总览.html)。页面由[详细台账](experiments/cross/2026-12-15-source-check/reports/数据台账.csv)离线生成。默认全部指标按分类折叠，优先显示实取跨度最长的来源，区分仅 Wind、部分日期仅 Wind 和其他来源可覆盖。新增数据按[目录生成说明](experiments/cross/2026-12-15-source-check/README.md)更新并核验，保留历史运行。
