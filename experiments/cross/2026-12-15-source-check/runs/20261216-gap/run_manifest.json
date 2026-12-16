@@ -1,0 +1,640 @@
+{
+ "run_id": "20261216-gap",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "gap",
+ "information_cutoff": "2026-12-16 Asia/Shanghai，日行情截至12月15日",
+ "status": "DONE_WITH_LIMITS",
+ "requests": {
+  "curve": [
+   "https://yield.chinabond.com.cn/cbweb-czb-web/czb/czbQueryYz?zblx=yz&gjqx=2,3,10&startTime=2016-01-01&endTime=2016-12-31&locale=cn_ZH&qxmc=1",
+   "https://yield.chinabond.com.cn/cbweb-czb-web/czb/czbQueryYz?zblx=yz&gjqx=2,3,10&startTime=2017-01-01&endTime=2017-12-31&locale=cn_ZH&qxmc=1",
+   "https://yield.chinabond.com.cn/cbweb-czb-web/czb/czbQueryYz?zblx=yz&gjqx=2,3,10&startTime=2018-01-01&endTime=2018-12-31&locale=cn_ZH&qxmc=1",
+   "https://yield.chinabond.com.cn/cbweb-czb-web/czb/czbQueryYz?zblx=yz&gjqx=2,3,10&startTime=2019-01-01&endTime=2019-12-31&locale=cn_ZH&qxmc=1",
+   "https://yield.chinabond.com.cn/cbweb-czb-web/czb/czbQueryYz?zblx=yz&gjqx=2,3,10&startTime=2020-01-01&endTime=2020-12-31&locale=cn_ZH&qxmc=1",
+   "https://yield.chinabond.com.cn/cbweb-czb-web/czb/czbQueryYz?zblx=yz&gjqx=2,3,10&startTime=2021-01-01&endTime=2021-12-31&locale=cn_ZH&qxmc=1",
+   "https://yield.chinabond.com.cn/cbweb-czb-web/czb/czbQueryYz?zblx=yz&gjqx=2,3,10&startTime=2022-01-01&endTime=2022-12-31&locale=cn_ZH&qxmc=1",
+   "https://yield.chinabond.com.cn/cbweb-czb-web/czb/czbQueryYz?zblx=yz&gjqx=2,3,10&startTime=2023-01-01&endTime=2023-12-31&locale=cn_ZH&qxmc=1",
+   "https://yield.chinabond.com.cn/cbweb-czb-web/czb/czbQueryYz?zblx=yz&gjqx=2,3,10&startTime=2024-01-01&endTime=2024-12-31&locale=cn_ZH&qxmc=1",
+   "https://yield.chinabond.com.cn/cbweb-czb-web/czb/czbQueryYz?zblx=yz&gjqx=2,3,10&startTime=2025-01-01&endTime=2025-12-31&locale=cn_ZH&qxmc=1",
+   "https://yield.chinabond.com.cn/cbweb-czb-web/czb/czbQueryYz?zblx=yz&gjqx=2,3,10&startTime=2026-01-01&endTime=2026-12-15&locale=cn_ZH&qxmc=1"
+  ],
+  "gold": {
+   "gold": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_AU0=/InnerFuturesNewService.getDailyKLine?symbol=AU0",
+   "20261215": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261215.dat",
+   "20261130": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261130.dat",
+   "20261030": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261030.dat"
+  },
+  "wind": {
+   "aa": {
+    "params": [
+     "economic_data",
+     "query_economic_indicator_data",
+     {
+      "question": "中证指数公司 中国:企业债到期收益率(AA):3年、中国:中短票据到期收益率(AAA):3年、中国:国债到期收益率:3年",
+      "beginDate": "2021-01-01",
+      "endDate": "2026-12-15"
+     }
+    ],
+    "response": {
+     "requestId": "02ab23e89ef261940a289b95ebf30041"
+    }
+   },
+   "infra": {
+    "params": [
+     "economic_data",
+     "query_economic_indicator_data",
+     {
+      "question": "中国基础设施投资累计同比不含电力热力燃气及水生产和供应业 国家统计局 月度原口径",
+      "beginDate": "2021-01-01",
+      "endDate": "2026-12-15"
+     }
+    ],
+    "response": {
+     "requestId": "a991efcb7a11c12068c5fcbc6645356a"
+    }
+   },
+   "forward": {
+    "params": [
+     "index_data",
+     "get_index_fundamentals",
+     {
+      "question": "沪深300指数和中证800指数2026年12月15日未来12个月预测市盈率PE(FY1)、未来12个月滚动预测市盈率PE(Fwd 12M)"
+     }
+    ],
+    "response": null
+   }
+  },
+  "investment": [
+   {
+    "period": "202302",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202303/t20230315_1937194.html"
+   },
+   {
+    "period": "202303",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202304/t20230418_1938708.html"
+   },
+   {
+    "period": "202304",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202305/t20230516_1939488.html"
+   },
+   {
+    "period": "202305",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202306/t20230615_1940630.html"
+   },
+   {
+    "period": "202306",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202307/t20230715_1941270.html"
+   },
+   {
+    "period": "202307",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202308/t20230815_1941960.html"
+   },
+   {
+    "period": "202308",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202309/t20230915_1942846.html"
+   },
+   {
+    "period": "202309",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202310/t20231018_1943657.html"
+   },
+   {
+    "period": "202310",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202311/t20231115_1944528.html"
+   },
+   {
+    "period": "202311",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202312/t20231215_1945573.html"
+   },
+   {
+    "period": "202312",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202401/t20240116_1946620.html"
+   },
+   {
+    "period": "202402",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202403/t20240322_1948131.html"
+   },
+   {
+    "period": "202403",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202404/t20240416_1948569.html"
+   },
+   {
+    "period": "202404",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202405/t20240520_1950419.html"
+   },
+   {
+    "period": "202405",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202406/t20240617_1954714.html"
+   },
+   {
+    "period": "202406",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202407/t20240715_1955598.html"
+   },
+   {
+    "period": "202407",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202408/t20240815_1955983.html"
+   },
+   {
+    "period": "202408",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202409/t20240914_1956483.html"
+   },
+   {
+    "period": "202409",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202410/t20241018_1957041.html"
+   },
+   {
+    "period": "202410",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202411/t20241115_1957429.html"
+   },
+   {
+    "period": "202411",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202412/t20241216_1957763.html"
+   },
+   {
+    "period": "202412",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202501/t20250117_1958329.html"
+   },
+   {
+    "period": "202502",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202503/t20250317_1959015.html"
+   },
+   {
+    "period": "202503",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202504/t20250416_1959318.html"
+   },
+   {
+    "period": "202504",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202505/t20250519_1959860.html"
+   },
+   {
+    "period": "202505",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202506/t20250616_1960171.html"
+   },
+   {
+    "period": "202506",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202507/t20250715_1960412.html"
+   },
+   {
+    "period": "202507",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202508/t20250815_1960788.html"
+   },
+   {
+    "period": "202508",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202509/t20250915_1961178.html"
+   },
+   {
+    "period": "202509",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202510/t20251020_1961610.html"
+   },
+   {
+    "period": "202510",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202511/t20251114_1961854.html"
+   },
+   {
+    "period": "202511",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202512/t20251215_1962073.html"
+   },
+   {
+    "period": "202512",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962326.html"
+   },
+   {
+    "period": "202602",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962784.html"
+   },
+   {
+    "period": "202603",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963328.html"
+   },
+   {
+    "period": "202604",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963730.html"
+   },
+   {
+    "period": "202605",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963951.html"
+   },
+   {
+    "period": "202606",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964124.html"
+   },
+   {
+    "period": "202607",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965054.html"
+   },
+   {
+    "period": "202608",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965309.html"
+   },
+   {
+    "period": "202609",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965616.html"
+   },
+   {
+    "period": "202610",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965841.html"
+   },
+   {
+    "period": "202611",
+    "id": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html"
+   }
+  ],
+  "choice": {
+   "codes": [
+    "000985.CSI",
+    "000300.SH",
+    "000906.SH",
+    "800004"
+   ],
+   "dates": [
+    "2021-01-01",
+    "2026-12-15"
+   ],
+   "fields": "CLOSE,TURN,PETTM,DIVIDENDYIELDTTM",
+   "options": "Period=1,Order=1,AdjustFlag=1,DelType=1,FillData=0,Market=CNSESH,Ispandas=1"
+  }
+ },
+ "inputs": [
+  "补充-market.中债.csv",
+  "补充-market.Wind.csv",
+  "政策利率-overnight.csv",
+  "追补-omo.csv"
+ ],
+ "history": [
+  "Wind 中债指标无权限，取中证同源序列。基建误匹配公司项目，改取统计局发布稿。",
+  "Wind 前瞻PE查询积分不足，停止批次。Choice 首次查指数与名称，按返回的800004另查报10003008。",
+  "财政部历史曲线与旧表在2024-01-04的10年期相差0.01bp，保留两套读数。"
+ ],
+ "limits": [
+  "黄金主连无复权，交易所抽验三日。指数换手率不是全市场。前瞻PE未取得。",
+  "2026基建口径变化，历史发布稿不能证明不存在事后修订。"
+ ],
+ "raw": [
+  {
+   "path": "raw/20261030.json",
+   "sha256": "21fd5c6d6a2a14c842576657cd2e4a347551628c00bf8edae7c00985683d1b75",
+   "bytes": 123007
+  },
+  {
+   "path": "raw/20261130.json",
+   "sha256": "44cc650005f02c7d27421dad15c7c6acec18938952b75e37262446d80b1bdcec",
+   "bytes": 122470
+  },
+  {
+   "path": "raw/20261215.json",
+   "sha256": "a758099cf10f8f0792faa75fa120a4ac7da653504e6f99f5ad9915507c137432",
+   "bytes": 122938
+  },
+  {
+   "path": "raw/choice-all.csv",
+   "sha256": "eb630cd0685fa647c3a511bd471307665b5548c4929f695c349e043899bf8e3a",
+   "bytes": 80095
+  },
+  {
+   "path": "raw/choice-hs.csv",
+   "sha256": "bff5007940c1ecd075d7a82d45ab750c06726e55d6153894b6fc17d1b2c3f028",
+   "bytes": 73360
+  },
+  {
+   "path": "raw/choice-zz.csv",
+   "sha256": "fd9086a6d75837fed382c5c8d07bb9833688ab693721031135b0199807558f73",
+   "bytes": 78708
+  },
+  {
+   "path": "raw/curve-2016.json",
+   "sha256": "1d9941c9d9d9ee7bbf37b8d642b90be156dc674c4960cb3a3a52971aa6df0306",
+   "bytes": 17628
+  },
+  {
+   "path": "raw/curve-2017.json",
+   "sha256": "0c7aee79f8ebc7298878227b9beed03952b2375e97150a0fec64ee22cbc88e27",
+   "bytes": 17604
+  },
+  {
+   "path": "raw/curve-2018.json",
+   "sha256": "11a465c6db854ed284c9f6e0ef8ba9edbc541ef8c56be170f8ef3864762f292e",
+   "bytes": 17691
+  },
+  {
+   "path": "raw/curve-2019.json",
+   "sha256": "a396937b336ed95f12f0e85aa667e1c9b242a405432c7245ed5117ea0a3ecdb6",
+   "bytes": 17552
+  },
+  {
+   "path": "raw/curve-2020.json",
+   "sha256": "ec19b667b139384144b838aaaac094a21e8a220233be8861aa60b6340d935ef9",
+   "bytes": 17469
+  },
+  {
+   "path": "raw/curve-2021.json",
+   "sha256": "725fe0c600a5695fdb74aa59fb8b49bfe7bcfe79a2a902dcadd2c10f65c30443",
+   "bytes": 17550
+  },
+  {
+   "path": "raw/curve-2022.json",
+   "sha256": "6b95a73a1c2cbf82ac0d32f2b3a067c4fa98b0cd8abd13352b455387f1598048",
+   "bytes": 17522
+  },
+  {
+   "path": "raw/curve-2023.json",
+   "sha256": "4de4ac414a358f5ff2ec4d8ff6e71f6ff68dd70bea0ba0f7c53af648ed92e703",
+   "bytes": 17547
+  },
+  {
+   "path": "raw/curve-2024.json",
+   "sha256": "4d4d6f755ccac85bde41a9b4984838142d9e7fd50c4d34ab090d336f6c33db93",
+   "bytes": 17608
+  },
+  {
+   "path": "raw/curve-2025.json",
+   "sha256": "51266b26da3470c5ee38d8b3879bbde8e95cd953788a805605f2bce390b86147",
+   "bytes": 17434
+  },
+  {
+   "path": "raw/curve-2026.json",
+   "sha256": "70260e95ece49a977ea4bb08b596abd7754615fccb78adc9b819028a78b0b0aa",
+   "bytes": 16613
+  },
+  {
+   "path": "raw/gold.json",
+   "sha256": "3cbc68b487854c77a3a62e87522fd88e185e610a594fd19753117575396430ec",
+   "bytes": 673999
+  },
+  {
+   "path": "raw/inv-202302.json",
+   "sha256": "fd2b8d8879ad34c55c28139470c80f9811cc716f383d199315101fa6f4cad385",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202303.json",
+   "sha256": "1147bbe2844c32bd71d290443ec8f5537f26d44ac10e4695f0a7a88c45eaa7c0",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202304.json",
+   "sha256": "06316753907d8179b1f617f554311027e392236e5b66d71b5b83c9fcd2f96bf9",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202305.json",
+   "sha256": "e36d7a9a2ccd837d4b9f4780637623781d13706db42fb0514b6ba9e1220c8303",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202306.json",
+   "sha256": "b55c9fc7a86e0cc9bf8082d22ad85fb5bb8d51b02c3b069d57e17ef1381025ca",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202307.json",
+   "sha256": "7d6997cf3002b23752098b477670c3a5bf895ed781daeaa70785d79b226bdf29",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202308.json",
+   "sha256": "890f298f4952e2852e3170b3625350510c1298a9f5a6b700cbeced8e448c6632",
+   "bytes": 605
+  },
+  {
+   "path": "raw/inv-202309.json",
+   "sha256": "e0e53e81fb2a317c81b2c8a2b61aa8cce591270a6e647728eedef2cc77ff3b76",
+   "bytes": 605
+  },
+  {
+   "path": "raw/inv-202310.json",
+   "sha256": "f300d605db0992cbc0f033149291bb7af03d2e6b7e0c06dc212cbbc46a8e31f4",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202311.json",
+   "sha256": "d1486fd9516a0870aacaebf9cc0235cbad16efe8f5b95323c7a334e2d9ce42e3",
+   "bytes": 607
+  },
+  {
+   "path": "raw/inv-202312.json",
+   "sha256": "ba5afcdf8e82c53048429d5b9b5bfac7b165620235344577a65b04d5329a49d8",
+   "bytes": 625
+  },
+  {
+   "path": "raw/inv-202402.json",
+   "sha256": "28a88bb754fac78825d33e669b377ae74033596bb911bb0369b65cb72edb5a74",
+   "bytes": 625
+  },
+  {
+   "path": "raw/inv-202403.json",
+   "sha256": "88180e4f1be71e6c05a96a9f93fd22d79580db6ee4b5d4bf74e956a9dfe00c96",
+   "bytes": 625
+  },
+  {
+   "path": "raw/inv-202404.json",
+   "sha256": "ff2743388261c2aa657faac8f15b9ce3283e2526bcb5921a265553ef1f02d5d7",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202405.json",
+   "sha256": "5465da2e4f5e9fb097812e43335a7d9105c3f5131662e7c30e19c53ae258645f",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202406.json",
+   "sha256": "ebcc94001421d66e3ec5a7d3de41f4cb3d75f73da14b32e4486f85c05bd628ad",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202407.json",
+   "sha256": "c16e3880153de97e5237165673f9ef7cb331af58d925877e9b78b7eab4582337",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202408.json",
+   "sha256": "0a2c99632f8b880fb5c8c7d0e37ba3d1568807da754655ba4587147d1f39ebf0",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202409.json",
+   "sha256": "9ce18f4aa149f751a2dcc3cfa9ed77c6c7823e209050ebbea27df55318f5f8d3",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202410.json",
+   "sha256": "8b42a9091221ec151fd43c2965952f9afa745b49b5787deb9f0b954b8f1ad9c5",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202411.json",
+   "sha256": "03f9f94c02bf59ebd86250d8422ce38872a8babfe69f6802de496e98a3e9e286",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202412.json",
+   "sha256": "43c9ae1ae7d74a214a92bb7d8b8b771c14e8c3a82c2f9f1bd09b46661fe65e16",
+   "bytes": 659
+  },
+  {
+   "path": "raw/inv-202502.json",
+   "sha256": "ba6688e32b155e53f20fae7974718a9d78f7b827f882e3bf0036752ec06622a3",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202503.json",
+   "sha256": "9a09ee8b9b6d68caeeb808c6d36bc5d5ee75f76bb9ec93b17710ca92a73d73a2",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202504.json",
+   "sha256": "81a4e9e81265976227aa5b58ae7754652c8a80bc169921686a0991a956bc72b7",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202505.json",
+   "sha256": "ff6f08599e3010a129c8d29fba81b2c93a026fad810983ff520e183a32eda0b8",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202506.json",
+   "sha256": "1eac2325eb72c658783f9da8378a25ef7e3206180b1aa3f87492aaac7b87c9f6",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202507.json",
+   "sha256": "b9019c5b8cf5879e99c485c86b4ee8e1ee65265fee0f3368d6b8aad9f4628988",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202508.json",
+   "sha256": "4f9720d33225b8737d1efc3e3a7836242db4bb9fda6c3d75bca7417841d691ae",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202509.json",
+   "sha256": "bb90ef6d99929d7322d01a2ff91763fd7dd88d376aa3c9c71a2f9b21116cc312",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202510.json",
+   "sha256": "b38057f181d3801172c514d181fce4ab251a0f86c7b996718015750580fbad1b",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202511.json",
+   "sha256": "7d8bebc1cfabd1bb9e68eba73d94a2073c52c68381733140b24107efbb8d2f10",
+   "bytes": 653
+  },
+  {
+   "path": "raw/inv-202512.json",
+   "sha256": "cc51aeac14b2bdd2d0b1f8cd4981f8493e903ed64edf3516a9342a5e4e2f08d4",
+   "bytes": 657
+  },
+  {
+   "path": "raw/inv-202602.json",
+   "sha256": "47d58da0b253924c4bc3c26abad769f1464dd99b9a8266718d985224e9058691",
+   "bytes": 738
+  },
+  {
+   "path": "raw/inv-202603.json",
+   "sha256": "8a6f1f36d9a68c8145d116e05632f6d010ad7392d099014d5f9dda7bf048243d",
+   "bytes": 735
+  },
+  {
+   "path": "raw/inv-202604.json",
+   "sha256": "c9a11b3660f60548dd8006f7384e34761971bac3c443a370256945317d4abf2e",
+   "bytes": 735
+  },
+  {
+   "path": "raw/inv-202605.json",
+   "sha256": "015fe2b8725f0f558bc7bca47754013b4be3521458fd0f69c27a7af4fddfeb08",
+   "bytes": 735
+  },
+  {
+   "path": "raw/inv-202606.json",
+   "sha256": "9ee10489eddcda53c1aa9d6a9dac29ea525ff7ea177764d9d3596b7e74f768ce",
+   "bytes": 735
+  },
+  {
+   "path": "raw/inv-202607.json",
+   "sha256": "4cffde32b725dda7ab569b7be2950762fb812b8b9ce130b4a6ad9281ddfff556",
+   "bytes": 735
+  },
+  {
+   "path": "raw/inv-202608.json",
+   "sha256": "3e1c9f312d550c04c02cfc0edfba0d07e6d24909701953c9dce1f576870e52a5",
+   "bytes": 735
+  },
+  {
+   "path": "raw/inv-202609.json",
+   "sha256": "ad537d70e611ead972abc5a49f1d5cd3ba3f4c50e263c1da757d510589dedd72",
+   "bytes": 735
+  },
+  {
+   "path": "raw/inv-202610.json",
+   "sha256": "bfbcf8f3f271a487fb4cf063fa96185c3994e19522a4c65b6b06793dc7e267b7",
+   "bytes": 735
+  },
+  {
+   "path": "raw/inv-202611.json",
+   "sha256": "66d5b572917e416f6300c34ce8a403978c5421566ba63ea2b9221c1a6b56959a",
+   "bytes": 735
+  },
+  {
+   "path": "raw/lookup.json",
+   "sha256": "8499d7449c9af0bca193268116924461d231ba418c20b21989f6df70b550faa3",
+   "bytes": 203
+  },
+  {
+   "path": "raw/wind-aa.json",
+   "sha256": "c3669e8032491e394a7dbccb3336061d877a3262a5885f0c4c5d850d64f0ed74",
+   "bytes": 90462
+  },
+  {
+   "path": "raw/wind-forward.json",
+   "sha256": "92f025c052e0053696ed815358f9cbf4b45e68f5a3416579798803e86ab31cf9",
+   "bytes": 267
+  },
+  {
+   "path": "raw/wind-infra.json",
+   "sha256": "a7fcaece24767e1e535aabbad16698867a1c878e2c9000baeb8049f5e13333d6",
+   "bytes": 1207
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/追补-gap.黄金主连.csv",
+   "sha256": "8da7afda52339e6f2f2c42d1befd26b4010a9b2946272165fb5f18359b0b3512",
+   "bytes": 278384
+  },
+  {
+   "path": "../../reports/追补-gap.黄金月度.csv",
+   "sha256": "03c436bbf8cd1a67d5deafbe8c5067932399c244c4c265511377952cff94d083",
+   "bytes": 11794
+  },
+  {
+   "path": "../../reports/追补-gap.上期所核对.csv",
+   "sha256": "c7d7035505713610aa5ba1bfc5baf32b4557dfaec0b1867da6595cf6026ad4a0",
+   "bytes": 172
+  },
+  {
+   "path": "../../reports/追补-gap.国债.csv",
+   "sha256": "d83bdd905df1df92bd2ca53fc894ea155d9c975b520abe8a5544befe7ba3a454",
+   "bytes": 127651
+  },
+  {
+   "path": "../../reports/追补-gap.中证信用.csv",
+   "sha256": "12f59814217fc6fd5f5afdc72e17739dd20d41c081b09b5b07c52cbf8d645ae5",
+   "bytes": 67362
+  },
+  {
+   "path": "../../reports/追补-gap.指数.csv",
+   "sha256": "1016fbc6415eac2fdc25e955c01b8ba04940be1e47b39ab5d4416a746b229e33",
+   "bytes": 232078
+  },
+  {
+   "path": "../../reports/追补-gap.投资发布.csv",
+   "sha256": "31fc6e80a887c1d219897652805dd850ce81299b5f2f4c3f701828e759336396",
+   "bytes": 4259
+  },
+  {
+   "path": "../../reports/追补-gap.md",
+   "sha256": "8925227c078a83d50074d479067e5adcaf6512e113044429b1de002175678dda",
+   "bytes": 2613
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "run_id": "20261216-omo",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "pboc-omo",
+ "status": "DONE",
+ "information_cutoff": "2026-12-15 Asia/Shanghai",
+ "supplemental_observation": "2026-12-16 另表，不进入主样本",
+ "requests": {
+  "general": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/index.html",
+  "switch": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125469/2026103016375865177/index.html",
+  "list0": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/index.html",
+  "2026121608502130845": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026121608502130845/index.html",
+  "2026121508492533413": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026121508492533413/index.html",
+  "2026121408532275763": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026121408532275763/index.html",
+  "2026121108493130809": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026121108493130809/index.html",
+  "2026121008502832851": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026121008502832851/index.html",
+  "2026120908491238393": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026120908491238393/index.html",
+  "2026120808504175049": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026120808504175049/index.html",
+  "2026120708542411321": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026120708542411321/index.html",
+  "2026120408485382818": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026120408485382818/index.html",
+  "2026120308492568945": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026120308492568945/index.html",
+  "2026120208495997722": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026120208495997722/index.html",
+  "2026120108501543972": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026120108501543972/index.html",
+  "2026113008494995067": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026113008494995067/index.html",
+  "2026112708520656646": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026112708520656646/index.html",
+  "2026112608535053011": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026112608535053011/index.html",
+  "2026112508510987799": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026112508510987799/index.html",
+  "2026112413453178865": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026112413453178865/index.html",
+  "2026112408521492245": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026112408521492245/index.html",
+  "2026112309000142020": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026112309000142020/index.html",
+  "2026112008523941940": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026112008523941940/index.html",
+  "list1": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/17081-2.html",
+  "2026111908555223899": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026111908555223899/index.html",
+  "2026111808511557962": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026111808511557962/index.html",
+  "2026111708520297433": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026111708520297433/index.html",
+  "2026111609020776084": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026111609020776084/index.html",
+  "2026111308562844801": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026111308562844801/index.html",
+  "2026111208502561107": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026111208502561107/index.html",
+  "2026111108534983582": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026111108534983582/index.html",
+  "2026111008535086262": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026111008535086262/index.html",
+  "2026110908582629771": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026110908582629771/index.html",
+  "2026110609100813149": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026110609100813149/index.html",
+  "2026110509101362150": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026110509101362150/index.html",
+  "2026110408563592581": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026110408563592581/index.html",
+  "2026110309140391220": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026110309140391220/index.html",
+  "2026110208540841613": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026110208540841613/index.html",
+  "2026103008462393538": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026103008462393538/index.html",
+  "2026102908501935376": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026102908501935376/index.html"
+ },
+ "history": [
+  "沙箱内无法解析官网域名，联网访问成功。36 份交易公告剔除 11 月 24 日香港央票 1 份。"
+ ],
+ "limits": [
+  "仅记录固定利率逆回购，11 月 2 日开始换为隔夜，未填充七天期利率。"
+ ],
+ "raw": [
+  {
+   "path": "raw/2026102908501935376.json",
+   "sha256": "32732ca62ee9956f4c2ca3c0ab1580f321d199f6ec64e0bc6caa0439503178e5",
+   "bytes": 33286
+  },
+  {
+   "path": "raw/2026103008462393538.json",
+   "sha256": "dc27b3eb493122100b8378d3ffe34230bd900a17130eceb8fc45ce863cbc4dbf",
+   "bytes": 33274
+  },
+  {
+   "path": "raw/2026110208540841613.json",
+   "sha256": "3163bae0eb2370b937c2841de14c5c66a5b80191fc45d92ebd4ff08ce703bd95",
+   "bytes": 32781
+  },
+  {
+   "path": "raw/2026110309140391220.json",
+   "sha256": "b4fe3c5e2601e91ccfb510bc38bc93196bc833a63386f8607c4b9de2e07b648f",
+   "bytes": 32793
+  },
+  {
+   "path": "raw/2026110408563592581.json",
+   "sha256": "502f9588691e792c75fe48a8f5ce8223cef0dcd22886ff9e9b9e71c6f22fea68",
+   "bytes": 32793
+  },
+  {
+   "path": "raw/2026110509101362150.json",
+   "sha256": "379221f08ed6b4ffed509eca438c67bc5ff7322593af6766b50355a946b80280",
+   "bytes": 32790
+  },
+  {
+   "path": "raw/2026110609100813149.json",
+   "sha256": "cc828c94274d0652ce31e37301a45264d04c27915af611b81b0ceec9ff235edd",
+   "bytes": 32787
+  },
+  {
+   "path": "raw/2026110908582629771.json",
+   "sha256": "6ef0fedf345fbdc263965bd21e44cd66261e23096d098b42c71b015bb9c5b089",
+   "bytes": 32787
+  },
+  {
+   "path": "raw/2026111008535086262.json",
+   "sha256": "77b8ca661225d6f86ceb0df3544cce7427ee91e18ea7902e5797031f1082bbdc",
+   "bytes": 32789
+  },
+  {
+   "path": "raw/2026111108534983582.json",
+   "sha256": "dd5c8cb654e1e868e05959db61f44f928a884ec4f963f92f1d05a680b80f48f9",
+   "bytes": 32795
+  },
+  {
+   "path": "raw/2026111208502561107.json",
+   "sha256": "2c067e4da1aa3f5d161fdfcb87739ecd9704b32a08f3ad612159f936a3efd96a",
+   "bytes": 32795
+  },
+  {
+   "path": "raw/2026111308562844801.json",
+   "sha256": "86fb6a1871067ef27d765e512dc24f1fdb715d998a3698d51ea11c81bb0aa536",
+   "bytes": 33223
+  },
+  {
+   "path": "raw/2026111609020776084.json",
+   "sha256": "97125c09c74889ee8b7dfacba9709a2dc7e77dd4b30b1cbec115a9a683074f0e",
+   "bytes": 32908
+  },
+  {
+   "path": "raw/2026111708520297433.json",
+   "sha256": "16e4bbdc2a35a9e34d2beb8b120f74dfc9dd59a9990929ffd9822d99742f395b",
+   "bytes": 32908
+  },
+  {
+   "path": "raw/2026111808511557962.json",
+   "sha256": "29ffb31684e156daa771a8f7590fc5e71cb5ea4abfe87cbb5b83c9deed8a57fb",
+   "bytes": 32908
+  },
+  {
+   "path": "raw/2026111908555223899.json",
+   "sha256": "7a111261702ecffb411c6244db9ef62f1484086ac64b5b17e9e664d4d9e196b7",
+   "bytes": 32920
+  },
+  {
+   "path": "raw/2026112008523941940.json",
+   "sha256": "ded5d720a2967dc9777993e101bcf5ae7cfbb2679ee32cb567a96abed077adb4",
+   "bytes": 32920
+  },
+  {
+   "path": "raw/2026112309000142020.json",
+   "sha256": "d7d5fab3518b293d946d692fe12027e0ef6c2ecd3dc56ad237dc0a35dc9e0791",
+   "bytes": 32926
+  },
+  {
+   "path": "raw/2026112408521492245.json",
+   "sha256": "cabb6c1eae96e8e8af90ca5001f8f958fb56e6395eae1cf890c37c9098355529",
+   "bytes": 32926
+  },
+  {
+   "path": "raw/2026112413453178865.json",
+   "sha256": "3ededbf0dbf51d3ab7d41ea7c8c33e05831b3f369e218aa6894acf22943f0825",
+   "bytes": 35033
+  },
+  {
+   "path": "raw/2026112508510987799.json",
+   "sha256": "32320513ceb5fc368c6123269b45bd1c315fe3a3baca421977d5e8072a585ae0",
+   "bytes": 32926
+  },
+  {
+   "path": "raw/2026112608535053011.json",
+   "sha256": "90fe073aaec5724d794c8f8ad040363977f9934c6562ffe1e330b6866c7b5e56",
+   "bytes": 32926
+  },
+  {
+   "path": "raw/2026112708520656646.json",
+   "sha256": "e8f71483aa27cbd6872e5ba30051e2c667b44c21c64336d456e2589bb1aac501",
+   "bytes": 32926
+  },
+  {
+   "path": "raw/2026113008494995067.json",
+   "sha256": "9f64d5b64e297279ea9a382ef6d624563592d4125d89a6259d0fc938def5acbe",
+   "bytes": 32926
+  },
+  {
+   "path": "raw/2026120108501543972.json",
+   "sha256": "843e99bedfe85046daf412159ce653b1067678a6dcc5d301d2c791c1dc41979d",
+   "bytes": 32918
+  },
+  {
+   "path": "raw/2026120208495997722.json",
+   "sha256": "920e8e2a5e0101987daddb1073407fc247d766d280124a4557d6f6a80c29f915",
+   "bytes": 32912
+  },
+  {
+   "path": "raw/2026120308492568945.json",
+   "sha256": "ae1e53825777138edfb59094df4d4e273c845d000c90aa521e8434c709bfa9d7",
+   "bytes": 32912
+  },
+  {
+   "path": "raw/2026120408485382818.json",
+   "sha256": "ede3c11bcf5fa86a452e00c00f411cedd0efada508594a6dabb70030e2fde7eb",
+   "bytes": 32912
+  },
+  {
+   "path": "raw/2026120708542411321.json",
+   "sha256": "30d17b73acb75e96f0b0a8937aad2e27ce324163e7d81ac7f4893cccb9f646f8",
+   "bytes": 32912
+  },
+  {
+   "path": "raw/2026120808504175049.json",
+   "sha256": "0376ff4ca4d8bff4b00ae0694deb917454f06e1646b44b7ce1e81955bc9f6d7b",
+   "bytes": 32912
+  },
+  {
+   "path": "raw/2026120908491238393.json",
+   "sha256": "7ad130df1b8e27b44119c3c9eba953c0ac3137801db444414e31707cd9d09c31",
+   "bytes": 32912
+  },
+  {
+   "path": "raw/2026121008502832851.json",
+   "sha256": "eba96f62fae96d65c507cf3d880381c14830a7b3417240d01f1414308eab53a4",
+   "bytes": 32914
+  },
+  {
+   "path": "raw/2026121108493130809.json",
+   "sha256": "e4625f818fb55b9be3668d5af2d1b48f333babbafde22d4c57f7be3f1f167868",
+   "bytes": 32920
+  },
+  {
+   "path": "raw/2026121408532275763.json",
+   "sha256": "252df9e7d22b60440507dc9f3e21c5de75ca70d431b8b3cc84782084e60fc957",
+   "bytes": 32920
+  },
+  {
+   "path": "raw/2026121508492533413.json",
+   "sha256": "5e7942f20a9b6efc67013b70266476816a0a2b914ff6a2983a0c7b5c9852f400",
+   "bytes": 32920
+  },
+  {
+   "path": "raw/2026121608502130845.json",
+   "sha256": "ab96cf0041095cc40c7af3a74aca58f02effa65e5fb6625440af789752178323",
+   "bytes": 32914
+  },
+  {
+   "path": "raw/general.json",
+   "sha256": "d0b1f18c1eceba2acd419f0d2ffdcf17639647ba9ef45b9183af4085861c6a91",
+   "bytes": 69478
+  },
+  {
+   "path": "raw/list0.json",
+   "sha256": "3a1550e41ab920777e30adac119d0bdbae307259f131fb9f50b32d218c3fc152",
+   "bytes": 43221
+  },
+  {
+   "path": "raw/list1.json",
+   "sha256": "5c3ac62915fac0dda7cca3c6c253e6d9c7613d6fc20fbc83d0306a94cf3b593e",
+   "bytes": 43587
+  },
+  {
+   "path": "raw/switch.json",
+   "sha256": "15a4f0bbea8e8ce2fab696234e7848349b9d22b6daed5cfb4a065d28aa816481",
+   "bytes": 30705
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/追补-omo.csv",
+   "sha256": "83e669907d350f0160eb9c8e384b7300be7061773851e60054c66695cf1e3d77",
+   "bytes": 5934
+  },
+  {
+   "path": "../../reports/追补-omo.20261216.csv",
+   "sha256": "deada594b5a5cf82d4470373ff81b721cfc13af8bfc9faa14e177ebc5d6fb426",
+   "bytes": 260
+  },
+  {
+   "path": "../../reports/追补-omo.md",
+   "sha256": "ceb249ac2df54ca1b1b136b8aed42f33a204f38c420f40ba54b1977cb125732f",
+   "bytes": 1488
+  }
+ ]
+}

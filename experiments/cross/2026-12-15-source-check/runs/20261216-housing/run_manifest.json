@@ -1,0 +1,815 @@
+{
+ "run_id": "20261216-housing",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "housing",
+ "information_cutoff": "2026-12-16 Asia/Shanghai",
+ "status": "DONE_WITH_LIMITS",
+ "requests": [
+  {
+   "month": "202101",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900997.html",
+   "published": "2021-02-23 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202102",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901022.html",
+   "published": "2021-03-15 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202103",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901044.html",
+   "published": "2021-04-16",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202104",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901096.html",
+   "published": "2021-05-17 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202105",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901135.html",
+   "published": "2021-06-17 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202106",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901152.html",
+   "published": "2021-07-15 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202107",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901188.html",
+   "published": "2021-08-16 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202108",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901215.html",
+   "published": "2021-09-15 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202109",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901260.html",
+   "published": "2021-10-20 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202110",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901276.html",
+   "published": "2021-11-15",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202111",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901302.html",
+   "published": "2021-12-15 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202112",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901334.html",
+   "published": "2022-01-15",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202201",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901390.html",
+   "published": "2022-02-21 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202202",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901413.html",
+   "published": "2022-03-16 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202203",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901425.html",
+   "published": "2022-04-15 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202204",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901470.html",
+   "published": "2022-05-18 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202205",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901496.html",
+   "published": "2022-06-16 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202206",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901511.html",
+   "published": "2022-07-15 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202207",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901546.html",
+   "published": "2022-08-15 09:30",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202208",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901577.html",
+   "published": "2022-09-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202209",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901623.html",
+   "published": "2022-10-24",
+   "source": "web search indexed table 2"
+  },
+  {
+   "month": "202210",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901661.html",
+   "published": "2022-11-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202211",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901676.html",
+   "published": "2022-12-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202212",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901707.html",
+   "published": "2023-01-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202301",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230220_1913664.html",
+   "published": "2023-02-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202302",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202303/t20230316_1937294.html",
+   "published": "2023-03-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202303",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202304/t20230415_1938658.html",
+   "published": "2023-04-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202304",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202305/t20230517_1939606.html",
+   "published": "2023-05-17 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202305",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202306/t20230615_1940622.html",
+   "published": "2023-06-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202306",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202307/t20230715_1941238.html",
+   "published": "2023-07-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202307",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202308/t20230816_1942026.html",
+   "published": "2023-08-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202308",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202309/t20230915_1942839.html",
+   "published": "2023-09-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202309",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202310/t20231019_1943721.html",
+   "published": "2023-10-19 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202310",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202311/t20231115_1944597.html",
+   "published": "2023-11-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202311",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202312/t20231215_1945561.html",
+   "published": "2023-12-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202312",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202401/t20240117_1946600.html",
+   "published": "2024-01-17 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202401",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202402/t20240223_1947806.html",
+   "published": "2024-02-23 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202402",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202403/t20240322_1948125.html",
+   "published": "2024-03-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202403",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202404/t20240416_1948557.html",
+   "published": "2024-04-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202404",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202405/t20240517_1950386.html",
+   "published": "2024-05-17 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202405",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202406/t20240617_1954705.html",
+   "published": "2024-06-17 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202406",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202407/t20240715_1955602.html",
+   "published": "2024-07-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202407",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202408/t20240815_1955978.html",
+   "published": "2024-08-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202408",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202409/t20240914_1956479.html",
+   "published": "2024-09-14 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202409",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202410/t20241018_1957035.html",
+   "published": "2024-10-18 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202410",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202411/t20241115_1957419.html",
+   "published": "2024-11-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202411",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202412/t20241216_1957755.html",
+   "published": "2024-12-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202412",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202501/t20250117_1958323.html",
+   "published": "2025-01-17 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202501",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202502/t20250219_1958761.html",
+   "published": "2025-02-19 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202502",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202503/t20250317_1959009.html",
+   "published": "2025-03-17 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202503",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202504/t20250416_1959311.html",
+   "published": "2025-04-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202504",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202505/t20250519_1959852.html",
+   "published": "2025-05-19 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202505",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202506/t20250616_1960163.html",
+   "published": "2025-06-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202506",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202507/t20250715_1960403.html",
+   "published": "2025-07-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202507",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202508/t20250815_1960781.html",
+   "published": "2025-08-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202508",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202509/t20250915_1961175.html",
+   "published": "2025-09-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202509",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202510/t20251020_1961597.html",
+   "published": "2025-10-20 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202510",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202511/t20251114_1961850.html",
+   "published": "2025-11-14 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202511",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202512/t20251215_1962069.html",
+   "published": "2025-12-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202512",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962319.html",
+   "published": "2026-01-19 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202601",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260213_1962617.html",
+   "published": "2026-02-13 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202602",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962774.html",
+   "published": "2026-03-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202603",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963320.html",
+   "published": "2026-04-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202604",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963715.html",
+   "published": "2026-05-18 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202605",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963946.html",
+   "published": "2026-06-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202606",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964115.html",
+   "published": "2026-07-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202607",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965050.html",
+   "published": "2026-08-17 15:00",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202608",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965304.html",
+   "published": "2026-09-15 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202609",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965609.html",
+   "published": "2026-10-19 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202610",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965836.html",
+   "published": "2026-11-16 09:30",
+   "source": "NBS table 2"
+  },
+  {
+   "month": "202611",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966077.html",
+   "published": "2026-12-15 09:30",
+   "source": "NBS table 2"
+  }
+ ],
+ "limits": [
+  "网页存表2城市、环比和同比读数，HTML仅留在out。网页归档日期并不保证首发时版次。"
+ ],
+ "history": [
+  "较早月份部分目录及旧页仅返回 JavaScript 提示，另据官方公开发布表核实。"
+ ],
+ "raw": [
+  {
+   "path": "raw/202101.json",
+   "sha256": "6403a2e5389f2ef78166cfe35e24b75ce92c9f29fd06e1edb27a5c0d25e7d990",
+   "bytes": 3174
+  },
+  {
+   "path": "raw/202102.json",
+   "sha256": "85b64458570d0825673b8096d60e918580dd52c951c82b17607202df7d3fb6f6",
+   "bytes": 3178
+  },
+  {
+   "path": "raw/202103.json",
+   "sha256": "b9d3f7073e6aa62dab431c43c1f76b9885c26787acb404f04ad0ffd5b5f8f1fd",
+   "bytes": 3179
+  },
+  {
+   "path": "raw/202104.json",
+   "sha256": "f2f9db2bc19d985b0f63b586c0876658192c3c784d27572b4fb4643a3165f329",
+   "bytes": 3180
+  },
+  {
+   "path": "raw/202105.json",
+   "sha256": "43617a5b59ac571695a4335033805c65d8e177bcdecd54a582a70b199e5754bc",
+   "bytes": 3242
+  },
+  {
+   "path": "raw/202106.json",
+   "sha256": "b2ac7de3d8b1afa6b0c7fc6e2e933b8c772ec800fa72d8008b322b400d5deb34",
+   "bytes": 3183
+  },
+  {
+   "path": "raw/202107.json",
+   "sha256": "7ebda4a89a72382c435320483c64cb6c3d884a413cc246e456f1f74800414fa7",
+   "bytes": 3171
+  },
+  {
+   "path": "raw/202108.json",
+   "sha256": "a51530b372f0772d0a1f9bf1d9ee26f96182958270b28d8de8140ac2ebb10c37",
+   "bytes": 3162
+  },
+  {
+   "path": "raw/202109.json",
+   "sha256": "f4b6b8956873d288c5995fa52bd1122c2000b6cf676dbc9ddcb3e31ecb4b288d",
+   "bytes": 3142
+  },
+  {
+   "path": "raw/202110.json",
+   "sha256": "a87d5f5ee0540952388a6c01e798d175b2a16d1fa46c24a0cd971b5d2209167f",
+   "bytes": 3121
+  },
+  {
+   "path": "raw/202111.json",
+   "sha256": "e247959d2e8f77bf6c7c4c3632868024da63c84952163a10d36ca520c68e2167",
+   "bytes": 3127
+  },
+  {
+   "path": "raw/202112.json",
+   "sha256": "240f96f6007d9c7e86b741a718c7195ca9d5224014cdfedc33c9b5e9589e021a",
+   "bytes": 3119
+  },
+  {
+   "path": "raw/202201.json",
+   "sha256": "6f9f486a0d9525247e6d1923ecfbab32a81396c65a0f2ff899fb51d6f0bf96cd",
+   "bytes": 3128
+  },
+  {
+   "path": "raw/202202.json",
+   "sha256": "280033ad6656002a4537112b4e1799f6c4b2f275cde8ca93b404f4f67263e343",
+   "bytes": 3117
+  },
+  {
+   "path": "raw/202203.json",
+   "sha256": "50543661ba1114bc3105e845e83623aeebfea3ed7875670106d390a8260833dd",
+   "bytes": 3121
+  },
+  {
+   "path": "raw/202204.json",
+   "sha256": "0197bdd7a0a7844af4e2ab035ed07c9f7ad7ed4f152b9a898092f1802aaf04be",
+   "bytes": 3107
+  },
+  {
+   "path": "raw/202205.json",
+   "sha256": "c75032f0af0fd728202cb1a3fc8b7e73ee8c0724349a872c5aad1d9bcc1b7f5a",
+   "bytes": 3103
+  },
+  {
+   "path": "raw/202206.json",
+   "sha256": "b3270c93baf88e7101435f2ce9f496d0b9938e2ccba1eef7dad9f57c79ab9587",
+   "bytes": 3108
+  },
+  {
+   "path": "raw/202207.json",
+   "sha256": "50fec0681edb56ac785a1707f6e25fff1920b68104e3d649f8eb9e7f2729df80",
+   "bytes": 3101
+  },
+  {
+   "path": "raw/202208.json",
+   "sha256": "b57a25109ab849c9bb5c67d7a2b94266570bc5cdf1fb465a909789ce91306f03",
+   "bytes": 3158
+  },
+  {
+   "path": "raw/202209.json",
+   "sha256": "af1fe3a3355ed881b0e9b2d9a523e10429387fb017d73bf1d4d2034517559df4",
+   "bytes": 3083
+  },
+  {
+   "path": "raw/202210.json",
+   "sha256": "dd715f66183cb0d9a7c40121acc3219ad2ab87d80047836178dcf8fb68a0dbc8",
+   "bytes": 3150
+  },
+  {
+   "path": "raw/202211.json",
+   "sha256": "1d590e313403b9e2036a035b2627742d9751b7633b7219fd5ccdf8dc2ce34f3b",
+   "bytes": 3150
+  },
+  {
+   "path": "raw/202212.json",
+   "sha256": "cdf99a6f513f0d1afd0f092150e24020a9c648c9359f93ed9e12c629d7eb06fa",
+   "bytes": 3149
+  },
+  {
+   "path": "raw/202301.json",
+   "sha256": "3d867fd490bc4da77b9414da6974d9c4eb05c4923a9dce5693fcf3efccccc330",
+   "bytes": 3154
+  },
+  {
+   "path": "raw/202302.json",
+   "sha256": "ffd87550661c190746edfe289803b0d752cbfabd01e3d553ec93f4285d764fe6",
+   "bytes": 3182
+  },
+  {
+   "path": "raw/202303.json",
+   "sha256": "91f7fa95563e0cd81a0329e0a195000a19d9c65594678a3a1fe00df0330e4252",
+   "bytes": 3202
+  },
+  {
+   "path": "raw/202304.json",
+   "sha256": "2e0abae159dc7a0f5b32d9b5519f2cafe5947d4cdd69c475763e6d6c9ba1db07",
+   "bytes": 3180
+  },
+  {
+   "path": "raw/202305.json",
+   "sha256": "30d90a3be6299e176644b33da5c582cf3859149bac8d33fa2fecd238c5d2ac21",
+   "bytes": 3159
+  },
+  {
+   "path": "raw/202306.json",
+   "sha256": "4dea472b4cb525915cd29c967aa93b5eb9a0dd448a35ab132502d93433c40562",
+   "bytes": 3148
+  },
+  {
+   "path": "raw/202307.json",
+   "sha256": "6af7f7a2e7663e22d683050062a5def84af9a7fe9de462f60a199d20b323ef1d",
+   "bytes": 3147
+  },
+  {
+   "path": "raw/202308.json",
+   "sha256": "f6c6983abdc14e65256ff1cba7d5be02b079b44c741b5d3e589b142702bf86d4",
+   "bytes": 3143
+  },
+  {
+   "path": "raw/202309.json",
+   "sha256": "32e3a35350c7c1f7d0bdd8a5e56f8a026d1593ca9b22058eb31fd7fbe6344bdc",
+   "bytes": 3143
+  },
+  {
+   "path": "raw/202310.json",
+   "sha256": "05dafb43932d1b4856f0bbdba55cec33aeff9d09dc9520f97b3435468efa662b",
+   "bytes": 3142
+  },
+  {
+   "path": "raw/202311.json",
+   "sha256": "1ecb6f6b23af98013b1245ee42d016c3959d9274b6bbde06d7899d265cabf30a",
+   "bytes": 3139
+  },
+  {
+   "path": "raw/202312.json",
+   "sha256": "12693c027424f4524f4126f15c1d51a64830b65920cf92264e01dcc9af54c032",
+   "bytes": 3137
+  },
+  {
+   "path": "raw/202401.json",
+   "sha256": "11f0fd739e66abf3e280e27d676d46949ea4e14f15c3c72ce3e3c901616095ad",
+   "bytes": 3137
+  },
+  {
+   "path": "raw/202402.json",
+   "sha256": "df469e3c319b89e72ed59cf7906d1f89eb0b3aeff43edb0b2a3338b87d2e1415",
+   "bytes": 3137
+  },
+  {
+   "path": "raw/202403.json",
+   "sha256": "09ac63158898f0939b4e1b88c5e78b41cc6b51430d57dd5ab4b7881d44f8a8d7",
+   "bytes": 3136
+  },
+  {
+   "path": "raw/202404.json",
+   "sha256": "764546064a8b97500567f09b3dd05ed2b9b1177d8cc7713bc15ec86d6d4ebf61",
+   "bytes": 3136
+  },
+  {
+   "path": "raw/202405.json",
+   "sha256": "aa3835a46541b77d995eb1fec2ce84b7084d69ec36a6d4933509ff4621884e98",
+   "bytes": 3135
+  },
+  {
+   "path": "raw/202406.json",
+   "sha256": "2760628ccff8bb62635936b5f048258c89ce66cf41b262da7ed4f4423aa27a1c",
+   "bytes": 3139
+  },
+  {
+   "path": "raw/202407.json",
+   "sha256": "6d2f1eafdbbb158caa6b67be8a88837fda65d4351b73e6c5fc70ea1698f314bb",
+   "bytes": 3138
+  },
+  {
+   "path": "raw/202408.json",
+   "sha256": "e55ef66873811210bad978019522b57a0eaf5d72dcacf68a0863cb2b9def7285",
+   "bytes": 3136
+  },
+  {
+   "path": "raw/202409.json",
+   "sha256": "dfd889dee91deb8a4f5e192f5762937475dd5d12626fd99b906de2b6fb135de7",
+   "bytes": 3135
+  },
+  {
+   "path": "raw/202410.json",
+   "sha256": "e6e53fcf1e56d47cf940886d332dec58af63839ad604b2b16c61ba6d73a42849",
+   "bytes": 3147
+  },
+  {
+   "path": "raw/202411.json",
+   "sha256": "352faf3412efac2c56db726b4e249685c4035bbb4072f6629f347c6ffddf55ca",
+   "bytes": 3148
+  },
+  {
+   "path": "raw/202412.json",
+   "sha256": "ea5a58e5e2a986ebdbf590b1ee0bcc27ee1cffe1cf2eff6ad769ff76396630dc",
+   "bytes": 3146
+  },
+  {
+   "path": "raw/202501.json",
+   "sha256": "d72312fdcbbcdea413cb941ce3929aecaadaba4cff5bd905dc5d1c41b6dd7923",
+   "bytes": 3145
+  },
+  {
+   "path": "raw/202502.json",
+   "sha256": "c24c8d4535e56d95490860cce880210e7dda3dbbe1dbf7a39b3c621d5081d712",
+   "bytes": 3140
+  },
+  {
+   "path": "raw/202503.json",
+   "sha256": "f8939abb88af2c90d23bef558e20bfeaccb34195238dae84f96507a726f2c901",
+   "bytes": 3149
+  },
+  {
+   "path": "raw/202504.json",
+   "sha256": "08e92a50af37e9ce3f734cd89c21aecdec1a5ec95fcff8cf7e5b1faafc925f33",
+   "bytes": 3141
+  },
+  {
+   "path": "raw/202505.json",
+   "sha256": "a6e5fb75fffb5a0624a112c83f518454df482ea6e0811941c58e379aca9a440e",
+   "bytes": 3138
+  },
+  {
+   "path": "raw/202506.json",
+   "sha256": "dfc572fd33527f9f8392f4201245762ed569cfca023e03bf00f7a28e4e17efd5",
+   "bytes": 3136
+  },
+  {
+   "path": "raw/202507.json",
+   "sha256": "b985a3c4045ccb528eec96c393e9d8e8a133ca50addaaa795c26dd1a45306d6c",
+   "bytes": 3137
+  },
+  {
+   "path": "raw/202508.json",
+   "sha256": "2b48a2518895237e08f35dcbfb6e810d8df074240238e939e5e9ab38591f9538",
+   "bytes": 3136
+  },
+  {
+   "path": "raw/202509.json",
+   "sha256": "dc1be6f5aac37f5b6457f00f0caf4583d26021540f458eb1b1fd3ec9825c1a2e",
+   "bytes": 3135
+  },
+  {
+   "path": "raw/202510.json",
+   "sha256": "12dbc32ea2f85a51d2c225fa1bc7d720c716758f23c6b2ba6eae88d3402464ab",
+   "bytes": 3136
+  },
+  {
+   "path": "raw/202511.json",
+   "sha256": "36581a0bee216491226082377f14e85c04f7e355672a94cc5524dcfe26f0b8a1",
+   "bytes": 3136
+  },
+  {
+   "path": "raw/202512.json",
+   "sha256": "47615147f7641cf54ff63a6d5b2a64b51aff7c1e5998c8e7ef24053243e1053c",
+   "bytes": 3136
+  },
+  {
+   "path": "raw/202601.json",
+   "sha256": "19c3fd572a415be0d768564e1767160a592766494280dc21a07029ab68afbe89",
+   "bytes": 3138
+  },
+  {
+   "path": "raw/202602.json",
+   "sha256": "8cbb714f44331e2b85c8967ade82a8bee189f54937f74e65358dc66d6fad0696",
+   "bytes": 3139
+  },
+  {
+   "path": "raw/202603.json",
+   "sha256": "76455964ebed3c2b817a1b015982d5707e781853621d77ab6838a87f04cac5e3",
+   "bytes": 3152
+  },
+  {
+   "path": "raw/202604.json",
+   "sha256": "004fab30251825fdecce82f082e413c8eafaeb0d04018ea5150728172698dfc8",
+   "bytes": 3151
+  },
+  {
+   "path": "raw/202605.json",
+   "sha256": "951232521bb15044f9ff67b40e19838a45130ef4705f267341ba3e308b0a4824",
+   "bytes": 3148
+  },
+  {
+   "path": "raw/202606.json",
+   "sha256": "89a9a80524330bc59d3a8df46b826ea597fd8f1edd5545f9575c55fb8ca2c3f7",
+   "bytes": 3145
+  },
+  {
+   "path": "raw/202607.json",
+   "sha256": "7bfe60ec4fa519d89162478fc2e3e4a0fd4638bb295db50c27fc049b37a475c0",
+   "bytes": 3143
+  },
+  {
+   "path": "raw/202608.json",
+   "sha256": "5f3252a623a9d55bd5f01219476892239a8981a573bc447f485d0bcd7caf7e92",
+   "bytes": 3143
+  },
+  {
+   "path": "raw/202609.json",
+   "sha256": "afa0101519ff39e29e2d9ffe0e5f761a79107b5135a15298c8f31d38c4b723f6",
+   "bytes": 3147
+  },
+  {
+   "path": "raw/202610.json",
+   "sha256": "bf374c474e396ebb67c1dd2634803c603e68e4a184909ff14bbb7e389e60a0fc",
+   "bytes": 3150
+  },
+  {
+   "path": "raw/202611.json",
+   "sha256": "6f0dbc8d4699a0fdc2da37653bb90f77fb8a28644f7fe04823bcf8015e9215e6",
+   "bytes": 3145
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/追补-housing.城市.csv",
+   "sha256": "af48692da1deeea079eefab59bcab096f7e43d38f6f19b7655c90da74386fbf5",
+   "bytes": 253996
+  },
+  {
+   "path": "../../reports/追补-housing.涨跌.csv",
+   "sha256": "d9ae2be1005a17b96c856e26891634d3ef89544d4a915a961bfba970adce53a0",
+   "bytes": 6754
+  },
+  {
+   "path": "../../reports/追补-housing.md",
+   "sha256": "c3f7cf45652d809c510fa2f3080e55c1bff7cb28034b27fc913a550010a0992f",
+   "bytes": 1275
+  }
+ ]
+}

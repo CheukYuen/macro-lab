@@ -1,0 +1,55 @@
+{
+ "run_id": "20261216-central",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "central",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-16 Asia/Shanghai",
+ "requests": {
+  "sources": {
+   "auction": "https://zwgls.mof.gov.cn/ywgg/",
+   "year2025": "https://yss.mof.gov.cn/2026zyczys/202603/t20260324_3986006.htm",
+   "year2024": "https://yss.mof.gov.cn/2025zyczys/202503/t20250324_3960467.htm"
+  },
+  "index_range": [
+   0,
+   53
+  ],
+  "announcements": "raw/announcements.json"
+ },
+ "history": [
+  "首次请求部分页面超时，重试完成。列表缺第 167 号，按财政部原文补查，178 号标题空格已处理。"
+ ],
+ "limits": [
+  "2026 年按公告日汇总招标面值，12 月不完整。未计储蓄债、做市操作和境外发行，无 2026 年全口径净融资。",
+  "2024、2025 年为年度国债额，未逐月展开。"
+ ],
+ "raw": [
+  {
+   "path": "raw/announcements.json",
+   "sha256": "e4aae1bd5399b6587071f6667cf0ad94c7ea323f5972627df07d61d391dcd680",
+   "bytes": 64423
+  },
+  {
+   "path": "raw/annual.json",
+   "sha256": "0f0a2e381a6a4608b44e2850ad46511b82fcda89b493cdec4257f4d9ce567a13",
+   "bytes": 740
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/追补-central.csv",
+   "sha256": "47e703fe8575cc8f249e3c1b43712c0941808f254805070b2e15dd414ac9e5a5",
+   "bytes": 791
+  },
+  {
+   "path": "../../reports/追补-central.annual.csv",
+   "sha256": "20f580d0c35c843672247f48b7e712c14b67e437d4f95fcc5f38b9bb45352dfb",
+   "bytes": 385
+  },
+  {
+   "path": "../../reports/追补-central.md",
+   "sha256": "819fce71196f5fa42f7fa40380fb6702e06edba1420c4089f97fe371c9b3d07e",
+   "bytes": 2121
+  }
+ ]
+}
