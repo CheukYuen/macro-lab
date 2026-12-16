@@ -102,4 +102,6 @@
 
 ## 2026-12-16 项目数据目录
 
+先读[本轮收获与引用、更新方法](experiments/cross/2026-12-15-source-check/reports/阶段记录-20261216.md)。长期指标与主备来源尚未确定，暂缓统一接口和自动更新。当前目录记录已取得的样本。
+
 查看数据家底先打开[数据总览](experiments/cross/2026-12-15-source-check/reports/数据总览.html)。页面由[详细台账](experiments/cross/2026-12-15-source-check/reports/数据台账.csv)离线生成。默认全部指标按分类折叠，优先显示实取跨度最长的来源，区分仅 Wind、部分日期仅 Wind 和其他来源可覆盖。新增数据按[目录生成说明](experiments/cross/2026-12-15-source-check/README.md)更新并核验，保留历史运行。

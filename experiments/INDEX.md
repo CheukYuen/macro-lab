@@ -1,6 +1,6 @@
 # 实验索引
 
-[数据总览（本地 HTML）](cross/2026-12-15-source-check/reports/数据总览.html) · [青年就业、进出口与房价](cross/2026-12-15-source-check/reports/补充-update.md) · [详细台账](cross/2026-12-15-source-check/reports/数据台账.csv)
+[阶段记录与引用方法](cross/2026-12-15-source-check/reports/阶段记录-20261216.md) · [数据总览（本地 HTML）](cross/2026-12-15-source-check/reports/数据总览.html) · [青年就业、进出口与房价](cross/2026-12-15-source-check/reports/补充-update.md) · [详细台账](cross/2026-12-15-source-check/reports/数据台账.csv)
 
 一个实验一行。新建实验先在这里登记，状态变化时同步更新。
 
