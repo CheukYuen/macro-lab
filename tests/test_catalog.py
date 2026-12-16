@@ -46,6 +46,23 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(by_key["70城二手住宅价格环比", "月"][0]["有效观测"], "4970")
         self.assertEqual(by_key["沪深300换手率", "日"][0]["有效观测"], "767")
 
+    def test_samples(self):
+        values = {}
+        for row in self.rows:
+            if not row["来源排序"]:
+                self.assertEqual(row["样例值"], "")
+                continue
+            self.assertEqual(row["样例期"], row["截止"])
+            self.assertIn(row["样例文件"], row["证据路径"].split(" | "))
+            self.assertNotIn(row["单位"], ("", "未标", "原值"))
+            values[row["指标"], row["来源"], row["频率"]] = (
+                float(row["样例值"]), row["单位"], row["样例城市"])
+        self.assertEqual(len(values), 248)
+        self.assertEqual(values["实际GDP同比", "统计局", "季"], (4.5, "%", ""))
+        self.assertEqual(values["70城二手住宅价格环比", "统计局", "月"], (-0.4, "%", "北京"))
+        self.assertEqual(values["沪金主连收盘", "新浪期货", "日"], (798.66, "元/克", ""))
+        self.assertEqual(values["资金利率减同期限政策利率", "Wind", "日"], (-0.41, "bp", ""))
+
     def test_html_consistency(self):
         html = (self.reports / "数据总览.html").read_text(encoding="utf8")
         payload = json.loads(html.split("const records=", 1)[1].split(";\n", 1)[0])
@@ -54,7 +71,7 @@ class CatalogTest(unittest.TestCase):
             paths = [(self.reports / f).resolve() for f in item["证据路径"]]
             item["证据路径"] = " | ".join(str(p.relative_to(REPO)) for p in paths)
             self.assertEqual(item, row)
-        run = self.root / "runs/20261216-catalog"
+        run = self.root / "runs/20261216-catalog-2"
         meta = json.loads((run / "run_manifest.json").read_text(encoding="utf8"))
         for output in meta["outputs"]:
             digest = hashlib.sha256((run / output["path"]).read_bytes()).hexdigest()
