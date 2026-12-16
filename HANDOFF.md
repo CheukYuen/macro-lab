@@ -80,3 +80,8 @@
 - 用户确认将 [a-stock-data](https://github.com/simonlin1212/a-stock-data) 作为接口技术参考，逐步接入实测通过的功能。上游以 Git 子模块保存在 `references/a-stock-data`，跟踪 main。新克隆后执行 `git submodule update --init references/a-stock-data`。
 - GitHub Dependabot 配置为每周一北京时间 09:00 检查子模块更新。更新通过 PR 审阅。接收上游版本后，按变更复测对应接口，再调整本地模块。上游代码不自动执行。既有实验保留原始版本记录。
 - 首批接入[统计局月度接口](docs/data-ids/a-stock-data.md)，用 `uv run python -m unittest discover -s tests` 回放 8 组请求。其余接口见[补充实验](experiments/cross/2026-12-15-source-check/reports/能力验证-a-stock-data.md)。
+
+## 2026-12-16 中国线数据补充
+
+- 已并行取得[统计局、央行、财政部及市场数据](experiments/cross/2026-12-15-source-check/README.md)，各报告链接到 CSV、原始回执和核验限制。判断数据可用性时先查本次实测，10 月初稿中的待补项仅反映当时状态。
+- 区分央行信贷余额与 Wind 新增贷款流量、政府债净融资与财政部发行额、中证 AA+ 与中债 AAA。未确定信用或财政脉冲公式，未建立全历史首发库。

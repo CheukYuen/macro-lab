@@ -1,0 +1,121 @@
+{
+ "run_id": "20261216-fiscal",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "fiscal",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-16 Asia/Shanghai",
+ "requests": {
+  "indexes": {
+   "budget": "https://gks.mof.gov.cn/tongjishuju/",
+   "debt": "https://zwgls.mof.gov.cn/tjsj/",
+   "legacy": "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/"
+  },
+  "pages": {
+   "budget": [
+    0,
+    5
+   ],
+   "debt": [
+    0,
+    5
+   ],
+   "legacy": [
+    1,
+    2
+   ]
+  },
+  "releases": [
+   "https://gks.mof.gov.cn/tongjishuju/202611/t20261119_4004986.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202610/t20261023_4003380.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202609/t20260918_3997709.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202608/t20260814_3995497.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202607/t20260722_3993943.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202606/t20260622_3992033.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202605/t20260515_3989956.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202604/t20260424_3988324.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202603/t20260319_3985695.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202601/t20260130_3982923.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202512/t20251217_3979392.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202511/t20251117_3976517.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202510/t20251017_3974400.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202509/t20250917_3972555.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202508/t20250819_3970405.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202507/t20250725_3968635.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202506/t20250620_3966204.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202505/t20250520_3964136.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202504/t20250418_3962244.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202503/t20250324_3960418.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202501/t20250124_3955083.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202412/t20241216_3949757.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202411/t20241118_3947753.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202410/t20241025_3946291.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202409/t20240920_3944086.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202408/t20240826_3942479.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202407/t20240722_3939942.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202406/t20240624_3937803.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202405/t20240517_3935136.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202404/t20240422_3933193.htm",
+   "https://gks.mof.gov.cn/tongjishuju/202403/t20240321_3931078.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202611/t20261127_4005532.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202610/t20261027_4003589.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202609/t20260924_3998108.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202609/t20260909_3997013.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202607/t20260727_3994357.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202606/t20260624_3992154.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202606/t20260611_3991502.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202605/t20260508_3989284.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202604/t20260410_3987362.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202603/t20260309_3984956.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202601/t20260130_3983021.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202512/t20251230_3980857.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202511/t20251128_3977820.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202511/t20251101_3975527.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202511/t20251101_3975526.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202511/t20251101_3975525.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202511/t20251101_3975524.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202511/t20251101_3975523.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202511/t20251101_3975522.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202511/t20251101_3975521.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202511/t20251101_3975520.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202511/t20251101_3975519.htm",
+   "https://zwgls.mof.gov.cn/tjsj/202511/t20251101_3975518.htm",
+   "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202412/t20241227_3950717.htm",
+   "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202411/t20241129_3948536.htm",
+   "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202410/t20241029_3946473.htm",
+   "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202409/t20240930_3944792.htm",
+   "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202408/t20240830_3942885.htm",
+   "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202407/t20240731_3940804.htm",
+   "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202406/t20240627_3938206.htm",
+   "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202405/t20240531_3936271.htm",
+   "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202404/t20240430_3933918.htm",
+   "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202403/t20240328_3931768.htm",
+   "https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202402/t20240229_3929677.htm"
+  ]
+ },
+ "history": [
+  "沙箱首次 DNS 失败，联网重试成功。债务管理司列表从 2024 年 12 月开始，2024 年 1–11 月从预算司归档补齐。"
+ ],
+ "limits": [
+  "财政 1–2 月合并，地方债逐月。最新均至 2026 年 10 月。未提取中央债券。",
+  "保留原始数字字段与出处，HTML 仅缓存。发布日期不证明该版本未经后续修订。"
+ ],
+ "raw": [
+  {
+   "path": "raw/releases.json",
+   "sha256": "b2c5f992d6eb2113c77d5425c13338b8ae72b157c54934d8a58c3af5888bc16f",
+   "bytes": 41990
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/补充-fiscal.csv",
+   "sha256": "dadf307418898bf117765cccbf0dadbf7dd7588a36c95c226eb01f0be31a3f99",
+   "bytes": 8175
+  },
+  {
+   "path": "../../reports/补充-fiscal.md",
+   "sha256": "629ac260516e33b40c2726cb816a6b5698b6f4cfc19e74e7df709e2594e658e4",
+   "bytes": 2024
+  }
+ ]
+}

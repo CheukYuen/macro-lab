@@ -1,0 +1,525 @@
+{
+ "run_id": "20261216-market",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "market",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-16 Asia/Shanghai，行情截至2026-12-15",
+ "requests": [
+  {
+   "name": "rates",
+   "request": [
+    "economic_data",
+    "query_economic_indicator_data",
+    {
+     "question": "中国人民银行公开市场逆回购利率7天、DR007存款类机构质押式回购加权利率、中债商业银行同业存单到期收益率(AAA)1年",
+     "beginDate": "2024-01-01",
+     "endDate": "2026-12-15"
+    }
+   ],
+   "request_id": "c285d01ac3fb0685c9becb6a8333d269",
+   "note": "受限指标已剔除：无权限：【中债商业银行同业存单到期收益率(AAA):1年(M1010885)、中债商业银行同业存单到期收益率(AAA):0年(M1010879)】，当前账号无这些指标的数据权限，请联系客服：400-820-9463 开通后再查询，或改用其他有权限的同类指标；单次最多提取10个指标数据，请按主题或地区拆分，并针对未覆盖范围继续调用"
+  },
+  {
+   "name": "credit",
+   "request": [
+    "economic_data",
+    "query_economic_indicator_data",
+    {
+     "question": "中债中短期票据到期收益率(AA+):3年、中债企业债到期收益率(AA):3年",
+     "beginDate": "2024-01-01",
+     "endDate": "2026-12-15"
+    }
+   ],
+   "request_id": "b908cb6287e3adaf2e06e9de9eda8cac",
+   "note": "受限指标已剔除：无权限：【中债中短期票据到期收益率(AA+):3年(S0059724)、中债企业债到期收益率(AA):3年(S0059763)、中债中短期票据到期收益率(AA+):0年(M1004167)、中债中短期票据到期收益率(AA+):3年(M1000561)、中债企业债到期收益率(AA):3年(M1000422)】，当前账号无这些指标的数据权限，请联系客服：400-820-9463 开通后再查询，或改用其他有权限的同类指标"
+  },
+  {
+   "name": "fx",
+   "request": [
+    "economic_data",
+    "query_economic_indicator_data",
+    {
+     "question": "CFETS人民币汇率指数、人民币即期汇率美元兑人民币、上海黄金交易所黄金Au99.99收盘价、南华工业品指数",
+     "beginDate": "2024-01-01",
+     "endDate": "2026-12-15"
+    }
+   ],
+   "request_id": "52d7773a3af3377f1eff10ed9bc6906a",
+   "note": ""
+  },
+  {
+   "name": "cycle",
+   "request": [
+    "economic_data",
+    "query_economic_indicator_data",
+    {
+     "question": "全球制造业PMI、韩国出口金额当月同比增速美元计价、中国工业产能利用率",
+     "beginDate": "2021-01-01",
+     "endDate": "2026-12-15"
+    }
+   ],
+   "request_id": "e001b3a9cc22cfdeaada3429debe4cee",
+   "note": ""
+  },
+  {
+   "name": "loans",
+   "request": [
+    "economic_data",
+    "query_economic_indicator_data",
+    {
+     "question": "中国新增人民币贷款当月值分项：住户中长期贷款、企事业单位中长期贷款、票据融资",
+     "beginDate": "2021-01-01",
+     "endDate": "2026-12-15"
+    }
+   ],
+   "request_id": "fc610606584358debb616e5b9f2bdd3d",
+   "note": ""
+  },
+  {
+   "name": "valuation",
+   "request": [
+    "index_data",
+    "get_index_fundamentals",
+    {
+     "question": "沪深300指数和中证800指数2026年12月15日的市盈率TTM、市净率和股息率"
+    }
+   ],
+   "request_id": "d238a5e3c622711e6a951621f43529f2",
+   "note": ""
+  },
+  {
+   "name": "omo",
+   "request": [
+    "economic_data",
+    "query_economic_indicator_data",
+    {
+     "question": "中国公开市场操作7天期逆回购中标利率、中国人民银行政策利率7天逆回购操作利率",
+     "beginDate": "2024-01-01",
+     "endDate": "2026-12-15"
+    }
+   ],
+   "request_id": "6b134eff70b1cc2a3d76192b1fd48f52",
+   "note": ""
+  },
+  {
+   "name": "korea",
+   "request": [
+    "economic_data",
+    "query_economic_indicator_data",
+    {
+     "question": "韩国:出口总额:同比，韩国海关按美元统计的月度出口同比",
+     "beginDate": "2024-01-01",
+     "endDate": "2026-12-15"
+    }
+   ],
+   "request_id": "b8326009ce13a9bea35c1c12ebfa5ae8",
+   "note": ""
+  },
+  {
+   "name": "margin",
+   "request": [
+    "economic_data",
+    "query_economic_indicator_data",
+    {
+     "question": "沪深两市A股换手率、沪深两市融资买入额占A股成交额比例、沪深两市A股成交金额",
+     "beginDate": "2024-01-01",
+     "endDate": "2026-12-15"
+    }
+   ],
+   "request_id": "509f65f9fe649fe2af7d6ad58220351d",
+   "note": "单次最多提取10个指标数据，请按主题或地区拆分，并针对未覆盖范围继续调用"
+  },
+  {
+   "name": "style",
+   "request": [
+    "index_data",
+    "get_index_fundamentals",
+    {
+     "question": "2021年1月至2026年11月逐月月末沪深300、中证800、中证红利和科创50指数的市盈率TTM、股息率，月度序列"
+    }
+   ],
+   "request_id": "b42be28c8e0180bfcca9fd6784cd0af6",
+   "note": ""
+  },
+  {
+   "name": "bondtr",
+   "request": [
+    "index_data",
+    "get_index_kline",
+    {
+     "windcode": "中债-新综合财富(总值)指数",
+     "begin_date": "2016-01-01",
+     "end_date": "2026-12-15",
+     "period": "1mo",
+     "aftype": "2"
+    }
+   ],
+   "request_id": "7c8a45106f34fa640f0065f150ed68c4",
+   "note": ""
+  },
+  {
+   "name": "stocktr",
+   "request": [
+    "index_data",
+    "get_index_kline",
+    {
+     "windcode": "沪深300全收益指数",
+     "begin_date": "2016-01-01",
+     "end_date": "2026-12-15",
+     "period": "1mo",
+     "aftype": "2"
+    }
+   ],
+   "request_id": "498db135fb6ba388398cdee977a61100",
+   "note": ""
+  },
+  {
+   "name": "style2021",
+   "request": [
+    "index_data",
+    "get_index_fundamentals",
+    {
+     "question": "2021年1月至2022年12月逐月月末沪深300、中证800、中证红利和科创50指数的市盈率TTM、股息率，月度序列"
+    }
+   ],
+   "request_id": "da689ab662aee47eb2dbac1f7977dd95",
+   "note": ""
+  },
+  {
+   "name": "style2023",
+   "request": [
+    "index_data",
+    "get_index_fundamentals",
+    {
+     "question": "2023年1月至2024年12月逐月月末沪深300、中证800、中证红利和科创50指数的市盈率TTM、股息率，月度序列"
+    }
+   ],
+   "request_id": "bd85b6a6c7570589da96c7994cdc3f8a",
+   "note": ""
+  },
+  {
+   "name": "turnover",
+   "request": [
+    "economic_data",
+    "query_economic_indicator_data",
+    {
+     "question": "中国沪深两市A股市场整体换手率 日度",
+     "beginDate": "2024-01-01",
+     "endDate": "2026-12-15"
+    }
+   ],
+   "request_id": "868cba1fbd30d35de613c108be0cc525",
+   "note": ""
+  },
+  {
+   "name": "copper",
+   "request": [
+    "economic_data",
+    "query_economic_indicator_data",
+    {
+     "question": "上海期货交易所阴极铜期货收盘价连续合约 日度",
+     "beginDate": "2024-01-01",
+     "endDate": "2026-12-15"
+    }
+   ],
+   "request_id": "ee703b541de8a77068612b5525059fa2",
+   "note": ""
+  },
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2016-01-01&endDate=2016-12-25&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2016-12-26&endDate=2017-12-20&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2017-12-21&endDate=2018-12-15&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2018-12-16&endDate=2019-12-10&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2019-12-11&endDate=2020-12-04&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2020-12-05&endDate=2021-11-29&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2021-11-30&endDate=2022-11-24&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2022-11-25&endDate=2023-11-19&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2023-11-20&endDate=2024-11-13&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2024-11-14&endDate=2025-11-08&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2025-11-09&endDate=2026-11-03&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2026-11-04&endDate=2026-12-15&gjqx=0&qxId=ycqx&locale=cn_ZH",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS&cosd=2016-01-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2016-01-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS&cosd=2016-01-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2016-01-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2016-01-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2016-01-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2016-01-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2016-01-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2016-01-01",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM&cosd=2016-01-01",
+  "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H00300&startDate=20151216&endDate=20261215",
+  "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20151216&endDate=20261215",
+  "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000906&startDate=20151216&endDate=20261215",
+  "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000922&startDate=20151216&endDate=20261215",
+  "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000688&startDate=20151216&endDate=20261215"
+ ],
+ "limits": [
+  "Wind中债权限受限，AA+为中证口径；7天逆回购仅到10月30日。全市场换手率未取得。",
+  "市盈率未确认前瞻口径；股债剔除未完结月。中证日线保留原始零成交记录，未按独立交易日历逐日核实。",
+  "当前快照，未锁定历史发布版本。非交易日及空值不填充。"
+ ],
+ "history": [
+  "中证全收益长请求首次超时，延长超时后成功。",
+  "Wind 估值第一次只回100行，分段补取，按名称和月份核对重叠后去重。",
+  "全球PMI查询误匹配中国向韩国出口，改查韩国本国出口。"
+ ],
+ "raw": [
+  {
+   "path": "raw/CPIAUCNS.csv",
+   "sha256": "efd4483917615e03ff31e0b9973af9b5c2d850572443b1129561faf3e65820a4",
+   "bytes": 2508
+  },
+  {
+   "path": "raw/DCOILBRENTEU.csv",
+   "sha256": "3ea533e0c3b875f86597f6bf947d1c1b1a6ccfd44f6bdd8f92f45a1403247947",
+   "bytes": 48346
+  },
+  {
+   "path": "raw/DEXCHUS.csv",
+   "sha256": "f5a1388f6738e4cff53ef3c27e5ca108012d72edf8ee8152fbac8e271d818dc5",
+   "bytes": 50689
+  },
+  {
+   "path": "raw/DFF.csv",
+   "sha256": "1d0d666faeb786ec226bc4ce02c462bdbc24476d01fec344136a134cf646ffd3",
+   "bytes": 64037
+  },
+  {
+   "path": "raw/DFII10.csv",
+   "sha256": "25286b50f4cef5c5802bd343ec4373bb11e93ab41a3f620276f710c85d193f22",
+   "bytes": 45815
+  },
+  {
+   "path": "raw/DGS10.csv",
+   "sha256": "79d1271e0d4a0aa1c952d160a17982c687c7c6ce9297fd8d4606ba6846b210eb",
+   "bytes": 45243
+  },
+  {
+   "path": "raw/DGS2.csv",
+   "sha256": "60131269d1b180fa9aae2c52ad119039323112a275c98fd4bbcc5e861249f394",
+   "bytes": 45242
+  },
+  {
+   "path": "raw/DTWEXBGS.csv",
+   "sha256": "a4bbc89b9bcd5a8c3e126173858d896f59702facf4ce234f67f9d69e3147432f",
+   "bytes": 56118
+  },
+  {
+   "path": "raw/PAYEMS.csv",
+   "sha256": "d8e695a41ca67055223ab0b98a11a359de9036f04d18b8a5af9c32cf71bc819a",
+   "bytes": 2382
+  },
+  {
+   "path": "raw/PCOPPUSDM.csv",
+   "sha256": "8e69657fb96b2dae147107cd8200cba511b3bd1eb9513300920584d2ce52250d",
+   "bytes": 3814
+  },
+  {
+   "path": "raw/csi-000300.json",
+   "sha256": "21fef573e2a149979306e6a8d4eac00a0baffc03a06e925ee251328d37c9eca3",
+   "bytes": 898533
+  },
+  {
+   "path": "raw/csi-000688.json",
+   "sha256": "3264230d52cf86f652cf90424b31fd116501475e2e1527c2b25352539129300d",
+   "bytes": 647625
+  },
+  {
+   "path": "raw/csi-000906.json",
+   "sha256": "0040e72a3c8e893671e3e72b132c6618788544b84e978431ceea379c9d7bbf73",
+   "bytes": 900750
+  },
+  {
+   "path": "raw/csi-000922.json",
+   "sha256": "dd541653d3f2758059b0c34037688ed6cf167ad1e2dd2a85d3cb753c38ecd38b",
+   "bytes": 936717
+  },
+  {
+   "path": "raw/csi-H00300.json",
+   "sha256": "185e2d89aa0297757b00782db2be46d7f4dc8411ea666ce70d6adac0b8ec0d98",
+   "bytes": 953771
+  },
+  {
+   "path": "raw/curve-2016-01-01.json",
+   "sha256": "6f8e41047cd8da0d8125fac6558ec89c686f4f3f21031543834a32cdbfc22a01",
+   "bytes": 321262
+  },
+  {
+   "path": "raw/curve-2016-12-26.json",
+   "sha256": "8e3c6213a1a8f8e81a33999b96cb36b63302492f9f3457bcb414005badfaeccc",
+   "bytes": 325099
+  },
+  {
+   "path": "raw/curve-2017-12-21.json",
+   "sha256": "2c416b11fc4ed3d07a4697def7e34717fbdc23fb7eb76b1f8325d517e7e478a7",
+   "bytes": 325099
+  },
+  {
+   "path": "raw/curve-2018-12-16.json",
+   "sha256": "0f151459e35b80ce02329878a1b449e1f32846426fd429f60a39b7e2a34ae7e5",
+   "bytes": 325099
+  },
+  {
+   "path": "raw/curve-2019-12-11.json",
+   "sha256": "9e85af3197a3da20d2757d22954de780dcc6235c9cef5d5073b74df0c9d0ce93",
+   "bytes": 321262
+  },
+  {
+   "path": "raw/curve-2020-12-05.json",
+   "sha256": "a2f2f1b54b5f9709f2ad13289d3ec7f90a5de0f72883b46e98a6c42acc0a02bc",
+   "bytes": 321262
+  },
+  {
+   "path": "raw/curve-2021-11-30.json",
+   "sha256": "4adaac14b6a42e724c32f2416b4f115802f4ecd0b515a502ec8d20b0ce298201",
+   "bytes": 323820
+  },
+  {
+   "path": "raw/curve-2022-11-25.json",
+   "sha256": "6a4507f80f189cea51d950d53b87b56a2ad546cf9916835077967573da325ef8",
+   "bytes": 322541
+  },
+  {
+   "path": "raw/curve-2023-11-20.json",
+   "sha256": "82b47892beeac25561c897685a037d1cc9ac663fbf836d090ad6a835ae606d56",
+   "bytes": 325099
+  },
+  {
+   "path": "raw/curve-2024-11-14.json",
+   "sha256": "0fb4e0e11ab65dd90f102670dbc391b24455699b01ce5c1faebfe90047465eff",
+   "bytes": 319983
+  },
+  {
+   "path": "raw/curve-2025-11-09.json",
+   "sha256": "49179b357b99e2db429c86c3a423774f8fd4b75059d3d87d424a8a42439e2276",
+   "bytes": 319983
+  },
+  {
+   "path": "raw/curve-2026-11-04.json",
+   "sha256": "17a6e94f32a76d94fb1c9d0024fcaef86fceb10310bb877f7a32f7a471b28db9",
+   "bytes": 46277
+  },
+  {
+   "path": "raw/wind-bondtr.json",
+   "sha256": "dc15414621b0e51698e682bb4b2206f65c7c0a66f7259288374c22cf28f2a8eb",
+   "bytes": 17845
+  },
+  {
+   "path": "raw/wind-copper.json",
+   "sha256": "c10bedfcc4db5d1f6ab02d3bbfc5f09b6cc082e02e82abb7b0124d8e5d4452cb",
+   "bytes": 28525
+  },
+  {
+   "path": "raw/wind-credit.json",
+   "sha256": "ef598123e782c34d1317bdecd519b8d8d808870db830a7319c7bcfe52d776122",
+   "bytes": 15356
+  },
+  {
+   "path": "raw/wind-cycle.json",
+   "sha256": "03b626f8f8b6a37cb27807f99cec7a59760b82f91cdf3c9b058c5f4965a9d07e",
+   "bytes": 2570
+  },
+  {
+   "path": "raw/wind-fx.json",
+   "sha256": "7635e58f47bd461046b9325dfca64ad5dc5ad4fd1bbac567cbb0ae20d565380d",
+   "bytes": 65361
+  },
+  {
+   "path": "raw/wind-korea.json",
+   "sha256": "753659e7445e8c76ea81db6d68870e8469b807dd1a1c4492b94c69f9ec12a93c",
+   "bytes": 1264
+  },
+  {
+   "path": "raw/wind-loans.json",
+   "sha256": "fa0e9d7ccf444873e5e78d979be5fba05c596e4cd4c5c993d17ac0ef512cd14e",
+   "bytes": 11793
+  },
+  {
+   "path": "raw/wind-margin.json",
+   "sha256": "186942be4c66c8c6900bcd0c85b69f871a3ac7b30011739785037dbd9f1c300f",
+   "bytes": 127563
+  },
+  {
+   "path": "raw/wind-omo.json",
+   "sha256": "6189a9b0a816ba255665ab69ff56cbb53e1fda656f694a26c10203ecda47e9f0",
+   "bytes": 20356
+  },
+  {
+   "path": "raw/wind-rates.json",
+   "sha256": "d627269506d433d11aeb822f49f9d5425a583215a45776bda6e0711d4aba5e94",
+   "bytes": 97937
+  },
+  {
+   "path": "raw/wind-stocktr.json",
+   "sha256": "c95dab708665202a4795b611f5564b14e12ed4537276885821046fdf0f19c88e",
+   "bytes": 16580
+  },
+  {
+   "path": "raw/wind-style.json",
+   "sha256": "53266422011a7f35b1bc973d47b19c461cc087d136a4102c88ba87e5a1a2c37c",
+   "bytes": 6895
+  },
+  {
+   "path": "raw/wind-style2021.json",
+   "sha256": "83f0c051e00b3526fe8ceb508cbe82936798bd65d07679e7419046da37c3905d",
+   "bytes": 6636
+  },
+  {
+   "path": "raw/wind-style2023.json",
+   "sha256": "1406dca8aaaffe7466c1f6ee6bc19d6799e63724315c7be178651c9d3507ee1d",
+   "bytes": 6631
+  },
+  {
+   "path": "raw/wind-turnover.json",
+   "sha256": "670b86acad9a6fec14a736c419b39104ccbaf0fefd5262def0895a047b9cd5f0",
+   "bytes": 59254
+  },
+  {
+   "path": "raw/wind-valuation.json",
+   "sha256": "51fde4c81c246dca6c4e3eff7b384fd435d339ab4ce1e1e6ce6178a149a0ddb2",
+   "bytes": 945
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/补充-market.Wind.csv",
+   "sha256": "dbaadfdaff1283cfcf60fc11edf2e310f99a52d4211e052a6636da6ed8a8d891",
+   "bytes": 691502
+  },
+  {
+   "path": "../../reports/补充-market.新增贷款.csv",
+   "sha256": "b6a5f281fa08442748b06f7e9d0f77660951c8a1cddd2f86b9a0d4009266dc3c",
+   "bytes": 1867
+  },
+  {
+   "path": "../../reports/补充-market.中债.csv",
+   "sha256": "5afa602dd9de5718f1fb989c23cde406b3ec9e4a875543562b925cb17dff6879",
+   "bytes": 236002
+  },
+  {
+   "path": "../../reports/补充-market.估值.csv",
+   "sha256": "b5186552430a2219ef4cbd60c50d6920174730782cc130e2f572867883c2e8d2",
+   "bytes": 12365
+  },
+  {
+   "path": "../../reports/补充-market.股债.csv",
+   "sha256": "9855bcc88279d5e37f49b4c2754403bf48001c2484fa83b9cfcb6034214832ef",
+   "bytes": 5483
+  },
+  {
+   "path": "../../reports/补充-market.FRED.csv",
+   "sha256": "c9d0098360aede7fb6f06014f160a503d7611c7c52b7a93e4d34a9d7bc7d5b13",
+   "bytes": 1202410
+  },
+  {
+   "path": "../../reports/补充-market.中证.csv",
+   "sha256": "037d6a158f7e5caac05bf7407efcbaed3be20bdc6314cd52e80bf8042b5c0359",
+   "bytes": 658990
+  },
+  {
+   "path": "../../reports/补充-market.md",
+   "sha256": "950fd72b022fb37040acaa2b9711077a73d17eddc27f555858af0da17c3a74b6",
+   "bytes": 3255
+  }
+ ]
+}

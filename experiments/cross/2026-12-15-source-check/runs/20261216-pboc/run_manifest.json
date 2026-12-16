@@ -1,0 +1,248 @@
+{
+ "run_id": "20261216-pboc",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "pboc",
+ "information_cutoff": "2026-12-16 Asia/Shanghai",
+ "status": "DONE_WITH_LIMITS",
+ "requests": {
+  "index": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/index.html",
+  "y2020": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3959050/index.html",
+  "afre2020": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3959050/3959051/index.html",
+  "book_afre2020": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110510115085998.xls",
+  "loan2020": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3959050/3959053/index.html",
+  "book_loan2020": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816065225038.xls",
+  "y2021": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4184109/index.html",
+  "afre2021": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4184109/4184110/index.html",
+  "book_afre2021": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110509591087259.xls",
+  "loan2021": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4184109/4184113/index.html",
+  "book_loan2021": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816273553641.xlsx",
+  "y2022": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4458449/index.html",
+  "afre2022": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4458449/4458450/index.html",
+  "book_afre2022": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110416594167877.xlsx",
+  "loan2022": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4458449/4458453/index.html",
+  "book_loan2022": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816420126728.xls",
+  "y2023": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4780803/index.html",
+  "afre2023": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4780803/4780804/index.html",
+  "book_afre2023": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110415542112867.xlsx",
+  "loan2023": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4780803/4780807/index.html",
+  "book_loan2023": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111817162649674.xlsx",
+  "y2024": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5225358/index.html",
+  "afre2024": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5225358/5225359/index.html",
+  "book_afre2024": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111416252488839.xlsx",
+  "loan2024": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5225358/5225362/index.html",
+  "book_loan2024": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111817274124837.xlsx",
+  "y2025": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/index.html",
+  "afre2025": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/5570885/index.html",
+  "book_afre2025": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/02/2026021418235592487.xlsx",
+  "loan2025": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/5570888/index.html",
+  "book_loan2025": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/01/2026011517314370061.xlsx",
+  "y2026": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/index.html",
+  "afre2026": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/shrzgm/index.html",
+  "book_afre2026": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418364091718.xlsx",
+  "loan2026": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/jrjgxdsztj/index.html",
+  "book_loan2026": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121419245189375.xlsx"
+ },
+ "encoding": "raw/*.json content is the original response in Base64",
+ "history": [
+  "央行统计页及 14 份附件取数成功，兼容 2020 年双语表头，清洗 2022 年余额非断行空格后校验全表数值。"
+ ],
+ "limits": [
+  "当前版本，非首发档案",
+  "收支表为月末余额",
+  "部分分项逐月加总与官方累计相差 1–2 亿元"
+ ],
+ "raw": [
+  {
+   "path": "raw/afre2020.json",
+   "sha256": "55ba4634c228079c46f1d9ffc15fe7acaac59c9658f000e5e04c8920276ec406",
+   "bytes": 34737
+  },
+  {
+   "path": "raw/afre2021.json",
+   "sha256": "1b2878868542601c288c7434d242d0d41ccfc6d6787f862749fe1677bad86fd8",
+   "bytes": 34737
+  },
+  {
+   "path": "raw/afre2022.json",
+   "sha256": "d84c303b80d8050d745796b141805bc77acf5b1dfce5365a20d2bdb0aae1fc21",
+   "bytes": 34741
+  },
+  {
+   "path": "raw/afre2023.json",
+   "sha256": "2c4061ad21e13fc0763ecc341b3f0e5166a2239c03d1f60fce57aae859112ee5",
+   "bytes": 34725
+  },
+  {
+   "path": "raw/afre2024.json",
+   "sha256": "bdb6fb4305cd6a5d27418e9a00d8341fe7cc3db3b2476b8727993b9d642a600f",
+   "bytes": 34681
+  },
+  {
+   "path": "raw/afre2025.json",
+   "sha256": "9e20447c912d557590a0d752cd2f60536b3991388090798db69640e4f4e820c8",
+   "bytes": 34697
+  },
+  {
+   "path": "raw/afre2026.json",
+   "sha256": "eb491c1b8829ba772e885ca9818a7b644e90c8599482a7c5d15875929d07e55b",
+   "bytes": 35078
+  },
+  {
+   "path": "raw/book_afre2020.json",
+   "sha256": "f72d040972b672574481b3f8b38aa00cb484863fb812f41d839ac2bb269c5d95",
+   "bytes": 22634
+  },
+  {
+   "path": "raw/book_afre2021.json",
+   "sha256": "c31a4d0cf1b4f666a7adf36de4a599c6e5e140c22932247d3be8a695f0773026",
+   "bytes": 41066
+  },
+  {
+   "path": "raw/book_afre2022.json",
+   "sha256": "e270ec30e2cb599fce91b49f56ef0208bbbc39b2ea429635b0ac0b5ef943b5cd",
+   "bytes": 19091
+  },
+  {
+   "path": "raw/book_afre2023.json",
+   "sha256": "3165231dcbe9ceea01bcbbc70654ea42a468aa967f6da06cea4636fa4608ce02",
+   "bytes": 19175
+  },
+  {
+   "path": "raw/book_afre2024.json",
+   "sha256": "37e3e6358d3e6f17e67c5dcfeeb931a681293b0614a2680c0b345a14c30b8e71",
+   "bytes": 20507
+  },
+  {
+   "path": "raw/book_afre2025.json",
+   "sha256": "7bb9249ae28415a634b5643dcf6371de6ba077a7a12989cf06d687472705b400",
+   "bytes": 17367
+  },
+  {
+   "path": "raw/book_afre2026.json",
+   "sha256": "a19051c568b8fc85090ea2f4f783824d1144b718a3265fc8bb5f4ddc62234e9d",
+   "bytes": 17423
+  },
+  {
+   "path": "raw/book_loan2020.json",
+   "sha256": "cb50940ea77dce50beed99673eab67041f27aa50127e5ade242e864eeb565f64",
+   "bytes": 30826
+  },
+  {
+   "path": "raw/book_loan2021.json",
+   "sha256": "b3cfb2d07f85df6709deded7cfacd1d4c19ccfc7d22a646c623b1b38aa98f379",
+   "bytes": 26347
+  },
+  {
+   "path": "raw/book_loan2022.json",
+   "sha256": "5b4caf9112fb086c911d2748df923fe6cf165854fe7006cd62c6be0b899540f6",
+   "bytes": 69738
+  },
+  {
+   "path": "raw/book_loan2023.json",
+   "sha256": "e18ceee671239f184be99fc5b59d55dfd5876ce602f8322cf467f76b1140f848",
+   "bytes": 27219
+  },
+  {
+   "path": "raw/book_loan2024.json",
+   "sha256": "68ddd34917ac00db81d755f915ada3c0cf36fb1b49f694a38280c8ce3d07ab58",
+   "bytes": 26003
+  },
+  {
+   "path": "raw/book_loan2025.json",
+   "sha256": "b70bc85a39f5eada5a9b5ff6ac63d9dca5be30c482cc6a5321bdb23a47e0135b",
+   "bytes": 24239
+  },
+  {
+   "path": "raw/book_loan2026.json",
+   "sha256": "07a5f7ae46a91238d412dab7889c79f72e3e0badbf1e1a668d43336143ff4105",
+   "bytes": 23935
+  },
+  {
+   "path": "raw/index.json",
+   "sha256": "e71f274e0b13bd777d760955a7a503bed3283b81594ccb367ca7d8819e9aee5c",
+   "bytes": 118853
+  },
+  {
+   "path": "raw/loan2020.json",
+   "sha256": "0c770c4ec8e63f9ce9d11eea980a5ebfa3e5e1581594e0733567336090a8b6da",
+   "bytes": 41861
+  },
+  {
+   "path": "raw/loan2021.json",
+   "sha256": "90bf3dcdf10e5b4bd99a89c19c78be385dee3d0b7192405c6657f22f565f29ae",
+   "bytes": 41873
+  },
+  {
+   "path": "raw/loan2022.json",
+   "sha256": "818cc0b6847ae881a46f2d3034b314e1f8c993500ec06759fca778cf39594ae0",
+   "bytes": 41861
+  },
+  {
+   "path": "raw/loan2023.json",
+   "sha256": "d2cffd9983ab468ca1be23e6acf9c8cbc1c3dca929a765d6a14c6c7bb0c23e9c",
+   "bytes": 41873
+  },
+  {
+   "path": "raw/loan2024.json",
+   "sha256": "4d3a01236a658d39b638b5e55f7fd7306baddff5c9205e0e04d304a40624f29c",
+   "bytes": 41873
+  },
+  {
+   "path": "raw/loan2025.json",
+   "sha256": "a438bfb1b2725515124fdbb7fc1dd47be4049a1992c67952201885943f6bc78f",
+   "bytes": 41873
+  },
+  {
+   "path": "raw/loan2026.json",
+   "sha256": "32133740b40835b7b3f03c32021f5869109aed49bcf637098d70e258f345b213",
+   "bytes": 42030
+  },
+  {
+   "path": "raw/y2020.json",
+   "sha256": "a782356131273e361e95c51689175cfea94cb08e422cf70354c598b1101dd5a5",
+   "bytes": 50329
+  },
+  {
+   "path": "raw/y2021.json",
+   "sha256": "2e9bc3db0c54a57aa836288c68d119e8f5c07539fd4753805db48d100a1ad1d0",
+   "bytes": 50329
+  },
+  {
+   "path": "raw/y2022.json",
+   "sha256": "90a82b15f2d297d553028db311e9767c2dd53ed4da6983860092ea0cac199b03",
+   "bytes": 50329
+  },
+  {
+   "path": "raw/y2023.json",
+   "sha256": "ed7fb832feb10fb25c366a441eeee6df212f55a6d597ab3b20e27f2cb4686a5a",
+   "bytes": 49249
+  },
+  {
+   "path": "raw/y2024.json",
+   "sha256": "b2f6f5ad7ad035c24ed434161139fc6eeacef84cf0bbd3b1965ba1a7e22193bd",
+   "bytes": 47925
+  },
+  {
+   "path": "raw/y2025.json",
+   "sha256": "ca7c6cd87945a8d74e22aa7973511db5738844045bb69e77991d0f2dd45f6742",
+   "bytes": 45573
+  },
+  {
+   "path": "raw/y2026.json",
+   "sha256": "78a0c9c9e56fce2d676d0ed4c371b36f72a132750eea8cef7e0f8cced871914b",
+   "bytes": 46763
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/补充-pboc.csv",
+   "sha256": "b5b71b5dd44c7c552aa8460bbf22ad7e2d90433923f8b92a2a3de0034a7b17b7",
+   "bytes": 7919
+  },
+  {
+   "path": "../../reports/补充-pboc.md",
+   "sha256": "dd1eca64c3c02b3896cefabc522f7d1735c49019eea272707d50f6bcdf6a0e3a",
+   "bytes": 2100
+  }
+ ]
+}

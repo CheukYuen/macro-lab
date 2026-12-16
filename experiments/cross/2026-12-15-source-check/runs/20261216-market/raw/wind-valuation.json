@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "requestId": "d238a5e3c622711e6a951621f43529f2"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"data\":{\"data\":[{\"columns\":[{\"name\":\"Wind代码\",\"type\":\"string\"},{\"name\":\"证券简称\",\"type\":\"string\"},{\"name\":\"2026年12月15日市盈率\",\"type\":\"number\",\"unit\":\"倍\"},{\"name\":\"2026年12月15日市净率\",\"type\":\"number\",\"unit\":\"倍\"},{\"name\":\"2026年12月15日股息率\",\"type\":\"number\",\"unit\":\"%\"}],\"rows\":[[\"000906.SH\",\"中证800\",14.5277,1.4452,2.7139],[\"399300.SZ\",\"沪深300\",13.1785,1.367,2.9628]]}]},\"error\":null}"
+    }
+  ],
+  "isError": false,
+  "cli_meta": {
+    "schema_version": "1.0",
+    "server_type": "index_data",
+    "tool_name": "get_index_fundamentals",
+    "completeness": "not_asserted",
+    "tables": [
+      {
+        "path": "$.data.data[0]",
+        "actual_row_count": 2
+      }
+    ],
+    "warnings": []
+  }
+}
