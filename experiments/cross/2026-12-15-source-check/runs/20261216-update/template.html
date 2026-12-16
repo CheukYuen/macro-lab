@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宏观数据总览 · Macro Lab</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162d38;--muted:#506874;--line:#dce5e6;--teal:#00695c;--red:#ab452d}
+body{margin:0;background:#f4f7f6;color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1140px;margin:auto;padding:0 28px}
+header{border-bottom:1px solid var(--line);background:white}
+header>div,.flex,.toolbar,.row,summary{display:flex;align-items:center;gap:12px}
+header>div{height:57px}
+.logo{display:flex;align-items:end;gap:3px;height:20px}
+.logo i{width:5px;background:var(--teal);height:9px}.logo i+i{height:15px}.logo i:last-child{height:20px}
+.brand{letter-spacing:2px;font-weight:750}
+.right{margin-left:auto}a,button{cursor:pointer;color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+h1{margin:26px 0 3px;font-size:28px;letter-spacing:.03em}
+p,small,.muted{margin:0;color:var(--muted);font-size:13px}
+button,select,input{font:inherit;background:none;border:0;padding:0}
+button:hover{color:#004c45}
+nav{display:grid;grid-template-columns:repeat(5,1fr);margin:18px 0;gap:10px}
+nav button{background:white;text-align:left;border:1px solid var(--line);border-radius:10px;color:var(--muted);padding:12px 18px}
+nav b{display:block;font-weight:600;line-height:1.25;font-size:28px;color:var(--ink);margin-bottom:3px}
+nav button[aria-pressed=true]{background:#e2f2ee;border-color:var(--teal);color:var(--teal)}
+nav button[aria-pressed=true] b{color:inherit}
+nav button:hover{border-color:var(--teal)}
+nav button:nth-child(3) b,.wind{color:var(--red)}
+nav button:nth-child(4) b,.part{color:#935900}
+.toolbar{gap:8px;flex-wrap:wrap;margin:20px 0 12px}
+input,select{border:1px solid #ccdada;border-radius:7px;padding:0 11px;height:39px;background:white;color:var(--ink)}
+input{flex:1;min-width:180px}select{min-width:106px}#reset{padding:5px 7px}
+#info{margin-bottom:9px;font-size:13px}
+#list{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+details+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;min-height:56px;padding:10px 18px;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"";width:7px;height:7px;border-right:2px solid #61837f;border-bottom:2px solid #61837f;transform:rotate(-45deg);flex:none}
+details[open]>summary:before{transform:rotate(45deg)}
+summary:hover,.row:hover{background:#f6faf9}
+.cat[open]>summary{background:#edf5f3}
+summary strong{min-width:120px;font-weight:600;font-size:16px}
+.num{color:#65827e;font:12px monospace}
+.badge{border-radius:5px;padding:1px 7px;background:#e9f1f0;color:#275c58;white-space:nowrap;font-size:13px}
+.preview{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.grid{display:grid;grid-template-columns: minmax(150px,1.45fr) minmax(176px,1fr) 42px minmax(160px,1fr) minmax(90px,.65fr) 90px;align-items:center;padding:10px 24px 10px 46px;gap:9px;width:100%;text-align:left}
+.example{color:var(--teal);font-weight:600;overflow-wrap:anywhere}
+.example small{font-size:12px;color:#3f6b67;font-weight:400}
+.head{font-size:12px;background:#fafbf9;color:var(--muted)}
+.row{border-top:1px solid #edf1f1;cursor:pointer;color:var(--ink)}
+.row>span:first-child{font-weight:500}
+.row[aria-expanded=true]{color:var(--teal);background:#f7fbfa}
+.src{padding:12px 26px 12px 46px;background:#f7fbfa}
+.src>div{padding:6px 0}.src>div+div{border-top:1px dashed #c9d8d5}
+.src a,.src small{font-size:12px;overflow-wrap:anywhere}
+.src p{padding:2px 0}.gap{padding:18px 24px;border-bottom:1px solid var(--line)}
+sup{color:var(--teal);font-size:11px;margin-left:4px}
+footer{padding:18px 0 40px}
+footer summary{padding:0;min-height:32px;color:var(--teal)}
+footer p{max-width:920px;margin:6px 0}
+@media(max-width:910px){
+main,header>div{padding:0 14px}nav{gap:5px}nav button{padding:9px 6px;font-size:12px}nav b{font-size:23px}
+summary{padding:10px 12px;gap:9px}summary strong{min-width:0;font-size:15px}
+.preview{display:none}.grid{grid-template-columns:1fr auto auto;padding:10px 14px;font-size:13px;gap:4px 12px}
+.row>span:first-child{grid-column:1/4}
+.row .example{grid-row:2;grid-column:1/3;font-size:15px}
+.row>span:last-child{grid-row:2;grid-column:3;text-align:right}
+.row>span:nth-child(2),.row>span:nth-child(3),.row>span:nth-child(5){grid-row:3}
+.row>span:nth-child(2){font-size:12px;color:var(--muted)}.src{padding:8px 14px}
+.head{display:none}input{flex-basis:100%}select{min-width:0;flex:1;padding:0 4px;font-size:13px}.toolbar{gap:5px}
+nav{grid-template-columns:repeat(3,1fr)}nav button:first-child{grid-row:span 2}nav button:first-child b{font-size:30px}
+#info{gap:6px}header small,.num{display:none}.gap{padding:14px}
+}
+</style>
+<header><div><span class="logo"><i></i><i></i><i></i></span><span class="brand">MACRO LAB</span><small>数据目录</small>
+<a class="right" href="数据台账.csv" download>下载详细台账 ↓</a></div></header>
+<main>
+<h1>宏观数据总览</h1>
+<p>截至 2026 年 12 月 16 日 · 样例取自各来源的区间末期。点击数字筛选，展开指标查看各来源。</p>
+<nav id="metrics" aria-label="按 Wind 依赖筛选"></nav>
+<div class="toolbar">
+<input type="search" id="search" placeholder="搜索指标、代码或来源" aria-label="搜索指标、代码或来源">
+<select id="region" aria-label="区域"></select>
+<select id="freq" aria-label="频率"></select>
+<select id="source" aria-label="来源"></select>
+<button id="reset">重置</button>
+</div>
+<div class="flex" id="info"><span class="muted" id="count"></span><button class="right" id="toggle">全部展开</button></div>
+<div id="list"></div>
+<footer>
+<details><summary>统计口径与使用说明</summary>
+<p>样例为本地最新非空观测，未完月只反映已取得的日期。70 城以北京为例。bp 表示基点，100 bp 等于 1 个百分点。金额保持台账原单位。<br>同一指标、口径和频率只计一项。城市面板按指标计，成交量与收盘价分列。区间取实际非空值的首末期，不保证中间连续，也不代表最新权限、可取上限或历史发布时点。</p>
+<p>通常显示跨度最长的来源。同跨度依次比较有效观测数、末期，仍相同则优先非 Wind。选择来源后仅展示该来源的区间，点开仍可查看全部来源。点开指标可查看原始字段、单位、口径限制与本地证据。</p>
+<p>“非 Wind 可覆盖”表示现有非 Wind 样本覆盖了项目已取得的全部期标。按本地已获取日期衡量 Wind 依赖，含基于 Wind 的衍生项。日期有重叠不表示数值、算法或换月规则相同。所列数量不能换算为 Wind 积分。其他数据源也可能需要授权。</p>
+<p>待补按项目已记录的问题分组，包含部分历史缺失。指标与缺口分开计数。未返回数据的接口另见台账。已排除一致预期、未经确认的 peg 字段和无有效值的查询。</p>
+</details>
+<p>数据来源包括国家统计局、中国人民银行、财政部、Choice、万得 Wind 金融数据服务、同花顺金融数据 API 等。<a href="../README.md">实验索引 ↗</a></p>
+</footer></main>
+<script>
+const records=/*RECORDS*/;
+const $=id=>document.getElementById(id);
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const data=new Map(), gaps=records.filter(r=>r.状态==='待补');
+for(const r of records.filter(r=>r.来源排序)){
+ const key=[r.分类,r.指标,r.频率].join('|');
+ if(!data.has(key))data.set(key,[]);
+ data.get(key).push(r);
+}
+const all=[...data.values()], full=all.flat();
+const options=(id,title,values)=>$(id).replaceChildren(...[new Option(title,''),...[...new Set(values)].map(v=>new Option(v,v))]);
+options('region','全部区域',full.map(r=>r.区域));
+options('freq','全部频率',['日','周','月','季','年']);
+options('source','全部来源',full.map(r=>r.来源));
+const tabs=['已获取','非 Wind 可覆盖','仅 Wind','部分日期仅 Wind','待补问题'];
+const mode=r=>r.Wind依赖==='仅Wind'?2:r.Wind依赖==='部分日期仅Wind'?3:1;
+let active=0;
+const examples=['GDP · 青年失业率 · 社零 · 进出口','CPI · PPI · PMI · 产能利用率','制造业投资 · 基建 · 全国新房均价 · 70城房价','预算收支 · 地方专项债 · 中央国债','M1 · M2 · 社融 · 信贷结构','逆回购 · DR001 · DR007 · LPR','国债收益率 · 期限利差 · 信用利差','宽基指数 · 估值 · 换手率 · 股债相关性','人民币 · 美债 · 非农 · 韩国出口','黄金主连 · 沪铜 · 布伦特原油'];
+const categories=[...new Set(all.map(a=>a[0].分类))];
+function example(r){
+ const city=r.样例城市?esc(r.样例城市)+' ':'';
+ const value=Number(r.样例值).toLocaleString('zh-CN',{maximumFractionDigits:8});
+ const unit=r.单位==='%'?'%':' <small>'+esc(r.单位==='系数'?'无单位':r.单位)+'</small>';
+ return '<span class="example">'+city+value+unit+'</span>';
+}
+function detail(rows){
+ return rows.map(r=>{
+ const links=r.证据路径.map(p=>'<a href="'+esc(encodeURI(p))+'">'+esc(p.split('/').pop())+' ↗</a>').join('　');
+ return '<div><b>'+esc(r.来源)+'</b>　'+esc(r.起始+' 至 '+r.截止)+'　'+esc(r.样例期)+' 样例 '+example(r)+'　'+Number(r.有效观测).toLocaleString()+' 条 · '+r.期数+' 期 · '+r.方式+
+ '<p>'+esc([r.连续性说明,r.限制,r.来源==='Wind'&&+r.Wind独有期数?'仅 Wind 覆盖 '+r.Wind独有期数+' 期':''].filter(Boolean).join('。'))+'</p>'+
+ '<small>'+esc([r.代码,r.原始字段].filter(Boolean).join(' · '))+'</small>　'+links+'</div>';
+ }).join('');
+}
+function row(a){
+ const r=a.find(r=>r.来源===$('source').value)||a[0];
+ const badge=mode(r)===2?'<span class="wind">仅 Wind</span>':mode(r)===3?'<span class="part">部分仅 Wind</span>':r.Wind依赖==='另有Wind'?'另有 Wind':'—';
+ return '<button class="grid row" aria-expanded="false"><span>'+esc(r.指标)+'</span><span>'+r.起始+' – '+r.截止+'</span><span>'+r.频率+'</span>'+example(r)+'<span>'+esc(r.来源)+(a.length>1?'<sup>+'+(a.length-1)+'</sup>':'')+'</span><span>'+badge+'</span></button><div class="src" hidden>'+detail(a)+'</div>';
+}
+function aliases(name){
+ if(name.includes('青年失业率'))return '青少年失业率 16-24岁';
+ if(/^(进|出)口同比/.test(name))return '进出口 外贸';
+ if(name.includes('二手住宅价格'))return '房价 二手房 房地产价格';
+ if(name.includes('新建商品住宅累计成交均价'))return '房价 全国房价 新房均价 房地产价格';
+ return '';
+}
+function render(){
+ $('metrics').innerHTML=tabs.map((title,i)=>'<button aria-pressed="'+(active===i)+'" data-i="'+i+'"><b>'+(i===4?gaps.length:i===0?all.length:all.filter(a=>mode(a[0])===i).length)+'</b>'+title+'</button>').join('');
+ const q=$('search').value.trim().toLowerCase().replace(/\s+/g,'').replace('市盈率','pe').replace('央行','人民银行').replace('社零','社会消费品零售总额'), source=$('source').value, gap=active===4;
+ const found=all.filter(a=>(!active||active===mode(a[0]))&&a.some(r=>
+  (!source||source===r.来源)&&(!$('freq').value||$('freq').value===r.频率)&&(!$('region').value||$('region').value===r.区域)&&
+  [r.指标,r.分类,r.来源,r.代码,r.原始字段,aliases(r.指标)].join(' ').toLowerCase().replace(/\s+/g,'').replace('市盈率','pe').includes(q)));
+ const expand=q||source||$('freq').value||$('region').value||active;
+ for(const id of ['region','freq','source','search'])$(id).disabled=gap;
+ $('count').textContent=gap?'待补问题 · 不计入已获取总数':found.length+' 项 · '+(source?'显示 '+source+' 实取区间':'优先显示历史最长的来源');
+ $('toggle').hidden=gap||!found.length;
+ $('list').innerHTML=gap?gaps.map(r=>'<div class="gap"><b>'+esc(r.指标)+'</b><p>'+esc(r.限制)+'</p></div>').join(''):
+ categories.map((c,i)=>{
+ const items=found.filter(a=>a[0].分类===c);
+ if(!items.length)return '';
+ return '<details class="cat" '+(expand?'open':'')+'><summary><span class="num">'+String(i+1).padStart(2,'0')+'</span><strong>'+esc(c)+'</strong><span class="preview muted">'+(expand?'':examples[i])+'</span><span class="badge right">'+items.length+' 项</span></summary><div class="grid head"><span>指标</span><span>实际区间</span><span>频率</span><span>末期样例 · 单位</span><span>来源</span><span>Wind 依赖</span></div>'+items.map(row).join('')+'</details>';
+ }).join('')||'<div class="gap">未找到符合条件的指标，可重置筛选。</div>';
+ sync();
+}
+function sync(){$('toggle').textContent=document.querySelector('.cat:not([open])')?'全部展开':'全部折叠'}
+$('list').addEventListener('toggle',sync,true);
+$('toggle').onclick=()=>{const open=!!document.querySelector('.cat:not([open])');document.querySelectorAll('.cat').forEach(el=>el.open=open);sync()};
+$('list').onclick=e=>{const b=e.target.closest('.row');if(b){const d=b.nextElementSibling;d.hidden=!d.hidden;b.setAttribute('aria-expanded',!d.hidden)}};
+function select(i){active=i;for(const id of ['region','freq','source','search'])$(id).value='';render()}
+$('metrics').onclick=e=>{const b=e.target.closest('button');if(b)select(+b.dataset.i)};
+$('reset').onclick=()=>select(0);
+$('search').oninput=render;
+for(const id of ['region','freq','source'])$(id).onchange=render;
+render();
+</script>
+</html>

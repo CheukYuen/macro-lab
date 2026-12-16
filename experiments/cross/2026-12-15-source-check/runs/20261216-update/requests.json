@@ -1,0 +1,105 @@
+{
+  "trade": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "7e11b47c828d4e4e925f1c5a98305558",
+      "indicatorIds": [
+        "788f44b0f310403fbd308b77d6f83890",
+        "cc1ac699bc4f4cd7aa5c2b7a1e643259"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202610MM-202611MM"
+      ]
+    }
+  },
+  "jobs": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndexTreeAsync?pid=e69d8b62991649d4b278e0445bcc0cd0&code=1",
+    "body": null
+  },
+  "jobs0": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=ee3b7046b390415b9b7745e3d16f6052&dt=&name=",
+    "body": null
+  },
+  "area": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=e9bb62c29eaa49f0b6e88548fc3924aa&dt=&name=",
+    "body": null
+  },
+  "sales": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/new/queryIndicatorsByCid?cid=9756d668012e4c96807ef1ea1749319c&dt=&name=",
+    "body": null
+  },
+  "jobs0_values": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "ee3b7046b390415b9b7745e3d16f6052",
+      "indicatorIds": [
+        "bd6da1abb26046c2acb38aa701d90e86"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202312MM-202611MM"
+      ]
+    }
+  },
+  "area_values": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "e9bb62c29eaa49f0b6e88548fc3924aa",
+      "indicatorIds": [
+        "d324a9c4f1a34dd2b38a85e979a54554"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202101MM-202611MM"
+      ]
+    }
+  },
+  "sales_values": {
+    "url": "https://data.stats.gov.cn/dg/website/publicrelease/web/external/stream/esData",
+    "body": {
+      "cid": "9756d668012e4c96807ef1ea1749319c",
+      "indicatorIds": [
+        "375ffa7283dd458c9a3bcb1f4929537e"
+      ],
+      "daCatalogId": "",
+      "showType": "1",
+      "rootId": "fc982599aa684be7969d7b90b1bd0e84",
+      "das": [
+        {
+          "text": "全国",
+          "value": "000000000000"
+        }
+      ],
+      "dts": [
+        "202101MM-202611MM"
+      ]
+    }
+  },
+  "customs": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_ECONOMY_CUSTOMS&columns=ALL&sortColumns=REPORT_DATE&sortTypes=-1&pageNumber=1&pageSize=23&source=WEB&client=WEB",
+  "release": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html"
+}

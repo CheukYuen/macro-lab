@@ -18,9 +18,9 @@ class CatalogTest(unittest.TestCase):
         cls.main = [r for r in cls.rows if r["来源排序"] == "1"]
 
     def test_snapshot(self):
-        self.assertEqual(len(self.main), 219)
+        self.assertEqual(len(self.main), 225)
         self.assertEqual(Counter(r["Wind依赖"] for r in self.main),
-                         {"无Wind": 177, "另有Wind": 4, "仅Wind": 35, "部分日期仅Wind": 3})
+                         {"无Wind": 183, "另有Wind": 4, "仅Wind": 35, "部分日期仅Wind": 3})
         self.assertEqual({r["指标"]: int(r["Wind独有期数"]) for r in self.main
                           if r["Wind依赖"] == "部分日期仅Wind"},
                          {"沪铜主连收盘": 1, "7天逆回购固定利率": 663, "布伦特原油连续期货收盘": 33})
@@ -57,11 +57,25 @@ class CatalogTest(unittest.TestCase):
             self.assertNotIn(row["单位"], ("", "未标", "原值"))
             values[row["指标"], row["来源"], row["频率"]] = (
                 float(row["样例值"]), row["单位"], row["样例城市"])
-        self.assertEqual(len(values), 248)
+        self.assertEqual(len(values), 256)
         self.assertEqual(values["实际GDP同比", "统计局", "季"], (4.5, "%", ""))
         self.assertEqual(values["70城二手住宅价格环比", "统计局", "月"], (-0.4, "%", "北京"))
         self.assertEqual(values["沪金主连收盘", "新浪期货", "日"], (798.66, "元/克", ""))
         self.assertEqual(values["资金利率减同期限政策利率", "Wind", "日"], (-0.41, "bp", ""))
+
+    def test_youth_trade_and_housing(self):
+        def sample(name):
+            row, = [r for r in self.main if r["指标"] == name]
+            return row["截止"], float(row["样例值"]), row["单位"]
+
+        self.assertEqual(sample("全国城镇青年失业率（16—24岁，不含在校生）"), ("2026-10", 17.2, "%"))
+        self.assertEqual(sample("出口同比（美元）"), ("2026-11", 30.2, "%"))
+        self.assertEqual(sample("进口同比（美元）"), ("2026-11", 41.8, "%"))
+        self.assertEqual(sample("出口同比（人民币）"), ("2026-11", 23.4, "%"))
+        self.assertEqual(sample("进口同比（人民币）"), ("2026-11", 34.3, "%"))
+        self.assertEqual(sample("全国新建商品住宅累计成交均价"), ("2026-11", 10116.64, "元/平方米"))
+        self.assertEqual(sample("70城二手住宅价格同比中位数"), ("2026-11", -4.1, "%"))
+        self.assertEqual(sample("70城二手住宅价格环比中位数"), ("2026-11", -0.3, "%"))
 
     def test_html_consistency(self):
         html = (self.reports / "数据总览.html").read_text(encoding="utf8")
@@ -71,7 +85,7 @@ class CatalogTest(unittest.TestCase):
             paths = [(self.reports / f).resolve() for f in item["证据路径"]]
             item["证据路径"] = " | ".join(str(p.relative_to(REPO)) for p in paths)
             self.assertEqual(item, row)
-        run = self.root / "runs/20261216-catalog-2"
+        run = self.root / "runs/20261216-update"
         meta = json.loads((run / "run_manifest.json").read_text(encoding="utf8"))
         for output in meta["outputs"]:
             digest = hashlib.sha256((run / output["path"]).read_bytes()).hexdigest()
