@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "command": "symbol.search",
+  "data": {
+    "item": [],
+    "timestamp": 1797404427588
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "1c7afa2914454ab49c323058e3f070b4",
+    "count": 0,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}

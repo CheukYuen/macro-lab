@@ -1,0 +1,7 @@
+id,name,source,unit,frequency,query
+CUZL.SHF,沪铜主连,同花顺金融数据 API,元/吨,日,futures.daily
+AUZL.SHF,沪金主连,同花顺金融数据 API,元/克,日,futures.daily
+000300.SH,沪深300,同花顺金融数据 API,点,日,index.history-batch
+000906.SH,中证800,同花顺金融数据 API,点,日,index.history-batch
+883421.TI,同花顺全A(沪深),同花顺金融数据 API,点,日,index.history-batch
+883957.TI,同花顺全A(沪深京),同花顺金融数据 API,点,日,index.history-batch

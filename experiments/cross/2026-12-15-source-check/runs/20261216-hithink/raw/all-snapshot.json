@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "command": "index.snapshot",
+  "data": {
+    "item": [
+      {
+        "thscode": "883421.TI",
+        "ticker": "883421",
+        "volume": 90276154000,
+        "turnover": 1401642300000,
+        "last_price": 1202.126,
+        "price_change": -8.182,
+        "price_change_ratio_pct": -0.676026,
+        "open_price": 1202.106,
+        "high_price": 1213.545,
+        "low_price": 1192.644,
+        "prev_price": 1210.308
+      },
+      {
+        "thscode": "883957.TI",
+        "ticker": "883957",
+        "volume": 90761572000,
+        "turnover": 1410779000000,
+        "last_price": 1615.638,
+        "price_change": -10.478,
+        "price_change_ratio_pct": -0.644357,
+        "open_price": 1615.296,
+        "high_price": 1630.964,
+        "low_price": 1602.992,
+        "prev_price": 1626.116
+      }
+    ],
+    "timestamp": 1797407806000,
+    "total": 2
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "e71e3331daeb4f31b33cb0aa1322a61b",
+    "count": 2,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}

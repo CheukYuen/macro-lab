@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "command": "symbol.search",
+  "data": {
+    "item": [
+      {
+        "thscode": "161720_1.OF",
+        "ticker": "161720_1",
+        "name": "中证全指",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      }
+    ],
+    "timestamp": 1797404427588
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "ec25b061c3cc4f6e8cabde64b59dd20f",
+    "count": 1,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}

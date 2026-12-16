@@ -1,0 +1,136 @@
+{
+  "ok": true,
+  "command": "symbol.search",
+  "data": {
+    "item": [
+      {
+        "thscode": "000300.SH",
+        "ticker": "1B0300",
+        "name": "沪深300",
+        "exchange": "SH",
+        "asset_type": "a-share-index",
+        "currency": "CNY",
+        "list_date": "2005-04-08",
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "005850.OF",
+        "ticker": "005850",
+        "name": "沪深300",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "165310.SZ",
+        "ticker": "165310",
+        "name": "沪深300",
+        "exchange": "SZ",
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "165515_1.OF",
+        "ticker": "165515_1",
+        "name": "沪深300",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "399300.SZ",
+        "ticker": "399300",
+        "name": "沪深300",
+        "exchange": "SZ",
+        "asset_type": "a-share-index",
+        "currency": "CNY",
+        "list_date": "2005-04-08",
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "000176.OF",
+        "ticker": "000176",
+        "name": "沪深300A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "000613.OF",
+        "ticker": "000613",
+        "name": "沪深300A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "001015.OF",
+        "ticker": "001015",
+        "name": "沪深300A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "001016.OF",
+        "ticker": "001016",
+        "name": "沪深300C",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "001074.OF",
+        "ticker": "001074",
+        "name": "沪深300A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      }
+    ],
+    "timestamp": 1797404427124
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "9dd0c5bb07524bb5951fe21d792e19ee",
+    "count": 10,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}

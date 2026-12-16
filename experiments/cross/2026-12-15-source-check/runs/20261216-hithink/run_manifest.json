@@ -1,0 +1,275 @@
+{
+ "run_id": "20261216-hithink",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "hithink",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-16 Asia/Shanghai，日线截至 12-15",
+ "requests": [
+  {
+   "file": "main.json",
+   "args": "futures main-continuous --format json",
+   "rows": 91
+  },
+  {
+   "file": "search-DR001.json",
+   "args": "symbol search --q DR001 --limit 10 --format json",
+   "rows": 0
+  },
+  {
+   "file": "search-DR007.json",
+   "args": "symbol search --q DR007 --limit 10 --format json",
+   "rows": 0
+  },
+  {
+   "file": "search-国债净融资.json",
+   "args": "symbol search --q 国债净融资 --limit 10 --format json",
+   "rows": 0
+  },
+  {
+   "file": "search-基础设施投资.json",
+   "args": "symbol search --q 基础设施投资 --limit 10 --format json",
+   "rows": 0
+  },
+  {
+   "file": "search-全市场换手率.json",
+   "args": "symbol search --q 全市场换手率 --limit 10 --format json",
+   "rows": 0
+  },
+  {
+   "file": "search-前瞻市盈率.json",
+   "args": "symbol search --q 前瞻市盈率 --limit 10 --format json",
+   "rows": 0
+  },
+  {
+   "file": "search-中证全指.json",
+   "args": "symbol search --q 中证全指 --limit 10 --format json",
+   "rows": 1
+  },
+  {
+   "file": "search-沪深300.json",
+   "args": "symbol search --q 沪深300 --limit 10 --format json",
+   "rows": 10
+  },
+  {
+   "file": "search-中证800.json",
+   "args": "symbol search --q 中证800 --limit 10 --format json",
+   "rows": 10
+  },
+  {
+   "file": "search-南华工业品.json",
+   "args": "symbol search --q 南华工业品 --limit 10 --format json",
+   "rows": 0
+  },
+  {
+   "file": "search-CFETS.json",
+   "args": "symbol search --q CFETS --limit 10 --format json",
+   "rows": 10
+  },
+  {
+   "file": "search-同业存单.json",
+   "args": "symbol search --q 同业存单 --limit 10 --format json",
+   "rows": 10
+  },
+  {
+   "file": "search-全A.json",
+   "args": "symbol search --q 全A --limit 10 --format json",
+   "rows": 5
+  },
+  {
+   "file": "985.json",
+   "args": "symbol search --q 000985 --asset-type a-share-index --format json",
+   "rows": 0
+  },
+  {
+   "file": "all.json",
+   "args": "symbol search --q 全A --asset-type a-share-index --format json",
+   "rows": 2
+  },
+  {
+   "file": "CUZL.SHF.json",
+   "args": "futures daily --thscode CUZL.SHF --start 1704038400000 --end 1797350399999 --format json",
+   "rows": 714
+  },
+  {
+   "file": "AUZL.SHF.json",
+   "args": "futures daily --thscode AUZL.SHF --start 1704038400000 --end 1797350399999 --format json",
+   "rows": 715
+  },
+  {
+   "file": "early.json",
+   "args": "futures daily --thscode CUZL.SHF --start 1420041600000 --end 1704038399999 --format json",
+   "rows": 2184
+  },
+  {
+   "file": "retry.json",
+   "args": "futures daily --thscode CUZL.SHF --start 1796832000000 --end 1797264000000 --format json",
+   "rows": 3
+  },
+  {
+   "file": "snapshot.json",
+   "args": "index snapshot --thscodes 000300.SH,000906.SH --format json",
+   "rows": 2
+  },
+  {
+   "file": "history.json",
+   "args": "index history-batch --thscodes 000300.SH,000906.SH --start-ms 1704038400000 --end-ms 1797350399999 --format json",
+   "rows": 2
+  },
+  {
+   "file": "all-snapshot.json",
+   "args": "index snapshot --thscodes 883421.TI,883957.TI --format json",
+   "rows": 2
+  },
+  {
+   "file": "all-history-batch.json",
+   "args": "index history-batch --thscodes 883421.TI,883957.TI --start-ms 1704038400000 --end-ms 1797350399999 --format json",
+   "rows": 2
+  }
+ ],
+ "limits": [
+  "行情无全市场换手率或前瞻PE，宏观序列未找到",
+  "沪铜缺一天，黄金主连有97日差异"
+ ],
+ "history": [
+  "同花顺金融数据 API CLI 0.2.9，沪铜短窗重查仍缺 12-11。仅离线读取 Wind 和新浪对照。"
+ ],
+ "raw": [
+  {
+   "path": "raw/985.json",
+   "sha256": "7f5c4f3531c46b96582439ed927cdb6fdc35c9fb23522215f93e6564eda7d9d8",
+   "bytes": 272
+  },
+  {
+   "path": "raw/AUZL.SHF.json",
+   "sha256": "4e382052c090d8476769f46f5a17454f61a0afdf0dc5d8e38d0da1d60cb5799a",
+   "bytes": 188473
+  },
+  {
+   "path": "raw/CUZL.SHF.json",
+   "sha256": "538590e01fb1b4e15ff2c7ad1bd86bf3ca8cd63c5a503ee27b2fc7f5c22d47dd",
+   "bytes": 186373
+  },
+  {
+   "path": "raw/all-history-batch.json",
+   "sha256": "261fd33f38a3cde9bdcb9c6d88a8ba664d89a2d23eb6ece165caf6f2a9b5569d",
+   "bytes": 399911
+  },
+  {
+   "path": "raw/all-snapshot.json",
+   "sha256": "4d5eaddfe9577f5452df2a9daad8007d034a2f42d93f8a0eb4086be125e1a373",
+   "bytes": 1050
+  },
+  {
+   "path": "raw/all.json",
+   "sha256": "a12c339b5a8ace6514625a44dd70f35057d2369890f9948680475b4cbd348655",
+   "bytes": 957
+  },
+  {
+   "path": "raw/early.json",
+   "sha256": "fa21cbce2fe6f154028b41c3b11ca06f058f94914366f791d84883d98bb9a3d8",
+   "bytes": 567658
+  },
+  {
+   "path": "raw/history.json",
+   "sha256": "278ada66d8fb9219bb5fdcb6a4753337e48e8ab770b524efaa9bc4156a398661",
+   "bytes": 393266
+  },
+  {
+   "path": "raw/main.json",
+   "sha256": "cd480073eefcb0d4b68c402913161619ffc0eb15e16cacac04fac034680bc196",
+   "bytes": 28659
+  },
+  {
+   "path": "raw/retry.json",
+   "sha256": "4d531748ec5d0bb795aaf954826268c68f559b39aa15e2a58f1d9d95d0de6008",
+   "bytes": 1105
+  },
+  {
+   "path": "raw/search-CFETS.json",
+   "sha256": "33d7891dc6eb2791d8d0ec33092fb2e1f015fd85d1afd2e099749acfe53e9778",
+   "bytes": 3433
+  },
+  {
+   "path": "raw/search-DR001.json",
+   "sha256": "209d0b41bd06e7f3f800714783cc0178aef00629a1e0f3aa285acd070f51279f",
+   "bytes": 272
+  },
+  {
+   "path": "raw/search-DR007.json",
+   "sha256": "b574c8339fc98ef3784d636d1f22624bd9ef85626962626c704e9955696bd82c",
+   "bytes": 272
+  },
+  {
+   "path": "raw/search-中证800.json",
+   "sha256": "15c8c141b6b14d266e20d07627648216dd3edefb4774bc59a76411034b37622c",
+   "bytes": 3442
+  },
+  {
+   "path": "raw/search-中证全指.json",
+   "sha256": "298410279869b9cbb63bc43e7eb9444af2bd03b020a2c5d44e193b4321f3122d",
+   "bytes": 597
+  },
+  {
+   "path": "raw/search-全A.json",
+   "sha256": "9fead2a1a52a402212f6d0716f6ead184267c062d5ad37d85e4bc7caa2d95b4a",
+   "bytes": 1896
+  },
+  {
+   "path": "raw/search-全市场换手率.json",
+   "sha256": "2f7f30892f00158d6b705a7fb096035b929e8d054dabf80967b3229248ca40af",
+   "bytes": 272
+  },
+  {
+   "path": "raw/search-前瞻市盈率.json",
+   "sha256": "a3e424ec385e38b998317a6c5c5e01a9934823acc3115a92b7adb4d6d905e7c2",
+   "bytes": 272
+  },
+  {
+   "path": "raw/search-南华工业品.json",
+   "sha256": "ca96e6ceda9e0a135cbd9a2dd9f9103d4f17f6b2bc7d5ed0b2b941ba0630935c",
+   "bytes": 272
+  },
+  {
+   "path": "raw/search-同业存单.json",
+   "sha256": "5f0357d164db1f2d4cde8ed6c2922c92b86c2ec8609e2af147cae9d06661945c",
+   "bytes": 3447
+  },
+  {
+   "path": "raw/search-国债净融资.json",
+   "sha256": "171a574915fc16c9ac99ed6fd4ee8f62f431190c3f86ee5c40b6cd5e2dfbd174",
+   "bytes": 272
+  },
+  {
+   "path": "raw/search-基础设施投资.json",
+   "sha256": "cf2c6ab0477bc00b45a38e0f422f12366bac977e7c805b8ea843391414e5fa2b",
+   "bytes": 272
+  },
+  {
+   "path": "raw/search-沪深300.json",
+   "sha256": "04d8d7162fc2ab49b9884148691afe2f6382727903971ddd856a2950feb50d02",
+   "bytes": 3452
+  },
+  {
+   "path": "raw/snapshot.json",
+   "sha256": "8edb86dc4094177f286bfd449206f38424d7b22d9ad0623c22b6f834ffbe8fdd",
+   "bytes": 1028
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/补充-hithink.md",
+   "sha256": "ec758d1b772df3952233f3c514bc3ee611959e14100b6036bff012cae875f520",
+   "bytes": 1797
+  },
+  {
+   "path": "../../reports/补充-hithink.行情.csv",
+   "sha256": "a957720a5a73912baa0a9e2fd74a49c15e22e3c80deaabfc7b33012d793c91dc",
+   "bytes": 415566
+  },
+  {
+   "path": "../../reports/补充-hithink.差异.csv",
+   "sha256": "db1d79479708ca26dcbb2f346db1b940e4166771ee589d19eba85c8c942f7cba",
+   "bytes": 4028
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+  "ok": true,
+  "command": "symbol.search",
+  "data": {
+    "item": [
+      {
+        "thscode": "000906.SH",
+        "ticker": "1B0906",
+        "name": "中证800",
+        "exchange": "SH",
+        "asset_type": "a-share-index",
+        "currency": "CNY",
+        "list_date": "2007-01-15",
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "165521_1.OF",
+        "ticker": "165521_1",
+        "name": "中证800",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "001588.OF",
+        "ticker": "001588",
+        "name": "中证800A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "001589.OF",
+        "ticker": "001589",
+        "name": "中证800C",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "010673.OF",
+        "ticker": "010673",
+        "name": "中证800A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "010674.OF",
+        "ticker": "010674",
+        "name": "中证800C",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "013031.OF",
+        "ticker": "013031",
+        "name": "中证800A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "013032.OF",
+        "ticker": "013032",
+        "name": "中证800C",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "014226.OF",
+        "ticker": "014226",
+        "name": "中证800A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "014227.OF",
+        "ticker": "014227",
+        "name": "中证800C",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      }
+    ],
+    "timestamp": 1797404427124
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "c41b65f0ae0747ecbcb8d03987a6ba70",
+    "count": 10,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}

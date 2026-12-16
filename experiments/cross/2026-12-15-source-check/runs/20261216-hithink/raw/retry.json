@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "command": "futures.daily",
+  "data": {
+    "timestamp": 1797407786082,
+    "thscode": "CUZL.SHF",
+    "interval": "1d",
+    "item": [
+      {
+        "timestamp": 1796832000000,
+        "open_price": 94090,
+        "high_price": 94640,
+        "low_price": 92600,
+        "close_price": 93950,
+        "volume": 121312,
+        "turnover": 56831047000,
+        "open_interest": 192724
+      },
+      {
+        "timestamp": 1797177600000,
+        "open_price": 92690,
+        "high_price": 92920,
+        "low_price": 90530,
+        "close_price": 91020,
+        "volume": 123619,
+        "turnover": 56645088000,
+        "open_interest": 197692
+      },
+      {
+        "timestamp": 1797264000000,
+        "open_price": 90910,
+        "high_price": 90930,
+        "low_price": 88620,
+        "close_price": 90000,
+        "volume": 137384,
+        "turnover": 61611063000,
+        "open_interest": 191775
+      }
+    ]
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "a922449e0cf5456590b4c4e7466a6d30",
+    "count": 3,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}

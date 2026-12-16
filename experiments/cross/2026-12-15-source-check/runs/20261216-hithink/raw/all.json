@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "command": "symbol.search",
+  "data": {
+    "item": [
+      {
+        "thscode": "883421.TI",
+        "ticker": "883421",
+        "name": "同花顺全A(沪深)",
+        "exchange": null,
+        "asset_type": "a-share-index",
+        "currency": "CNY",
+        "list_date": "2023-12-04",
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "883957.TI",
+        "ticker": "883957",
+        "name": "同花顺全A(沪深京)",
+        "exchange": null,
+        "asset_type": "a-share-index",
+        "currency": "CNY",
+        "list_date": "2018-05-17",
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      }
+    ],
+    "timestamp": 1797404427124
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "f40e5cf6b6614a74ab6cf656796d1c7d",
+    "count": 2,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "command": "index.snapshot",
+  "data": {
+    "item": [
+      {
+        "thscode": "000300.SH",
+        "ticker": "1B0300",
+        "volume": 13801327000,
+        "turnover": 404373330000,
+        "last_price": 3995.2,
+        "price_change": 3.87,
+        "price_change_ratio_pct": 0.09696,
+        "open_price": 3967.76,
+        "high_price": 4013.08,
+        "low_price": 3965.31,
+        "prev_price": 3991.33
+      },
+      {
+        "thscode": "000906.SH",
+        "ticker": "1B0906",
+        "volume": 26746534000,
+        "turnover": 651461680000,
+        "last_price": 4431.75,
+        "price_change": 4.13,
+        "price_change_ratio_pct": 0.093278,
+        "open_price": 4402.5,
+        "high_price": 4459.95,
+        "low_price": 4399.21,
+        "prev_price": 4427.62
+      }
+    ],
+    "timestamp": 1797407749000,
+    "total": 2
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "16c2db9218c64b9997e29c4aa00fc708",
+    "count": 2,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}

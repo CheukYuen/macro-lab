@@ -1,0 +1,76 @@
+{
+  "ok": true,
+  "command": "symbol.search",
+  "data": {
+    "item": [
+      {
+        "thscode": "001838.OF",
+        "ticker": "001838",
+        "name": "安全A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "001877.OF",
+        "ticker": "001877",
+        "name": "安全A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "002181.OF",
+        "ticker": "002181",
+        "name": "大安全A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "883421.TI",
+        "ticker": "883421",
+        "name": "同花顺全A(沪深)",
+        "exchange": null,
+        "asset_type": "a-share-index",
+        "currency": "CNY",
+        "list_date": "2023-12-04",
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "883957.TI",
+        "ticker": "883957",
+        "name": "同花顺全A(沪深京)",
+        "exchange": null,
+        "asset_type": "a-share-index",
+        "currency": "CNY",
+        "list_date": "2018-05-17",
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      }
+    ],
+    "timestamp": 1797404427310
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "213567185555463386be64ee963d8c75",
+    "count": 5,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}

@@ -1,0 +1,7168 @@
+{
+  "ok": true,
+  "command": "futures.daily",
+  "data": {
+    "timestamp": 1797407748919,
+    "thscode": "AUZL.SHF",
+    "interval": "1d",
+    "item": [
+      {
+        "timestamp": 1704124800000,
+        "open_price": 481.24,
+        "high_price": 483.8,
+        "low_price": 480.82,
+        "close_price": 483.32,
+        "volume": 37149,
+        "turnover": 17920988000,
+        "open_interest": 102542
+      },
+      {
+        "timestamp": 1704211200000,
+        "open_price": 483.7,
+        "high_price": 484.26,
+        "low_price": 482,
+        "close_price": 483.58,
+        "volume": 103087,
+        "turnover": 49839219000,
+        "open_interest": 159693
+      },
+      {
+        "timestamp": 1704297600000,
+        "open_price": 480.8,
+        "high_price": 482.12,
+        "low_price": 478.9,
+        "close_price": 481.64,
+        "volume": 153003,
+        "turnover": 73495931000,
+        "open_interest": 162541
+      },
+      {
+        "timestamp": 1704384000000,
+        "open_price": 481.74,
+        "high_price": 483.18,
+        "low_price": 480.86,
+        "close_price": 482.38,
+        "volume": 94913,
+        "turnover": 45751565000,
+        "open_interest": 164224
+      },
+      {
+        "timestamp": 1704643200000,
+        "open_price": 481.5,
+        "high_price": 484.52,
+        "low_price": 480.06,
+        "close_price": 481.72,
+        "volume": 195026,
+        "turnover": 94065024000,
+        "open_interest": 166978
+      },
+      {
+        "timestamp": 1704729600000,
+        "open_price": 479.68,
+        "high_price": 482,
+        "low_price": 478.82,
+        "close_price": 481.02,
+        "volume": 130398,
+        "turnover": 62656130000,
+        "open_interest": 166784
+      },
+      {
+        "timestamp": 1704816000000,
+        "open_price": 481.2,
+        "high_price": 482.26,
+        "low_price": 479.76,
+        "close_price": 479.86,
+        "volume": 126122,
+        "turnover": 60677988000,
+        "open_interest": 169229
+      },
+      {
+        "timestamp": 1704902400000,
+        "open_price": 480.62,
+        "high_price": 481.48,
+        "low_price": 479.48,
+        "close_price": 480.24,
+        "volume": 115386,
+        "turnover": 55434805000,
+        "open_interest": 167979
+      },
+      {
+        "timestamp": 1704988800000,
+        "open_price": 480.28,
+        "high_price": 482.3,
+        "low_price": 477.68,
+        "close_price": 480.78,
+        "volume": 206543,
+        "turnover": 99129443000,
+        "open_interest": 171505
+      },
+      {
+        "timestamp": 1705248000000,
+        "open_price": 482.7,
+        "high_price": 484.4,
+        "low_price": 482.04,
+        "close_price": 483.58,
+        "volume": 183843,
+        "turnover": 88859615000,
+        "open_interest": 178695
+      },
+      {
+        "timestamp": 1705334400000,
+        "open_price": 483.58,
+        "high_price": 484,
+        "low_price": 482.92,
+        "close_price": 483.34,
+        "volume": 79238,
+        "turnover": 38299790000,
+        "open_interest": 180945
+      },
+      {
+        "timestamp": 1705420800000,
+        "open_price": 482,
+        "high_price": 483.18,
+        "low_price": 479.42,
+        "close_price": 479.66,
+        "volume": 194971,
+        "turnover": 93903329000,
+        "open_interest": 177231
+      },
+      {
+        "timestamp": 1705507200000,
+        "open_price": 480.94,
+        "high_price": 480.98,
+        "low_price": 478.06,
+        "close_price": 478.72,
+        "volume": 154120,
+        "turnover": 73892519000,
+        "open_interest": 173928
+      },
+      {
+        "timestamp": 1705593600000,
+        "open_price": 479.2,
+        "high_price": 480.74,
+        "low_price": 478.46,
+        "close_price": 480.36,
+        "volume": 102473,
+        "turnover": 49151876000,
+        "open_interest": 171230
+      },
+      {
+        "timestamp": 1705852800000,
+        "open_price": 481.7,
+        "high_price": 482.24,
+        "low_price": 478.64,
+        "close_price": 478.88,
+        "volume": 152765,
+        "turnover": 73434213000,
+        "open_interest": 169402
+      },
+      {
+        "timestamp": 1705939200000,
+        "open_price": 480.3,
+        "high_price": 480.3,
+        "low_price": 477.22,
+        "close_price": 479.18,
+        "volume": 119090,
+        "turnover": 57023401000,
+        "open_interest": 167077
+      },
+      {
+        "timestamp": 1706025600000,
+        "open_price": 478.52,
+        "high_price": 478.84,
+        "low_price": 477.74,
+        "close_price": 478.66,
+        "volume": 89558,
+        "turnover": 42843469000,
+        "open_interest": 163942
+      },
+      {
+        "timestamp": 1706112000000,
+        "open_price": 478.96,
+        "high_price": 479.16,
+        "low_price": 476.32,
+        "close_price": 476.84,
+        "volume": 158471,
+        "turnover": 75664927000,
+        "open_interest": 165828
+      },
+      {
+        "timestamp": 1706198400000,
+        "open_price": 476.84,
+        "high_price": 478.98,
+        "low_price": 476.4,
+        "close_price": 478.72,
+        "volume": 135260,
+        "turnover": 64643355000,
+        "open_interest": 161770
+      },
+      {
+        "timestamp": 1706457600000,
+        "open_price": 478.72,
+        "high_price": 480.44,
+        "low_price": 477.96,
+        "close_price": 480.04,
+        "volume": 125295,
+        "turnover": 60036136000,
+        "open_interest": 162194
+      },
+      {
+        "timestamp": 1706544000000,
+        "open_price": 480.08,
+        "high_price": 481.32,
+        "low_price": 479.12,
+        "close_price": 481,
+        "volume": 121527,
+        "turnover": 58374591000,
+        "open_interest": 163600
+      },
+      {
+        "timestamp": 1706630400000,
+        "open_price": 481.42,
+        "high_price": 482.74,
+        "low_price": 480.58,
+        "close_price": 481.58,
+        "volume": 145507,
+        "turnover": 70063621000,
+        "open_interest": 166590
+      },
+      {
+        "timestamp": 1706716800000,
+        "open_price": 482,
+        "high_price": 483.72,
+        "low_price": 481.58,
+        "close_price": 482.84,
+        "volume": 124204,
+        "turnover": 59948039000,
+        "open_interest": 170301
+      },
+      {
+        "timestamp": 1706803200000,
+        "open_price": 481.5,
+        "high_price": 484.9,
+        "low_price": 480.84,
+        "close_price": 484.82,
+        "volume": 154979,
+        "turnover": 74883973000,
+        "open_interest": 177788
+      },
+      {
+        "timestamp": 1707062400000,
+        "open_price": 484.56,
+        "high_price": 485.18,
+        "low_price": 481,
+        "close_price": 481.44,
+        "volume": 155373,
+        "turnover": 74976419000,
+        "open_interest": 167263
+      },
+      {
+        "timestamp": 1707148800000,
+        "open_price": 480.38,
+        "high_price": 481.86,
+        "low_price": 479.76,
+        "close_price": 480.66,
+        "volume": 86678,
+        "turnover": 41666189000,
+        "open_interest": 162750
+      },
+      {
+        "timestamp": 1707235200000,
+        "open_price": 480.1,
+        "high_price": 482.78,
+        "low_price": 480.1,
+        "close_price": 482.1,
+        "volume": 81489,
+        "turnover": 39270592000,
+        "open_interest": 162905
+      },
+      {
+        "timestamp": 1707321600000,
+        "open_price": 482.86,
+        "high_price": 484.28,
+        "low_price": 482.36,
+        "close_price": 483.54,
+        "volume": 68874,
+        "turnover": 33296206000,
+        "open_interest": 162056
+      },
+      {
+        "timestamp": 1708272000000,
+        "open_price": 480.96,
+        "high_price": 481.48,
+        "low_price": 479.66,
+        "close_price": 480.7,
+        "volume": 48395,
+        "turnover": 23255637000,
+        "open_interest": 157903
+      },
+      {
+        "timestamp": 1708358400000,
+        "open_price": 480.2,
+        "high_price": 481.06,
+        "low_price": 480.08,
+        "close_price": 480.42,
+        "volume": 50524,
+        "turnover": 24275186000,
+        "open_interest": 148828
+      },
+      {
+        "timestamp": 1708444800000,
+        "open_price": 481.4,
+        "high_price": 482.08,
+        "low_price": 480.3,
+        "close_price": 480.42,
+        "volume": 77555,
+        "turnover": 37319916000,
+        "open_interest": 145169
+      },
+      {
+        "timestamp": 1708531200000,
+        "open_price": 480.7,
+        "high_price": 481.02,
+        "low_price": 479.32,
+        "close_price": 480.06,
+        "volume": 53842,
+        "turnover": 25852634000,
+        "open_interest": 143293
+      },
+      {
+        "timestamp": 1708617600000,
+        "open_price": 480.08,
+        "high_price": 480.54,
+        "low_price": 478.52,
+        "close_price": 478.96,
+        "volume": 75190,
+        "turnover": 36065010000,
+        "open_interest": 142763
+      },
+      {
+        "timestamp": 1708876800000,
+        "open_price": 479.96,
+        "high_price": 481.8,
+        "low_price": 479.74,
+        "close_price": 481.54,
+        "volume": 84933,
+        "turnover": 40844402000,
+        "open_interest": 137700
+      },
+      {
+        "timestamp": 1708963200000,
+        "open_price": 481.22,
+        "high_price": 481.7,
+        "low_price": 480.22,
+        "close_price": 481.42,
+        "volume": 74016,
+        "turnover": 35610518000,
+        "open_interest": 123074
+      },
+      {
+        "timestamp": 1709049600000,
+        "open_price": 482.1,
+        "high_price": 482.3,
+        "low_price": 481.12,
+        "close_price": 481.28,
+        "volume": 90141,
+        "turnover": 43418431000,
+        "open_interest": 83882
+      },
+      {
+        "timestamp": 1709136000000,
+        "open_price": 481.16,
+        "high_price": 482.2,
+        "low_price": 481.04,
+        "close_price": 481.82,
+        "volume": 56471,
+        "turnover": 27205138000,
+        "open_interest": 75837
+      },
+      {
+        "timestamp": 1709222400000,
+        "open_price": 480.8,
+        "high_price": 484.04,
+        "low_price": 480.8,
+        "close_price": 483.8,
+        "volume": 82921,
+        "turnover": 40059038000,
+        "open_interest": 73095
+      },
+      {
+        "timestamp": 1709481600000,
+        "open_price": 485.1,
+        "high_price": 490.86,
+        "low_price": 483.54,
+        "close_price": 490.1,
+        "volume": 115112,
+        "turnover": 56149173000,
+        "open_interest": 71784
+      },
+      {
+        "timestamp": 1709568000000,
+        "open_price": 490.44,
+        "high_price": 498.24,
+        "low_price": 490.44,
+        "close_price": 497.36,
+        "volume": 223914,
+        "turnover": 110949164000,
+        "open_interest": 217027
+      },
+      {
+        "timestamp": 1709654400000,
+        "open_price": 498.64,
+        "high_price": 502.56,
+        "low_price": 498.1,
+        "close_price": 500.7,
+        "volume": 230223,
+        "turnover": 115043584000,
+        "open_interest": 226577
+      },
+      {
+        "timestamp": 1709740800000,
+        "open_price": 501.9,
+        "high_price": 507,
+        "low_price": 500.6,
+        "close_price": 505.88,
+        "volume": 242473,
+        "turnover": 122013343000,
+        "open_interest": 232372
+      },
+      {
+        "timestamp": 1709827200000,
+        "open_price": 506.12,
+        "high_price": 507.54,
+        "low_price": 503.3,
+        "close_price": 506.28,
+        "volume": 188923,
+        "turnover": 95483967000,
+        "open_interest": 230787
+      },
+      {
+        "timestamp": 1710086400000,
+        "open_price": 507,
+        "high_price": 511.66,
+        "low_price": 505.06,
+        "close_price": 508.3,
+        "volume": 304482,
+        "turnover": 154836010000,
+        "open_interest": 233524
+      },
+      {
+        "timestamp": 1710172800000,
+        "open_price": 507.4,
+        "high_price": 509.26,
+        "low_price": 506.22,
+        "close_price": 506.74,
+        "volume": 143399,
+        "turnover": 72851888000,
+        "open_interest": 232204
+      },
+      {
+        "timestamp": 1710259200000,
+        "open_price": 505.92,
+        "high_price": 506.2,
+        "low_price": 503.94,
+        "close_price": 505.62,
+        "volume": 181051,
+        "turnover": 91427084000,
+        "open_interest": 224985
+      },
+      {
+        "timestamp": 1710345600000,
+        "open_price": 506.3,
+        "high_price": 509.86,
+        "low_price": 505.94,
+        "close_price": 506.34,
+        "volume": 165628,
+        "turnover": 84076648000,
+        "open_interest": 226692
+      },
+      {
+        "timestamp": 1710432000000,
+        "open_price": 505.08,
+        "high_price": 508.4,
+        "low_price": 504.74,
+        "close_price": 508.16,
+        "volume": 136994,
+        "turnover": 69375646000,
+        "open_interest": 231111
+      },
+      {
+        "timestamp": 1710691200000,
+        "open_price": 506.46,
+        "high_price": 508.16,
+        "low_price": 503.36,
+        "close_price": 504.04,
+        "volume": 161567,
+        "turnover": 81740724000,
+        "open_interest": 224743
+      },
+      {
+        "timestamp": 1710777600000,
+        "open_price": 506.2,
+        "high_price": 506.78,
+        "low_price": 504.28,
+        "close_price": 505.22,
+        "volume": 126762,
+        "turnover": 64100692000,
+        "open_interest": 223609
+      },
+      {
+        "timestamp": 1710864000000,
+        "open_price": 505.38,
+        "high_price": 506.32,
+        "low_price": 504.44,
+        "close_price": 505.74,
+        "volume": 92479,
+        "turnover": 46749271000,
+        "open_interest": 224869
+      },
+      {
+        "timestamp": 1710950400000,
+        "open_price": 505.24,
+        "high_price": 516,
+        "low_price": 504.9,
+        "close_price": 515.7,
+        "volume": 238295,
+        "turnover": 121715683000,
+        "open_interest": 234834
+      },
+      {
+        "timestamp": 1711036800000,
+        "open_price": 515.5,
+        "high_price": 515.94,
+        "low_price": 508.82,
+        "close_price": 512.48,
+        "volume": 253868,
+        "turnover": 129920739000,
+        "open_interest": 228361
+      },
+      {
+        "timestamp": 1711296000000,
+        "open_price": 513.54,
+        "high_price": 516.66,
+        "low_price": 511.56,
+        "close_price": 513.42,
+        "volume": 230031,
+        "turnover": 118246851000,
+        "open_interest": 232983
+      },
+      {
+        "timestamp": 1711382400000,
+        "open_price": 514.56,
+        "high_price": 515.54,
+        "low_price": 513.42,
+        "close_price": 514.2,
+        "volume": 127396,
+        "turnover": 65546073000,
+        "open_interest": 226697
+      },
+      {
+        "timestamp": 1711468800000,
+        "open_price": 517.02,
+        "high_price": 519.24,
+        "low_price": 514.34,
+        "close_price": 516.42,
+        "volume": 231783,
+        "turnover": 119727295000,
+        "open_interest": 222000
+      },
+      {
+        "timestamp": 1711555200000,
+        "open_price": 518,
+        "high_price": 520,
+        "low_price": 516.54,
+        "close_price": 520,
+        "volume": 199172,
+        "turnover": 103182125000,
+        "open_interest": 229199
+      },
+      {
+        "timestamp": 1711641600000,
+        "open_price": 523.12,
+        "high_price": 532.54,
+        "low_price": 519.6,
+        "close_price": 531.3,
+        "volume": 324507,
+        "turnover": 170423250000,
+        "open_interest": 235163
+      },
+      {
+        "timestamp": 1711900800000,
+        "open_price": 530.2,
+        "high_price": 535.16,
+        "low_price": 528.22,
+        "close_price": 534.04,
+        "volume": 254438,
+        "turnover": 135448570000,
+        "open_interest": 232639
+      },
+      {
+        "timestamp": 1711987200000,
+        "open_price": 532.92,
+        "high_price": 534.92,
+        "low_price": 528.26,
+        "close_price": 534.74,
+        "volume": 319259,
+        "turnover": 169698180000,
+        "open_interest": 226252
+      },
+      {
+        "timestamp": 1712073600000,
+        "open_price": 534.96,
+        "high_price": 541.8,
+        "low_price": 533.74,
+        "close_price": 541.52,
+        "volume": 381323,
+        "turnover": 204984760000,
+        "open_interest": 221474
+      },
+      {
+        "timestamp": 1712505600000,
+        "open_price": 545.58,
+        "high_price": 560.78,
+        "low_price": 543.28,
+        "close_price": 554.74,
+        "volume": 388087,
+        "turnover": 214741280000,
+        "open_interest": 218577
+      },
+      {
+        "timestamp": 1712592000000,
+        "open_price": 553.8,
+        "high_price": 559.2,
+        "low_price": 550.96,
+        "close_price": 556.92,
+        "volume": 367778,
+        "turnover": 204267560000,
+        "open_interest": 211408
+      },
+      {
+        "timestamp": 1712678400000,
+        "open_price": 558.02,
+        "high_price": 560.88,
+        "low_price": 555.14,
+        "close_price": 558.78,
+        "volume": 414953,
+        "turnover": 231728770000,
+        "open_interest": 203451
+      },
+      {
+        "timestamp": 1712764800000,
+        "open_price": 556.34,
+        "high_price": 558.64,
+        "low_price": 552.14,
+        "close_price": 555.22,
+        "volume": 455540,
+        "turnover": 253091120000,
+        "open_interest": 195800
+      },
+      {
+        "timestamp": 1712851200000,
+        "open_price": 556.2,
+        "high_price": 570.56,
+        "low_price": 555.3,
+        "close_price": 570.5,
+        "volume": 367618,
+        "turnover": 206734890000,
+        "open_interest": 201747
+      },
+      {
+        "timestamp": 1713110400000,
+        "open_price": 570.42,
+        "high_price": 588.28,
+        "low_price": 559.5,
+        "close_price": 563.88,
+        "volume": 838531,
+        "turnover": 479414190000,
+        "open_interest": 182620
+      },
+      {
+        "timestamp": 1713196800000,
+        "open_price": 563.96,
+        "high_price": 571.5,
+        "low_price": 555.5,
+        "close_price": 567,
+        "volume": 537914,
+        "turnover": 303001100000,
+        "open_interest": 177218
+      },
+      {
+        "timestamp": 1713283200000,
+        "open_price": 567.02,
+        "high_price": 572.96,
+        "low_price": 564.44,
+        "close_price": 567.78,
+        "volume": 487229,
+        "turnover": 276909760000,
+        "open_interest": 176633
+      },
+      {
+        "timestamp": 1713369600000,
+        "open_price": 568.2,
+        "high_price": 570.96,
+        "low_price": 558.82,
+        "close_price": 565.52,
+        "volume": 387539,
+        "turnover": 219229050000,
+        "open_interest": 166054
+      },
+      {
+        "timestamp": 1713456000000,
+        "open_price": 566.56,
+        "high_price": 576.12,
+        "low_price": 562.06,
+        "close_price": 568.3,
+        "volume": 451771,
+        "turnover": 256479920000,
+        "open_interest": 161989
+      },
+      {
+        "timestamp": 1713715200000,
+        "open_price": 566.48,
+        "high_price": 570.36,
+        "low_price": 557.52,
+        "close_price": 558.42,
+        "volume": 235816,
+        "turnover": 133202825000,
+        "open_interest": 163006
+      },
+      {
+        "timestamp": 1713801600000,
+        "open_price": 553.9,
+        "high_price": 556.18,
+        "low_price": 543.72,
+        "close_price": 544.84,
+        "volume": 241289,
+        "turnover": 132860805000,
+        "open_interest": 149695
+      },
+      {
+        "timestamp": 1713888000000,
+        "open_price": 546.8,
+        "high_price": 552.34,
+        "low_price": 546.02,
+        "close_price": 551,
+        "volume": 194167,
+        "turnover": 106763989000,
+        "open_interest": 147224
+      },
+      {
+        "timestamp": 1713974400000,
+        "open_price": 550.64,
+        "high_price": 554.5,
+        "low_price": 546.5,
+        "close_price": 550.28,
+        "volume": 168167,
+        "turnover": 92590160000,
+        "open_interest": 134439
+      },
+      {
+        "timestamp": 1714060800000,
+        "open_price": 552,
+        "high_price": 555.2,
+        "low_price": 547.78,
+        "close_price": 554.58,
+        "volume": 167016,
+        "turnover": 92123392000,
+        "open_interest": 128613
+      },
+      {
+        "timestamp": 1714320000000,
+        "open_price": 555.58,
+        "high_price": 557.18,
+        "low_price": 550.38,
+        "close_price": 551.46,
+        "volume": 129272,
+        "turnover": 71521979000,
+        "open_interest": 117838
+      },
+      {
+        "timestamp": 1714406400000,
+        "open_price": 551.48,
+        "high_price": 553.5,
+        "low_price": 548.04,
+        "close_price": 549.5,
+        "volume": 80825,
+        "turnover": 44547727000,
+        "open_interest": 109406
+      },
+      {
+        "timestamp": 1714924800000,
+        "open_price": 542.56,
+        "high_price": 548.46,
+        "low_price": 542.2,
+        "close_price": 548.32,
+        "volume": 88686,
+        "turnover": 48448561000,
+        "open_interest": 145249
+      },
+      {
+        "timestamp": 1715011200000,
+        "open_price": 549.6,
+        "high_price": 552.12,
+        "low_price": 548.86,
+        "close_price": 549.82,
+        "volume": 134427,
+        "turnover": 73972731000,
+        "open_interest": 152555
+      },
+      {
+        "timestamp": 1715097600000,
+        "open_price": 548.96,
+        "high_price": 550.98,
+        "low_price": 547.1,
+        "close_price": 549,
+        "volume": 139701,
+        "turnover": 76742602000,
+        "open_interest": 158101
+      },
+      {
+        "timestamp": 1715184000000,
+        "open_price": 549.3,
+        "high_price": 550.24,
+        "low_price": 547.52,
+        "close_price": 548.1,
+        "volume": 132501,
+        "turnover": 72721933000,
+        "open_interest": 161484
+      },
+      {
+        "timestamp": 1715270400000,
+        "open_price": 550.04,
+        "high_price": 561.58,
+        "low_price": 548.44,
+        "close_price": 561.4,
+        "volume": 221130,
+        "turnover": 122511904000,
+        "open_interest": 175824
+      },
+      {
+        "timestamp": 1715529600000,
+        "open_price": 560.14,
+        "high_price": 562.36,
+        "low_price": 557.06,
+        "close_price": 557.62,
+        "volume": 218976,
+        "turnover": 122541336000,
+        "open_interest": 176328
+      },
+      {
+        "timestamp": 1715616000000,
+        "open_price": 557.24,
+        "high_price": 557.9,
+        "low_price": 554.38,
+        "close_price": 554.62,
+        "volume": 150091,
+        "turnover": 83461395000,
+        "open_interest": 174412
+      },
+      {
+        "timestamp": 1715702400000,
+        "open_price": 556.98,
+        "high_price": 559.9,
+        "low_price": 556.14,
+        "close_price": 559.02,
+        "volume": 155143,
+        "turnover": 86597902000,
+        "open_interest": 179472
+      },
+      {
+        "timestamp": 1715788800000,
+        "open_price": 561.5,
+        "high_price": 567.16,
+        "low_price": 557.38,
+        "close_price": 564.42,
+        "volume": 244803,
+        "turnover": 137792440000,
+        "open_interest": 184417
+      },
+      {
+        "timestamp": 1715875200000,
+        "open_price": 563.16,
+        "high_price": 564.96,
+        "low_price": 561.32,
+        "close_price": 564.86,
+        "volume": 143240,
+        "turnover": 80647513000,
+        "open_interest": 184510
+      },
+      {
+        "timestamp": 1716134400000,
+        "open_price": 566.86,
+        "high_price": 582.44,
+        "low_price": 566.4,
+        "close_price": 578.84,
+        "volume": 352510,
+        "turnover": 202525610000,
+        "open_interest": 201747
+      },
+      {
+        "timestamp": 1716220800000,
+        "open_price": 572.92,
+        "high_price": 581.22,
+        "low_price": 571,
+        "close_price": 572.22,
+        "volume": 288222,
+        "turnover": 165849400000,
+        "open_interest": 195252
+      },
+      {
+        "timestamp": 1716307200000,
+        "open_price": 575.52,
+        "high_price": 577.66,
+        "low_price": 571.82,
+        "close_price": 573.32,
+        "volume": 193737,
+        "turnover": 111342478000,
+        "open_interest": 194102
+      },
+      {
+        "timestamp": 1716393600000,
+        "open_price": 572.16,
+        "high_price": 572.76,
+        "low_price": 556.88,
+        "close_price": 559.72,
+        "volume": 298603,
+        "turnover": 168477970000,
+        "open_interest": 182550
+      },
+      {
+        "timestamp": 1716480000000,
+        "open_price": 559.54,
+        "high_price": 560.9,
+        "low_price": 550.46,
+        "close_price": 554.48,
+        "volume": 250531,
+        "turnover": 139081840000,
+        "open_interest": 181506
+      },
+      {
+        "timestamp": 1716739200000,
+        "open_price": 554.3,
+        "high_price": 557.76,
+        "low_price": 553.44,
+        "close_price": 555.78,
+        "volume": 157096,
+        "turnover": 87257141000,
+        "open_interest": 180776
+      },
+      {
+        "timestamp": 1716825600000,
+        "open_price": 557.5,
+        "high_price": 560.38,
+        "low_price": 555.82,
+        "close_price": 555.96,
+        "volume": 162654,
+        "turnover": 90857082000,
+        "open_interest": 180724
+      },
+      {
+        "timestamp": 1716912000000,
+        "open_price": 558.5,
+        "high_price": 561.98,
+        "low_price": 557.16,
+        "close_price": 559.7,
+        "volume": 197437,
+        "turnover": 110483837000,
+        "open_interest": 182283
+      },
+      {
+        "timestamp": 1716998400000,
+        "open_price": 555.96,
+        "high_price": 558.52,
+        "low_price": 551.54,
+        "close_price": 554.2,
+        "volume": 179983,
+        "turnover": 99995796000,
+        "open_interest": 180798
+      },
+      {
+        "timestamp": 1717084800000,
+        "open_price": 555.68,
+        "high_price": 557.96,
+        "low_price": 554.36,
+        "close_price": 556.86,
+        "volume": 142963,
+        "turnover": 79536781000,
+        "open_interest": 180458
+      },
+      {
+        "timestamp": 1717344000000,
+        "open_price": 559.24,
+        "high_price": 560.62,
+        "low_price": 548.82,
+        "close_price": 551.56,
+        "volume": 219911,
+        "turnover": 121878643000,
+        "open_interest": 177030
+      },
+      {
+        "timestamp": 1717430400000,
+        "open_price": 553.98,
+        "high_price": 557.68,
+        "low_price": 552.48,
+        "close_price": 556.24,
+        "volume": 143303,
+        "turnover": 79567325000,
+        "open_interest": 174072
+      },
+      {
+        "timestamp": 1717516800000,
+        "open_price": 553.44,
+        "high_price": 555.54,
+        "low_price": 549.4,
+        "close_price": 553.62,
+        "volume": 166558,
+        "turnover": 91980508000,
+        "open_interest": 171999
+      },
+      {
+        "timestamp": 1717603200000,
+        "open_price": 556,
+        "high_price": 564.4,
+        "low_price": 554.2,
+        "close_price": 562.14,
+        "volume": 198820,
+        "turnover": 111202280000,
+        "open_interest": 181560
+      },
+      {
+        "timestamp": 1717689600000,
+        "open_price": 560.1,
+        "high_price": 565.62,
+        "low_price": 558.56,
+        "close_price": 562.3,
+        "volume": 187056,
+        "turnover": 105206329000,
+        "open_interest": 183009
+      },
+      {
+        "timestamp": 1718035200000,
+        "open_price": 548.84,
+        "high_price": 548.86,
+        "low_price": 543.9,
+        "close_price": 544.78,
+        "volume": 114009,
+        "turnover": 62215444000,
+        "open_interest": 171918
+      },
+      {
+        "timestamp": 1718121600000,
+        "open_price": 548.08,
+        "high_price": 548.82,
+        "low_price": 545.52,
+        "close_price": 548.04,
+        "volume": 114508,
+        "turnover": 62687896000,
+        "open_interest": 167965
+      },
+      {
+        "timestamp": 1718208000000,
+        "open_price": 552.76,
+        "high_price": 553.7,
+        "low_price": 545.86,
+        "close_price": 548.44,
+        "volume": 172406,
+        "turnover": 94789078000,
+        "open_interest": 166473
+      },
+      {
+        "timestamp": 1718294400000,
+        "open_price": 549.32,
+        "high_price": 549.8,
+        "low_price": 543.52,
+        "close_price": 548.48,
+        "volume": 154506,
+        "turnover": 84489907000,
+        "open_interest": 164110
+      },
+      {
+        "timestamp": 1718553600000,
+        "open_price": 552.4,
+        "high_price": 553.44,
+        "low_price": 548.9,
+        "close_price": 549.46,
+        "volume": 151503,
+        "turnover": 83556361000,
+        "open_interest": 162957
+      },
+      {
+        "timestamp": 1718640000000,
+        "open_price": 549.6,
+        "high_price": 551.56,
+        "low_price": 548.12,
+        "close_price": 550.08,
+        "volume": 102515,
+        "turnover": 56404097000,
+        "open_interest": 159256
+      },
+      {
+        "timestamp": 1718726400000,
+        "open_price": 548.7,
+        "high_price": 552.92,
+        "low_price": 548.68,
+        "close_price": 552.4,
+        "volume": 112158,
+        "turnover": 61836641000,
+        "open_interest": 162498
+      },
+      {
+        "timestamp": 1718812800000,
+        "open_price": 552.16,
+        "high_price": 557.54,
+        "low_price": 551.4,
+        "close_price": 557.16,
+        "volume": 113593,
+        "turnover": 62944984000,
+        "open_interest": 166218
+      },
+      {
+        "timestamp": 1718899200000,
+        "open_price": 556,
+        "high_price": 561.96,
+        "low_price": 555.82,
+        "close_price": 559.74,
+        "volume": 138885,
+        "turnover": 77730592000,
+        "open_interest": 165287
+      },
+      {
+        "timestamp": 1719158400000,
+        "open_price": 560.26,
+        "high_price": 561.66,
+        "low_price": 550.5,
+        "close_price": 551.18,
+        "volume": 179860,
+        "turnover": 99673653000,
+        "open_interest": 156262
+      },
+      {
+        "timestamp": 1719244800000,
+        "open_price": 552.1,
+        "high_price": 554.3,
+        "low_price": 551.3,
+        "close_price": 552.16,
+        "volume": 95922,
+        "turnover": 52993276000,
+        "open_interest": 150594
+      },
+      {
+        "timestamp": 1719331200000,
+        "open_price": 551.9,
+        "high_price": 552.76,
+        "low_price": 546.8,
+        "close_price": 548.7,
+        "volume": 173933,
+        "turnover": 95680915000,
+        "open_interest": 118974
+      },
+      {
+        "timestamp": 1719417600000,
+        "open_price": 548.48,
+        "high_price": 548.48,
+        "low_price": 544,
+        "close_price": 545.4,
+        "volume": 124778,
+        "turnover": 68037478000,
+        "open_interest": 116018
+      },
+      {
+        "timestamp": 1719504000000,
+        "open_price": 550.22,
+        "high_price": 551.84,
+        "low_price": 549.04,
+        "close_price": 551.52,
+        "volume": 112648,
+        "turnover": 62007862000,
+        "open_interest": 110091
+      },
+      {
+        "timestamp": 1719763200000,
+        "open_price": 553.3,
+        "high_price": 554.1,
+        "low_price": 549.4,
+        "close_price": 551.42,
+        "volume": 104127,
+        "turnover": 57439605000,
+        "open_interest": 104969
+      },
+      {
+        "timestamp": 1719849600000,
+        "open_price": 552.22,
+        "high_price": 553.16,
+        "low_price": 550.18,
+        "close_price": 552.48,
+        "volume": 89881,
+        "turnover": 49619747000,
+        "open_interest": 102440
+      },
+      {
+        "timestamp": 1719936000000,
+        "open_price": 552.08,
+        "high_price": 556.12,
+        "low_price": 550.9,
+        "close_price": 555.7,
+        "volume": 115409,
+        "turnover": 63790625000,
+        "open_interest": 99858
+      },
+      {
+        "timestamp": 1720022400000,
+        "open_price": 557.88,
+        "high_price": 560.26,
+        "low_price": 556.76,
+        "close_price": 558.34,
+        "volume": 109938,
+        "turnover": 61425915000,
+        "open_interest": 97547
+      },
+      {
+        "timestamp": 1720108800000,
+        "open_price": 558.38,
+        "high_price": 560.12,
+        "low_price": 557.64,
+        "close_price": 559.66,
+        "volume": 62181,
+        "turnover": 34756079000,
+        "open_interest": 96114
+      },
+      {
+        "timestamp": 1720368000000,
+        "open_price": 561.18,
+        "high_price": 565.36,
+        "low_price": 560.6,
+        "close_price": 560.74,
+        "volume": 124643,
+        "turnover": 70187110000,
+        "open_interest": 93697
+      },
+      {
+        "timestamp": 1720454400000,
+        "open_price": 560.12,
+        "high_price": 561.94,
+        "low_price": 555.38,
+        "close_price": 558.66,
+        "volume": 89396,
+        "turnover": 49967268000,
+        "open_interest": 91030
+      },
+      {
+        "timestamp": 1720540800000,
+        "open_price": 557.92,
+        "high_price": 561.2,
+        "low_price": 555.9,
+        "close_price": 561.1,
+        "volume": 85974,
+        "turnover": 48040845000,
+        "open_interest": 88171
+      },
+      {
+        "timestamp": 1720627200000,
+        "open_price": 564.8,
+        "high_price": 566.48,
+        "low_price": 563.06,
+        "close_price": 565.46,
+        "volume": 119991,
+        "turnover": 67765122000,
+        "open_interest": 149987
+      },
+      {
+        "timestamp": 1720713600000,
+        "open_price": 570.7,
+        "high_price": 572.68,
+        "low_price": 566.8,
+        "close_price": 568.54,
+        "volume": 208248,
+        "turnover": 118635952000,
+        "open_interest": 160414
+      },
+      {
+        "timestamp": 1720972800000,
+        "open_price": 566.8,
+        "high_price": 571.44,
+        "low_price": 566.24,
+        "close_price": 568.34,
+        "volume": 151999,
+        "turnover": 86520747000,
+        "open_interest": 166090
+      },
+      {
+        "timestamp": 1721059200000,
+        "open_price": 570.16,
+        "high_price": 574.98,
+        "low_price": 569.54,
+        "close_price": 574.94,
+        "volume": 202686,
+        "turnover": 116092329000,
+        "open_interest": 182460
+      },
+      {
+        "timestamp": 1721145600000,
+        "open_price": 574.86,
+        "high_price": 585.84,
+        "low_price": 574.4,
+        "close_price": 581.56,
+        "volume": 308940,
+        "turnover": 179400560000,
+        "open_interest": 189097
+      },
+      {
+        "timestamp": 1721232000000,
+        "open_price": 582.08,
+        "high_price": 584.22,
+        "low_price": 575.72,
+        "close_price": 581.48,
+        "volume": 282721,
+        "turnover": 164005570000,
+        "open_interest": 188199
+      },
+      {
+        "timestamp": 1721318400000,
+        "open_price": 580,
+        "high_price": 580.54,
+        "low_price": 563.82,
+        "close_price": 565.94,
+        "volume": 307286,
+        "turnover": 176198740000,
+        "open_interest": 175466
+      },
+      {
+        "timestamp": 1721577600000,
+        "open_price": 562.2,
+        "high_price": 567.22,
+        "low_price": 559.7,
+        "close_price": 565.4,
+        "volume": 246819,
+        "turnover": 139149290000,
+        "open_interest": 170775
+      },
+      {
+        "timestamp": 1721664000000,
+        "open_price": 563.76,
+        "high_price": 566.92,
+        "low_price": 561.32,
+        "close_price": 562.6,
+        "volume": 214986,
+        "turnover": 121193796000,
+        "open_interest": 169409
+      },
+      {
+        "timestamp": 1721750400000,
+        "open_price": 565.24,
+        "high_price": 569.82,
+        "low_price": 564.12,
+        "close_price": 569.64,
+        "volume": 203989,
+        "turnover": 115612650000,
+        "open_interest": 177103
+      },
+      {
+        "timestamp": 1721836800000,
+        "open_price": 570.52,
+        "high_price": 571.48,
+        "low_price": 554.4,
+        "close_price": 555.68,
+        "volume": 342097,
+        "turnover": 192691970000,
+        "open_interest": 177651
+      },
+      {
+        "timestamp": 1721923200000,
+        "open_price": 554.86,
+        "high_price": 559.28,
+        "low_price": 551.16,
+        "close_price": 557.38,
+        "volume": 267377,
+        "turnover": 148362890000,
+        "open_interest": 178847
+      },
+      {
+        "timestamp": 1722182400000,
+        "open_price": 559.58,
+        "high_price": 564.6,
+        "low_price": 557.84,
+        "close_price": 561.24,
+        "volume": 224332,
+        "turnover": 125766182000,
+        "open_interest": 176731
+      },
+      {
+        "timestamp": 1722268800000,
+        "open_price": 561.8,
+        "high_price": 562.5,
+        "low_price": 555.5,
+        "close_price": 562.02,
+        "volume": 230894,
+        "turnover": 129222100000,
+        "open_interest": 173237
+      },
+      {
+        "timestamp": 1722355200000,
+        "open_price": 560.86,
+        "high_price": 568.3,
+        "low_price": 559.34,
+        "close_price": 566.28,
+        "volume": 263948,
+        "turnover": 148702550000,
+        "open_interest": 175987
+      },
+      {
+        "timestamp": 1722441600000,
+        "open_price": 566.52,
+        "high_price": 573.48,
+        "low_price": 565.5,
+        "close_price": 570.9,
+        "volume": 228522,
+        "turnover": 130060653000,
+        "open_interest": 178178
+      },
+      {
+        "timestamp": 1722528000000,
+        "open_price": 572.42,
+        "high_price": 574.3,
+        "low_price": 568.18,
+        "close_price": 574.04,
+        "volume": 263385,
+        "turnover": 150567580000,
+        "open_interest": 180478
+      },
+      {
+        "timestamp": 1722787200000,
+        "open_price": 574.42,
+        "high_price": 575.38,
+        "low_price": 554.78,
+        "close_price": 559.94,
+        "volume": 489030,
+        "turnover": 275385060000,
+        "open_interest": 174392
+      },
+      {
+        "timestamp": 1722873600000,
+        "open_price": 546,
+        "high_price": 559.16,
+        "low_price": 545.44,
+        "close_price": 554.18,
+        "volume": 349865,
+        "turnover": 193435310000,
+        "open_interest": 167620
+      },
+      {
+        "timestamp": 1722960000000,
+        "open_price": 552.6,
+        "high_price": 556.96,
+        "low_price": 551.8,
+        "close_price": 556.06,
+        "volume": 256432,
+        "turnover": 142097950000,
+        "open_interest": 166657
+      },
+      {
+        "timestamp": 1723046400000,
+        "open_price": 557.82,
+        "high_price": 558.08,
+        "low_price": 552.8,
+        "close_price": 556.1,
+        "volume": 181575,
+        "turnover": 100901493000,
+        "open_interest": 165949
+      },
+      {
+        "timestamp": 1723132800000,
+        "open_price": 558.8,
+        "high_price": 563.1,
+        "low_price": 557.32,
+        "close_price": 560.7,
+        "volume": 207332,
+        "turnover": 116188313000,
+        "open_interest": 164266
+      },
+      {
+        "timestamp": 1723392000000,
+        "open_price": 562.3,
+        "high_price": 565.48,
+        "low_price": 560,
+        "close_price": 565.3,
+        "volume": 172725,
+        "turnover": 97174076000,
+        "open_interest": 162861
+      },
+      {
+        "timestamp": 1723478400000,
+        "open_price": 566.54,
+        "high_price": 572.8,
+        "low_price": 565.96,
+        "close_price": 569.46,
+        "volume": 201710,
+        "turnover": 114828305000,
+        "open_interest": 166111
+      },
+      {
+        "timestamp": 1723564800000,
+        "open_price": 569.7,
+        "high_price": 570.5,
+        "low_price": 565.06,
+        "close_price": 568.22,
+        "volume": 177542,
+        "turnover": 100874458000,
+        "open_interest": 163666
+      },
+      {
+        "timestamp": 1723651200000,
+        "open_price": 568.2,
+        "high_price": 568.28,
+        "low_price": 561.32,
+        "close_price": 566.98,
+        "volume": 200643,
+        "turnover": 113305599000,
+        "open_interest": 160343
+      },
+      {
+        "timestamp": 1723737600000,
+        "open_price": 565.18,
+        "high_price": 569.56,
+        "low_price": 563,
+        "close_price": 567.74,
+        "volume": 196532,
+        "turnover": 111454436000,
+        "open_interest": 161705
+      },
+      {
+        "timestamp": 1723996800000,
+        "open_price": 574,
+        "high_price": 576.38,
+        "low_price": 570.4,
+        "close_price": 573.7,
+        "volume": 282788,
+        "turnover": 162084240000,
+        "open_interest": 164144
+      },
+      {
+        "timestamp": 1724083200000,
+        "open_price": 571.66,
+        "high_price": 575.16,
+        "low_price": 570.7,
+        "close_price": 574.24,
+        "volume": 190591,
+        "turnover": 109237161000,
+        "open_interest": 165080
+      },
+      {
+        "timestamp": 1724169600000,
+        "open_price": 578,
+        "high_price": 578.88,
+        "low_price": 571.74,
+        "close_price": 576.2,
+        "volume": 228314,
+        "turnover": 131471365000,
+        "open_interest": 165001
+      },
+      {
+        "timestamp": 1724256000000,
+        "open_price": 575.2,
+        "high_price": 576.78,
+        "low_price": 572.08,
+        "close_price": 574.46,
+        "volume": 191513,
+        "turnover": 109956915000,
+        "open_interest": 161858
+      },
+      {
+        "timestamp": 1724342400000,
+        "open_price": 573.98,
+        "high_price": 574,
+        "low_price": 567.76,
+        "close_price": 572.58,
+        "volume": 205112,
+        "turnover": 117123215000,
+        "open_interest": 155674
+      },
+      {
+        "timestamp": 1724601600000,
+        "open_price": 574.2,
+        "high_price": 576.34,
+        "low_price": 572.22,
+        "close_price": 576.2,
+        "volume": 218021,
+        "turnover": 125260939000,
+        "open_interest": 155282
+      },
+      {
+        "timestamp": 1724688000000,
+        "open_price": 577.34,
+        "high_price": 578.1,
+        "low_price": 573.8,
+        "close_price": 575.94,
+        "volume": 193436,
+        "turnover": 111377014000,
+        "open_interest": 133783
+      },
+      {
+        "timestamp": 1724774400000,
+        "open_price": 575.2,
+        "high_price": 577.7,
+        "low_price": 574,
+        "close_price": 575.16,
+        "volume": 177033,
+        "turnover": 101947159000,
+        "open_interest": 126012
+      },
+      {
+        "timestamp": 1724860800000,
+        "open_price": 574,
+        "high_price": 577.1,
+        "low_price": 572.84,
+        "close_price": 575.06,
+        "volume": 178399,
+        "turnover": 102668372000,
+        "open_interest": 122234
+      },
+      {
+        "timestamp": 1724947200000,
+        "open_price": 573.3,
+        "high_price": 576.98,
+        "low_price": 572.88,
+        "close_price": 574.06,
+        "volume": 208353,
+        "turnover": 119765403000,
+        "open_interest": 115051
+      },
+      {
+        "timestamp": 1725206400000,
+        "open_price": 574.4,
+        "high_price": 574.4,
+        "low_price": 569.22,
+        "close_price": 570.82,
+        "volume": 208531,
+        "turnover": 119190539000,
+        "open_interest": 107238
+      },
+      {
+        "timestamp": 1725292800000,
+        "open_price": 572.38,
+        "high_price": 572.88,
+        "low_price": 570.1,
+        "close_price": 572.12,
+        "volume": 109032,
+        "turnover": 62347388000,
+        "open_interest": 104324
+      },
+      {
+        "timestamp": 1725379200000,
+        "open_price": 571.5,
+        "high_price": 572.3,
+        "low_price": 567.12,
+        "close_price": 568.22,
+        "volume": 194110,
+        "turnover": 110537692000,
+        "open_interest": 95910
+      },
+      {
+        "timestamp": 1725465600000,
+        "open_price": 569,
+        "high_price": 572.36,
+        "low_price": 567.42,
+        "close_price": 572.04,
+        "volume": 168500,
+        "turnover": 96046311000,
+        "open_interest": 90347
+      },
+      {
+        "timestamp": 1725552000000,
+        "open_price": 574,
+        "high_price": 574.3,
+        "low_price": 571.4,
+        "close_price": 573.68,
+        "volume": 142148,
+        "turnover": 81451895000,
+        "open_interest": 89056
+      },
+      {
+        "timestamp": 1725811200000,
+        "open_price": 574.4,
+        "high_price": 574.5,
+        "low_price": 567.04,
+        "close_price": 569.22,
+        "volume": 252306,
+        "turnover": 144018660000,
+        "open_interest": 82376
+      },
+      {
+        "timestamp": 1725897600000,
+        "open_price": 572.02,
+        "high_price": 573.62,
+        "low_price": 570.2,
+        "close_price": 573.24,
+        "volume": 121401,
+        "turnover": 69453013000,
+        "open_interest": 81092
+      },
+      {
+        "timestamp": 1725984000000,
+        "open_price": 575.16,
+        "high_price": 576.56,
+        "low_price": 571.88,
+        "close_price": 576.12,
+        "volume": 145026,
+        "turnover": 83310345000,
+        "open_interest": 78225
+      },
+      {
+        "timestamp": 1726070400000,
+        "open_price": 573.62,
+        "high_price": 575.78,
+        "low_price": 572,
+        "close_price": 575.22,
+        "volume": 136237,
+        "turnover": 78181995000,
+        "open_interest": 71303
+      },
+      {
+        "timestamp": 1726156800000,
+        "open_price": 577.24,
+        "high_price": 585.2,
+        "low_price": 576.12,
+        "close_price": 583.58,
+        "volume": 185281,
+        "turnover": 107739032000,
+        "open_interest": 72187
+      },
+      {
+        "timestamp": 1726588800000,
+        "open_price": 584.88,
+        "high_price": 585.88,
+        "low_price": 582.62,
+        "close_price": 582.98,
+        "volume": 50534,
+        "turnover": 29505247000,
+        "open_interest": 66725
+      },
+      {
+        "timestamp": 1726675200000,
+        "open_price": 583.42,
+        "high_price": 587.38,
+        "low_price": 579.62,
+        "close_price": 582.2,
+        "volume": 127570,
+        "turnover": 74347178000,
+        "open_interest": 61048
+      },
+      {
+        "timestamp": 1726761600000,
+        "open_price": 584.82,
+        "high_price": 591,
+        "low_price": 584.54,
+        "close_price": 590.62,
+        "volume": 157150,
+        "turnover": 92247916000,
+        "open_interest": 219641
+      },
+      {
+        "timestamp": 1727020800000,
+        "open_price": 592.58,
+        "high_price": 596.32,
+        "low_price": 589.68,
+        "close_price": 595.14,
+        "volume": 219129,
+        "turnover": 129962847000,
+        "open_interest": 223747
+      },
+      {
+        "timestamp": 1727107200000,
+        "open_price": 595.36,
+        "high_price": 597.36,
+        "low_price": 593,
+        "close_price": 594.24,
+        "volume": 215966,
+        "turnover": 128659318000,
+        "open_interest": 220257
+      },
+      {
+        "timestamp": 1727193600000,
+        "open_price": 594.2,
+        "high_price": 601.88,
+        "low_price": 593.78,
+        "close_price": 598.36,
+        "volume": 229488,
+        "turnover": 137148470000,
+        "open_interest": 220984
+      },
+      {
+        "timestamp": 1727280000000,
+        "open_price": 599.72,
+        "high_price": 601.96,
+        "low_price": 598.84,
+        "close_price": 599.9,
+        "volume": 167856,
+        "turnover": 100766058000,
+        "open_interest": 219750
+      },
+      {
+        "timestamp": 1727366400000,
+        "open_price": 601.84,
+        "high_price": 602.3,
+        "low_price": 597.02,
+        "close_price": 599.42,
+        "volume": 210996,
+        "turnover": 126533580000,
+        "open_interest": 213171
+      },
+      {
+        "timestamp": 1727625600000,
+        "open_price": 600.02,
+        "high_price": 600.2,
+        "low_price": 593.82,
+        "close_price": 596.72,
+        "volume": 218851,
+        "turnover": 130574892000,
+        "open_interest": 206127
+      },
+      {
+        "timestamp": 1728316800000,
+        "open_price": 598,
+        "high_price": 599.8,
+        "low_price": 595.8,
+        "close_price": 596.22,
+        "volume": 104048,
+        "turnover": 62211956000,
+        "open_interest": 206129
+      },
+      {
+        "timestamp": 1728403200000,
+        "open_price": 597.94,
+        "high_price": 598.2,
+        "low_price": 588.02,
+        "close_price": 588.56,
+        "volume": 244379,
+        "turnover": 144563450000,
+        "open_interest": 198181
+      },
+      {
+        "timestamp": 1728489600000,
+        "open_price": 590.54,
+        "high_price": 591.18,
+        "low_price": 587.32,
+        "close_price": 590.7,
+        "volume": 157441,
+        "turnover": 92814054000,
+        "open_interest": 190664
+      },
+      {
+        "timestamp": 1728576000000,
+        "open_price": 592.28,
+        "high_price": 599.46,
+        "low_price": 591.48,
+        "close_price": 597.38,
+        "volume": 192063,
+        "turnover": 114301957000,
+        "open_interest": 187991
+      },
+      {
+        "timestamp": 1728835200000,
+        "open_price": 597.38,
+        "high_price": 604.4,
+        "low_price": 597.18,
+        "close_price": 603.3,
+        "volume": 170494,
+        "turnover": 102356440000,
+        "open_interest": 196568
+      },
+      {
+        "timestamp": 1728921600000,
+        "open_price": 601,
+        "high_price": 603.96,
+        "low_price": 599.3,
+        "close_price": 603.64,
+        "volume": 165111,
+        "turnover": 99354646000,
+        "open_interest": 194569
+      },
+      {
+        "timestamp": 1729008000000,
+        "open_price": 603.46,
+        "high_price": 612,
+        "low_price": 603.18,
+        "close_price": 611.98,
+        "volume": 230572,
+        "turnover": 140080200000,
+        "open_interest": 200322
+      },
+      {
+        "timestamp": 1729094400000,
+        "open_price": 612.8,
+        "high_price": 615.16,
+        "low_price": 610.24,
+        "close_price": 614.26,
+        "volume": 216396,
+        "turnover": 132612008000,
+        "open_interest": 200204
+      },
+      {
+        "timestamp": 1729180800000,
+        "open_price": 613.88,
+        "high_price": 622.88,
+        "low_price": 613.18,
+        "close_price": 619.06,
+        "volume": 322031,
+        "turnover": 199097070000,
+        "open_interest": 195366
+      },
+      {
+        "timestamp": 1729440000000,
+        "open_price": 619.14,
+        "high_price": 626.08,
+        "low_price": 617.72,
+        "close_price": 625.82,
+        "volume": 250464,
+        "turnover": 155813870000,
+        "open_interest": 196470
+      },
+      {
+        "timestamp": 1729526400000,
+        "open_price": 627.34,
+        "high_price": 628.38,
+        "low_price": 621,
+        "close_price": 626.5,
+        "volume": 254333,
+        "turnover": 159045650000,
+        "open_interest": 187431
+      },
+      {
+        "timestamp": 1729612800000,
+        "open_price": 627.42,
+        "high_price": 630.44,
+        "low_price": 625.54,
+        "close_price": 629.96,
+        "volume": 227818,
+        "turnover": 143057400000,
+        "open_interest": 190448
+      },
+      {
+        "timestamp": 1729699200000,
+        "open_price": 628.72,
+        "high_price": 628.72,
+        "low_price": 617.84,
+        "close_price": 624.54,
+        "volume": 351695,
+        "turnover": 218927680000,
+        "open_interest": 174608
+      },
+      {
+        "timestamp": 1729785600000,
+        "open_price": 625.14,
+        "high_price": 626.66,
+        "low_price": 620.84,
+        "close_price": 624.72,
+        "volume": 238915,
+        "turnover": 149024690000,
+        "open_interest": 165430
+      },
+      {
+        "timestamp": 1730044800000,
+        "open_price": 624.3,
+        "high_price": 627.8,
+        "low_price": 621.88,
+        "close_price": 626.58,
+        "volume": 238811,
+        "turnover": 149241500000,
+        "open_interest": 155368
+      },
+      {
+        "timestamp": 1730131200000,
+        "open_price": 625.14,
+        "high_price": 631.88,
+        "low_price": 624.7,
+        "close_price": 631.8,
+        "volume": 196824,
+        "turnover": 123769289000,
+        "open_interest": 158500
+      },
+      {
+        "timestamp": 1730217600000,
+        "open_price": 630.8,
+        "high_price": 639.48,
+        "low_price": 630.04,
+        "close_price": 638.62,
+        "volume": 238598,
+        "turnover": 151528250000,
+        "open_interest": 158293
+      },
+      {
+        "timestamp": 1730304000000,
+        "open_price": 637.6,
+        "high_price": 639.3,
+        "low_price": 633.72,
+        "close_price": 635.66,
+        "volume": 263617,
+        "turnover": 167810420000,
+        "open_interest": 145778
+      },
+      {
+        "timestamp": 1730390400000,
+        "open_price": 633.86,
+        "high_price": 634,
+        "low_price": 624.18,
+        "close_price": 629.72,
+        "volume": 323563,
+        "turnover": 203436140000,
+        "open_interest": 134619
+      },
+      {
+        "timestamp": 1730649600000,
+        "open_price": 630.38,
+        "high_price": 632.76,
+        "low_price": 623.22,
+        "close_price": 625.38,
+        "volume": 258488,
+        "turnover": 162286720000,
+        "open_interest": 124428
+      },
+      {
+        "timestamp": 1730736000000,
+        "open_price": 625.5,
+        "high_price": 626.78,
+        "low_price": 621.4,
+        "close_price": 625.02,
+        "volume": 175810,
+        "turnover": 109810413000,
+        "open_interest": 118123
+      },
+      {
+        "timestamp": 1730822400000,
+        "open_price": 624.8,
+        "high_price": 630.94,
+        "low_price": 622.1,
+        "close_price": 624.06,
+        "volume": 291828,
+        "turnover": 182963770000,
+        "open_interest": 114179
+      },
+      {
+        "timestamp": 1730908800000,
+        "open_price": 621.66,
+        "high_price": 622,
+        "low_price": 610.7,
+        "close_price": 611.32,
+        "volume": 362522,
+        "turnover": 222724490000,
+        "open_interest": 106837
+      },
+      {
+        "timestamp": 1730995200000,
+        "open_price": 613.2,
+        "high_price": 619.6,
+        "low_price": 613,
+        "close_price": 615.48,
+        "volume": 254000,
+        "turnover": 156543410000,
+        "open_interest": 102813
+      },
+      {
+        "timestamp": 1731254400000,
+        "open_price": 617.72,
+        "high_price": 621.9,
+        "low_price": 614.3,
+        "close_price": 615.78,
+        "volume": 236935,
+        "turnover": 146477100000,
+        "open_interest": 94600
+      },
+      {
+        "timestamp": 1731340800000,
+        "open_price": 613,
+        "high_price": 613.98,
+        "low_price": 604.62,
+        "close_price": 605.66,
+        "volume": 249456,
+        "turnover": 151681330000,
+        "open_interest": 89060
+      },
+      {
+        "timestamp": 1731427200000,
+        "open_price": 604.1,
+        "high_price": 607.16,
+        "low_price": 602.54,
+        "close_price": 604.46,
+        "volume": 188002,
+        "turnover": 113725564000,
+        "open_interest": 86327
+      },
+      {
+        "timestamp": 1731513600000,
+        "open_price": 604.9,
+        "high_price": 606.1,
+        "low_price": 592.22,
+        "close_price": 593.1,
+        "volume": 252658,
+        "turnover": 151692280000,
+        "open_interest": 82258
+      },
+      {
+        "timestamp": 1731600000000,
+        "open_price": 592.48,
+        "high_price": 597.18,
+        "low_price": 592.12,
+        "close_price": 593.3,
+        "volume": 190670,
+        "turnover": 113381030000,
+        "open_interest": 80118
+      },
+      {
+        "timestamp": 1731859200000,
+        "open_price": 594.6,
+        "high_price": 602.42,
+        "low_price": 593.1,
+        "close_price": 600.6,
+        "volume": 214624,
+        "turnover": 128229242000,
+        "open_interest": 78846
+      },
+      {
+        "timestamp": 1731945600000,
+        "open_price": 602.14,
+        "high_price": 610.12,
+        "low_price": 601.7,
+        "close_price": 609.84,
+        "volume": 156382,
+        "turnover": 94734552000,
+        "open_interest": 74960
+      },
+      {
+        "timestamp": 1732032000000,
+        "open_price": 612.54,
+        "high_price": 613.56,
+        "low_price": 608.22,
+        "close_price": 610.6,
+        "volume": 172759,
+        "turnover": 105583500000,
+        "open_interest": 67253
+      },
+      {
+        "timestamp": 1732118400000,
+        "open_price": 611.7,
+        "high_price": 618.06,
+        "low_price": 611.36,
+        "close_price": 617.7,
+        "volume": 152087,
+        "turnover": 93535313000,
+        "open_interest": 62917
+      },
+      {
+        "timestamp": 1732204800000,
+        "open_price": 620.24,
+        "high_price": 627.96,
+        "low_price": 619.52,
+        "close_price": 627.88,
+        "volume": 243349,
+        "turnover": 151611710000,
+        "open_interest": 180353
+      },
+      {
+        "timestamp": 1732464000000,
+        "open_price": 630,
+        "high_price": 631.14,
+        "low_price": 616.84,
+        "close_price": 619.16,
+        "volume": 405143,
+        "turnover": 253523310000,
+        "open_interest": 174508
+      },
+      {
+        "timestamp": 1732550400000,
+        "open_price": 622,
+        "high_price": 623.34,
+        "low_price": 607.6,
+        "close_price": 610.84,
+        "volume": 395721,
+        "turnover": 242868000000,
+        "open_interest": 166451
+      },
+      {
+        "timestamp": 1732636800000,
+        "open_price": 612.6,
+        "high_price": 616.86,
+        "low_price": 609.3,
+        "close_price": 616.46,
+        "volume": 318560,
+        "turnover": 195212180000,
+        "open_interest": 168097
+      },
+      {
+        "timestamp": 1732723200000,
+        "open_price": 617.02,
+        "high_price": 618.48,
+        "low_price": 608.6,
+        "close_price": 613.2,
+        "volume": 358088,
+        "turnover": 219739260000,
+        "open_interest": 172214
+      },
+      {
+        "timestamp": 1732809600000,
+        "open_price": 615,
+        "high_price": 619.24,
+        "low_price": 611.42,
+        "close_price": 618.8,
+        "volume": 279763,
+        "turnover": 172158840000,
+        "open_interest": 176302
+      },
+      {
+        "timestamp": 1733068800000,
+        "open_price": 618.14,
+        "high_price": 619.46,
+        "low_price": 610.34,
+        "close_price": 613.28,
+        "volume": 312505,
+        "turnover": 192294340000,
+        "open_interest": 173499
+      },
+      {
+        "timestamp": 1733155200000,
+        "open_price": 617.04,
+        "high_price": 620.52,
+        "low_price": 615.22,
+        "close_price": 619.32,
+        "volume": 253047,
+        "turnover": 156329900000,
+        "open_interest": 174879
+      },
+      {
+        "timestamp": 1733241600000,
+        "open_price": 617.7,
+        "high_price": 621.18,
+        "low_price": 616.88,
+        "close_price": 618.22,
+        "volume": 256109,
+        "turnover": 158500520000,
+        "open_interest": 170305
+      },
+      {
+        "timestamp": 1733328000000,
+        "open_price": 616,
+        "high_price": 620.4,
+        "low_price": 614.74,
+        "close_price": 618.4,
+        "volume": 247844,
+        "turnover": 153270350000,
+        "open_interest": 171666
+      },
+      {
+        "timestamp": 1733414400000,
+        "open_price": 619.2,
+        "high_price": 619.74,
+        "low_price": 610.72,
+        "close_price": 615.94,
+        "volume": 312138,
+        "turnover": 192060280000,
+        "open_interest": 163056
+      },
+      {
+        "timestamp": 1733673600000,
+        "open_price": 615.78,
+        "high_price": 620.88,
+        "low_price": 612.82,
+        "close_price": 619.12,
+        "volume": 294562,
+        "turnover": 181665390000,
+        "open_interest": 162414
+      },
+      {
+        "timestamp": 1733760000000,
+        "open_price": 620.7,
+        "high_price": 624.88,
+        "low_price": 619.94,
+        "close_price": 621.44,
+        "volume": 261386,
+        "turnover": 162663890000,
+        "open_interest": 164398
+      },
+      {
+        "timestamp": 1733846400000,
+        "open_price": 624.2,
+        "high_price": 629.4,
+        "low_price": 622.7,
+        "close_price": 627.06,
+        "volume": 299505,
+        "turnover": 187497750000,
+        "open_interest": 174105
+      },
+      {
+        "timestamp": 1733932800000,
+        "open_price": 627.4,
+        "high_price": 632.06,
+        "low_price": 626.28,
+        "close_price": 631.38,
+        "volume": 260864,
+        "turnover": 164150990000,
+        "open_interest": 176609
+      },
+      {
+        "timestamp": 1734019200000,
+        "open_price": 628.6,
+        "high_price": 630,
+        "low_price": 622.7,
+        "close_price": 625.6,
+        "volume": 297976,
+        "turnover": 186528980000,
+        "open_interest": 171425
+      },
+      {
+        "timestamp": 1734278400000,
+        "open_price": 622.38,
+        "high_price": 623,
+        "low_price": 617.68,
+        "close_price": 619.72,
+        "volume": 215352,
+        "turnover": 133561814000,
+        "open_interest": 163861
+      },
+      {
+        "timestamp": 1734364800000,
+        "open_price": 621.1,
+        "high_price": 622.7,
+        "low_price": 618.36,
+        "close_price": 619.14,
+        "volume": 175582,
+        "turnover": 108998683000,
+        "open_interest": 153307
+      },
+      {
+        "timestamp": 1734451200000,
+        "open_price": 617.5,
+        "high_price": 620.12,
+        "low_price": 615.26,
+        "close_price": 618.5,
+        "volume": 170427,
+        "turnover": 105271548000,
+        "open_interest": 152072
+      },
+      {
+        "timestamp": 1734537600000,
+        "open_price": 618.1,
+        "high_price": 619.58,
+        "low_price": 608.88,
+        "close_price": 613.52,
+        "volume": 232966,
+        "turnover": 143204430000,
+        "open_interest": 151916
+      },
+      {
+        "timestamp": 1734624000000,
+        "open_price": 613,
+        "high_price": 614.4,
+        "low_price": 609.4,
+        "close_price": 613.94,
+        "volume": 238580,
+        "turnover": 145905200000,
+        "open_interest": 151390
+      },
+      {
+        "timestamp": 1734883200000,
+        "open_price": 613.3,
+        "high_price": 620.38,
+        "low_price": 612.68,
+        "close_price": 620.14,
+        "volume": 238867,
+        "turnover": 147425070000,
+        "open_interest": 150296
+      },
+      {
+        "timestamp": 1734969600000,
+        "open_price": 617.16,
+        "high_price": 618.44,
+        "low_price": 615.6,
+        "close_price": 617.58,
+        "volume": 166109,
+        "turnover": 102522826000,
+        "open_interest": 142939
+      },
+      {
+        "timestamp": 1735056000000,
+        "open_price": 616.56,
+        "high_price": 619.78,
+        "low_price": 615.84,
+        "close_price": 619,
+        "volume": 121378,
+        "turnover": 74943695000,
+        "open_interest": 143306
+      },
+      {
+        "timestamp": 1735142400000,
+        "open_price": 619.32,
+        "high_price": 621.2,
+        "low_price": 617.2,
+        "close_price": 619.74,
+        "volume": 86289,
+        "turnover": 53462856000,
+        "open_interest": 141497
+      },
+      {
+        "timestamp": 1735228800000,
+        "open_price": 619.74,
+        "high_price": 621.92,
+        "low_price": 618.6,
+        "close_price": 620.22,
+        "volume": 152084,
+        "turnover": 94362359000,
+        "open_interest": 139590
+      },
+      {
+        "timestamp": 1735488000000,
+        "open_price": 618.9,
+        "high_price": 619.42,
+        "low_price": 615.66,
+        "close_price": 617.66,
+        "volume": 193424,
+        "turnover": 119461117000,
+        "open_interest": 116790
+      },
+      {
+        "timestamp": 1735574400000,
+        "open_price": 618.78,
+        "high_price": 619.2,
+        "low_price": 614.92,
+        "close_price": 617.6,
+        "volume": 185333,
+        "turnover": 114292502000,
+        "open_interest": 104047
+      },
+      {
+        "timestamp": 1735747200000,
+        "open_price": 621.84,
+        "high_price": 624.14,
+        "low_price": 621.32,
+        "close_price": 622.4,
+        "volume": 86999,
+        "turnover": 54156208000,
+        "open_interest": 103372
+      },
+      {
+        "timestamp": 1735833600000,
+        "open_price": 625.7,
+        "high_price": 628.8,
+        "low_price": 623.38,
+        "close_price": 627.96,
+        "volume": 175468,
+        "turnover": 109908101000,
+        "open_interest": 102944
+      },
+      {
+        "timestamp": 1736092800000,
+        "open_price": 628.4,
+        "high_price": 629.08,
+        "low_price": 624.48,
+        "close_price": 624.92,
+        "volume": 178204,
+        "turnover": 111783562000,
+        "open_interest": 95625
+      },
+      {
+        "timestamp": 1736179200000,
+        "open_price": 626.66,
+        "high_price": 626.94,
+        "low_price": 619.08,
+        "close_price": 625.02,
+        "volume": 224570,
+        "turnover": 139946330000,
+        "open_interest": 85017
+      },
+      {
+        "timestamp": 1736265600000,
+        "open_price": 627.16,
+        "high_price": 628.6,
+        "low_price": 624.84,
+        "close_price": 627.96,
+        "volume": 168121,
+        "turnover": 105411793000,
+        "open_interest": 85502
+      },
+      {
+        "timestamp": 1736352000000,
+        "open_price": 628.68,
+        "high_price": 631.48,
+        "low_price": 626.66,
+        "close_price": 631.3,
+        "volume": 172065,
+        "turnover": 108265768000,
+        "open_interest": 80559
+      },
+      {
+        "timestamp": 1736438400000,
+        "open_price": 633,
+        "high_price": 635.62,
+        "low_price": 631.24,
+        "close_price": 635.46,
+        "volume": 140465,
+        "turnover": 88949823000,
+        "open_interest": 77668
+      },
+      {
+        "timestamp": 1736697600000,
+        "open_price": 635,
+        "high_price": 639.36,
+        "low_price": 631.26,
+        "close_price": 637.14,
+        "volume": 236278,
+        "turnover": 150441600000,
+        "open_interest": 70408
+      },
+      {
+        "timestamp": 1736784000000,
+        "open_price": 633.5,
+        "high_price": 633.68,
+        "low_price": 630.7,
+        "close_price": 632.1,
+        "volume": 143080,
+        "turnover": 90463285000,
+        "open_interest": 62258
+      },
+      {
+        "timestamp": 1736870400000,
+        "open_price": 633.24,
+        "high_price": 637.46,
+        "low_price": 631.16,
+        "close_price": 636.84,
+        "volume": 187460,
+        "turnover": 118824183000,
+        "open_interest": 172863
+      },
+      {
+        "timestamp": 1736956800000,
+        "open_price": 637.86,
+        "high_price": 640.66,
+        "low_price": 635.18,
+        "close_price": 639.12,
+        "volume": 230185,
+        "turnover": 146875750000,
+        "open_interest": 175681
+      },
+      {
+        "timestamp": 1737043200000,
+        "open_price": 640.36,
+        "high_price": 643.92,
+        "low_price": 639.6,
+        "close_price": 640.68,
+        "volume": 239089,
+        "turnover": 153494060000,
+        "open_interest": 185487
+      },
+      {
+        "timestamp": 1737302400000,
+        "open_price": 641.3,
+        "high_price": 641.6,
+        "low_price": 634.22,
+        "close_price": 639.8,
+        "volume": 242354,
+        "turnover": 154761770000,
+        "open_interest": 186005
+      },
+      {
+        "timestamp": 1737388800000,
+        "open_price": 638.6,
+        "high_price": 640.26,
+        "low_price": 633.56,
+        "close_price": 639.78,
+        "volume": 262165,
+        "turnover": 167090820000,
+        "open_interest": 189041
+      },
+      {
+        "timestamp": 1737475200000,
+        "open_price": 639.92,
+        "high_price": 648.86,
+        "low_price": 639.3,
+        "close_price": 645.46,
+        "volume": 288931,
+        "turnover": 185953110000,
+        "open_interest": 208119
+      },
+      {
+        "timestamp": 1737561600000,
+        "open_price": 646.8,
+        "high_price": 647.62,
+        "low_price": 645.1,
+        "close_price": 646.2,
+        "volume": 214608,
+        "turnover": 138675920000,
+        "open_interest": 207871
+      },
+      {
+        "timestamp": 1737648000000,
+        "open_price": 644.66,
+        "high_price": 649.96,
+        "low_price": 642.44,
+        "close_price": 648.9,
+        "volume": 258223,
+        "turnover": 166931850000,
+        "open_interest": 206235
+      },
+      {
+        "timestamp": 1737907200000,
+        "open_price": 649.52,
+        "high_price": 651.9,
+        "low_price": 645.06,
+        "close_price": 647.54,
+        "volume": 224576,
+        "turnover": 145728930000,
+        "open_interest": 199780
+      },
+      {
+        "timestamp": 1738684800000,
+        "open_price": 668,
+        "high_price": 671.12,
+        "low_price": 666.24,
+        "close_price": 670.64,
+        "volume": 118435,
+        "turnover": 79228372000,
+        "open_interest": 205925
+      },
+      {
+        "timestamp": 1738771200000,
+        "open_price": 672.42,
+        "high_price": 674.2,
+        "low_price": 668.28,
+        "close_price": 668.46,
+        "volume": 227629,
+        "turnover": 152921190000,
+        "open_interest": 205601
+      },
+      {
+        "timestamp": 1738857600000,
+        "open_price": 670.48,
+        "high_price": 671.72,
+        "low_price": 664.46,
+        "close_price": 669.9,
+        "volume": 232702,
+        "turnover": 155680860000,
+        "open_interest": 199458
+      },
+      {
+        "timestamp": 1739116800000,
+        "open_price": 670.5,
+        "high_price": 679.5,
+        "low_price": 668.2,
+        "close_price": 679.08,
+        "volume": 371683,
+        "turnover": 250399860000,
+        "open_interest": 201630
+      },
+      {
+        "timestamp": 1739203200000,
+        "open_price": 682.22,
+        "high_price": 691.76,
+        "low_price": 679.84,
+        "close_price": 685.74,
+        "volume": 411552,
+        "turnover": 281752190000,
+        "open_interest": 193613
+      },
+      {
+        "timestamp": 1739289600000,
+        "open_price": 680,
+        "high_price": 685.12,
+        "low_price": 677,
+        "close_price": 681.22,
+        "volume": 354674,
+        "turnover": 241677120000,
+        "open_interest": 184048
+      },
+      {
+        "timestamp": 1739376000000,
+        "open_price": 679.72,
+        "high_price": 686.48,
+        "low_price": 675.12,
+        "close_price": 684.56,
+        "volume": 359775,
+        "turnover": 245236070000,
+        "open_interest": 186368
+      },
+      {
+        "timestamp": 1739462400000,
+        "open_price": 685.72,
+        "high_price": 688.66,
+        "low_price": 683.86,
+        "close_price": 688.4,
+        "volume": 254382,
+        "turnover": 174574840000,
+        "open_interest": 190906
+      },
+      {
+        "timestamp": 1739721600000,
+        "open_price": 686.02,
+        "high_price": 686.56,
+        "low_price": 674.34,
+        "close_price": 677.1,
+        "volume": 444374,
+        "turnover": 301942540000,
+        "open_interest": 174667
+      },
+      {
+        "timestamp": 1739808000000,
+        "open_price": 678,
+        "high_price": 683.88,
+        "low_price": 677.2,
+        "close_price": 682.82,
+        "volume": 200401,
+        "turnover": 136217340000,
+        "open_interest": 177308
+      },
+      {
+        "timestamp": 1739894400000,
+        "open_price": 684.36,
+        "high_price": 690.24,
+        "low_price": 683.6,
+        "close_price": 687.8,
+        "volume": 261476,
+        "turnover": 179571650000,
+        "open_interest": 179507
+      },
+      {
+        "timestamp": 1739980800000,
+        "open_price": 688.5,
+        "high_price": 690.46,
+        "low_price": 684.18,
+        "close_price": 690,
+        "volume": 289045,
+        "turnover": 198924510000,
+        "open_interest": 178648
+      },
+      {
+        "timestamp": 1740067200000,
+        "open_price": 688,
+        "high_price": 689,
+        "low_price": 681.82,
+        "close_price": 684.44,
+        "volume": 384739,
+        "turnover": 263837400000,
+        "open_interest": 170792
+      },
+      {
+        "timestamp": 1740326400000,
+        "open_price": 684.8,
+        "high_price": 686.9,
+        "low_price": 682.2,
+        "close_price": 685.98,
+        "volume": 310621,
+        "turnover": 212687560000,
+        "open_interest": 167268
+      },
+      {
+        "timestamp": 1740412800000,
+        "open_price": 688.04,
+        "high_price": 689.66,
+        "low_price": 683.88,
+        "close_price": 685.58,
+        "volume": 294200,
+        "turnover": 202116590000,
+        "open_interest": 157700
+      },
+      {
+        "timestamp": 1740499200000,
+        "open_price": 683.78,
+        "high_price": 686.54,
+        "low_price": 674.6,
+        "close_price": 679.42,
+        "volume": 436901,
+        "turnover": 297535180000,
+        "open_interest": 128515
+      },
+      {
+        "timestamp": 1740585600000,
+        "open_price": 681,
+        "high_price": 682.44,
+        "low_price": 675.4,
+        "close_price": 677,
+        "volume": 354469,
+        "turnover": 240570770000,
+        "open_interest": 120024
+      },
+      {
+        "timestamp": 1740672000000,
+        "open_price": 675,
+        "high_price": 677.98,
+        "low_price": 671.6,
+        "close_price": 672.12,
+        "volume": 346238,
+        "turnover": 233720870000,
+        "open_interest": 110653
+      },
+      {
+        "timestamp": 1740931200000,
+        "open_price": 670,
+        "high_price": 672.94,
+        "low_price": 665.34,
+        "close_price": 672.4,
+        "volume": 380464,
+        "turnover": 254506420000,
+        "open_interest": 94069
+      },
+      {
+        "timestamp": 1741017600000,
+        "open_price": 674.88,
+        "high_price": 678.72,
+        "low_price": 672.9,
+        "close_price": 676.82,
+        "volume": 251185,
+        "turnover": 169754080000,
+        "open_interest": 91834
+      },
+      {
+        "timestamp": 1741104000000,
+        "open_price": 682.4,
+        "high_price": 682.94,
+        "low_price": 678,
+        "close_price": 682.16,
+        "volume": 318450,
+        "turnover": 216727300000,
+        "open_interest": 84095
+      },
+      {
+        "timestamp": 1741190400000,
+        "open_price": 681.56,
+        "high_price": 681.9,
+        "low_price": 675.76,
+        "close_price": 680.64,
+        "volume": 303315,
+        "turnover": 206072000000,
+        "open_interest": 75770
+      },
+      {
+        "timestamp": 1741276800000,
+        "open_price": 677.14,
+        "high_price": 680.84,
+        "low_price": 676.66,
+        "close_price": 679.48,
+        "volume": 268127,
+        "turnover": 181948890000,
+        "open_interest": 70875
+      },
+      {
+        "timestamp": 1741536000000,
+        "open_price": 680.32,
+        "high_price": 682.12,
+        "low_price": 677.1,
+        "close_price": 681.5,
+        "volume": 302314,
+        "turnover": 205513060000,
+        "open_interest": 71086
+      },
+      {
+        "timestamp": 1741622400000,
+        "open_price": 680,
+        "high_price": 680.46,
+        "low_price": 674.34,
+        "close_price": 677.56,
+        "volume": 254007,
+        "turnover": 172167230000,
+        "open_interest": 67706
+      },
+      {
+        "timestamp": 1741708800000,
+        "open_price": 678.98,
+        "high_price": 680.44,
+        "low_price": 677.14,
+        "close_price": 679.56,
+        "volume": 192822,
+        "turnover": 130895268000,
+        "open_interest": 64124
+      },
+      {
+        "timestamp": 1741795200000,
+        "open_price": 680.4,
+        "high_price": 685.58,
+        "low_price": 678.52,
+        "close_price": 684.5,
+        "volume": 222190,
+        "turnover": 151629700000,
+        "open_interest": 64132
+      },
+      {
+        "timestamp": 1741881600000,
+        "open_price": 686.02,
+        "high_price": 697.6,
+        "low_price": 685.46,
+        "close_price": 694.96,
+        "volume": 278638,
+        "turnover": 192902440000,
+        "open_interest": 63787
+      },
+      {
+        "timestamp": 1742140800000,
+        "open_price": 696.04,
+        "high_price": 697.08,
+        "low_price": 693.02,
+        "close_price": 695.94,
+        "volume": 194491,
+        "turnover": 135180930000,
+        "open_interest": 61147
+      },
+      {
+        "timestamp": 1742227200000,
+        "open_price": 695,
+        "high_price": 701.26,
+        "low_price": 694.68,
+        "close_price": 700.7,
+        "volume": 184143,
+        "turnover": 128440171000,
+        "open_interest": 59911
+      },
+      {
+        "timestamp": 1742313600000,
+        "open_price": 704.34,
+        "high_price": 708.48,
+        "low_price": 702.3,
+        "close_price": 707.34,
+        "volume": 189910,
+        "turnover": 133818379000,
+        "open_interest": 55549
+      },
+      {
+        "timestamp": 1742400000000,
+        "open_price": 705.72,
+        "high_price": 710.12,
+        "low_price": 703.12,
+        "close_price": 708.5,
+        "volume": 172384,
+        "turnover": 121754980000,
+        "open_interest": 52092
+      },
+      {
+        "timestamp": 1742486400000,
+        "open_price": 709.8,
+        "high_price": 711.24,
+        "low_price": 705.9,
+        "close_price": 706.96,
+        "volume": 237974,
+        "turnover": 168657690000,
+        "open_interest": 207301
+      },
+      {
+        "timestamp": 1742745600000,
+        "open_price": 708,
+        "high_price": 708.7,
+        "low_price": 701.32,
+        "close_price": 707.14,
+        "volume": 283887,
+        "turnover": 200126470000,
+        "open_interest": 208073
+      },
+      {
+        "timestamp": 1742832000000,
+        "open_price": 706.48,
+        "high_price": 707.82,
+        "low_price": 703.72,
+        "close_price": 706.76,
+        "volume": 234643,
+        "turnover": 165596120000,
+        "open_interest": 206973
+      },
+      {
+        "timestamp": 1742918400000,
+        "open_price": 707,
+        "high_price": 710.02,
+        "low_price": 706.84,
+        "close_price": 709.02,
+        "volume": 238342,
+        "turnover": 168817900000,
+        "open_interest": 211694
+      },
+      {
+        "timestamp": 1743004800000,
+        "open_price": 709.52,
+        "high_price": 711.22,
+        "low_price": 706.5,
+        "close_price": 710.3,
+        "volume": 243137,
+        "turnover": 172351900000,
+        "open_interest": 211040
+      },
+      {
+        "timestamp": 1743091200000,
+        "open_price": 714.66,
+        "high_price": 722.88,
+        "low_price": 711.82,
+        "close_price": 722.8,
+        "volume": 413254,
+        "turnover": 296505250000,
+        "open_interest": 220712
+      },
+      {
+        "timestamp": 1743350400000,
+        "open_price": 721.48,
+        "high_price": 732.1,
+        "low_price": 719.28,
+        "close_price": 729.8,
+        "volume": 462428,
+        "turnover": 334738150000,
+        "open_interest": 223123
+      },
+      {
+        "timestamp": 1743436800000,
+        "open_price": 731.74,
+        "high_price": 739.8,
+        "low_price": 726.14,
+        "close_price": 736.3,
+        "volume": 510074,
+        "turnover": 373929620000,
+        "open_interest": 219054
+      },
+      {
+        "timestamp": 1743523200000,
+        "open_price": 737.1,
+        "high_price": 738.5,
+        "low_price": 731.1,
+        "close_price": 733.6,
+        "volume": 434172,
+        "turnover": 319311010000,
+        "open_interest": 213334
+      },
+      {
+        "timestamp": 1743609600000,
+        "open_price": 735.88,
+        "high_price": 747.98,
+        "low_price": 731.9,
+        "close_price": 739.04,
+        "volume": 537550,
+        "turnover": 397373140000,
+        "open_interest": 207567
+      },
+      {
+        "timestamp": 1743955200000,
+        "open_price": 701.8,
+        "high_price": 728,
+        "low_price": 701,
+        "close_price": 718.18,
+        "volume": 559347,
+        "turnover": 400828040000,
+        "open_interest": 191317
+      },
+      {
+        "timestamp": 1744041600000,
+        "open_price": 718.6,
+        "high_price": 720.38,
+        "low_price": 710.04,
+        "close_price": 719.22,
+        "volume": 559659,
+        "turnover": 400611220000,
+        "open_interest": 186814
+      },
+      {
+        "timestamp": 1744128000000,
+        "open_price": 718.26,
+        "high_price": 728.5,
+        "low_price": 716.56,
+        "close_price": 728.14,
+        "volume": 527616,
+        "turnover": 380579590000,
+        "open_interest": 193197
+      },
+      {
+        "timestamp": 1744214400000,
+        "open_price": 729,
+        "high_price": 744.88,
+        "low_price": 728.6,
+        "close_price": 744.48,
+        "volume": 703287,
+        "turnover": 518543590000,
+        "open_interest": 200633
+      },
+      {
+        "timestamp": 1744300800000,
+        "open_price": 743.14,
+        "high_price": 763.62,
+        "low_price": 740.68,
+        "close_price": 757.3,
+        "volume": 769599,
+        "turnover": 579309120000,
+        "open_interest": 194428
+      },
+      {
+        "timestamp": 1744560000000,
+        "open_price": 763,
+        "high_price": 766.5,
+        "low_price": 757.18,
+        "close_price": 763.64,
+        "volume": 610748,
+        "turnover": 465767360000,
+        "open_interest": 198620
+      },
+      {
+        "timestamp": 1744646400000,
+        "open_price": 759.4,
+        "high_price": 765.16,
+        "low_price": 757.32,
+        "close_price": 764.44,
+        "volume": 447203,
+        "turnover": 340392750000,
+        "open_interest": 200994
+      },
+      {
+        "timestamp": 1744732800000,
+        "open_price": 763.94,
+        "high_price": 782.38,
+        "low_price": 762.3,
+        "close_price": 781.6,
+        "volume": 449355,
+        "turnover": 347063720000,
+        "open_interest": 205198
+      },
+      {
+        "timestamp": 1744819200000,
+        "open_price": 783.5,
+        "high_price": 796.7,
+        "low_price": 781.6,
+        "close_price": 789.22,
+        "volume": 703879,
+        "turnover": 555166570000,
+        "open_interest": 197638
+      },
+      {
+        "timestamp": 1744905600000,
+        "open_price": 788.1,
+        "high_price": 791.9,
+        "low_price": 778.14,
+        "close_price": 791.02,
+        "volume": 595905,
+        "turnover": 468069560000,
+        "open_interest": 196309
+      },
+      {
+        "timestamp": 1745164800000,
+        "open_price": 790.12,
+        "high_price": 805.56,
+        "low_price": 788.22,
+        "close_price": 805.06,
+        "volume": 385994,
+        "turnover": 308197860000,
+        "open_interest": 198115
+      },
+      {
+        "timestamp": 1745251200000,
+        "open_price": 810.3,
+        "high_price": 836.3,
+        "low_price": 808.4,
+        "close_price": 831.42,
+        "volume": 872580,
+        "turnover": 716980830000,
+        "open_interest": 204671
+      },
+      {
+        "timestamp": 1745337600000,
+        "open_price": 820.58,
+        "high_price": 828.74,
+        "low_price": 783.06,
+        "close_price": 784.28,
+        "volume": 1365212,
+        "turnover": 1106147090000,
+        "open_interest": 185566
+      },
+      {
+        "timestamp": 1745424000000,
+        "open_price": 786.28,
+        "high_price": 804.84,
+        "low_price": 774.48,
+        "close_price": 792.2,
+        "volume": 1125865,
+        "turnover": 887675750000,
+        "open_interest": 173030
+      },
+      {
+        "timestamp": 1745510400000,
+        "open_price": 795.06,
+        "high_price": 801.36,
+        "low_price": 782.4,
+        "close_price": 787.2,
+        "volume": 662672,
+        "turnover": 524470510000,
+        "open_interest": 166311
+      },
+      {
+        "timestamp": 1745769600000,
+        "open_price": 784.5,
+        "high_price": 790.68,
+        "low_price": 777.16,
+        "close_price": 780.04,
+        "volume": 543425,
+        "turnover": 424655210000,
+        "open_interest": 151572
+      },
+      {
+        "timestamp": 1745856000000,
+        "open_price": 782.9,
+        "high_price": 794.66,
+        "low_price": 780.52,
+        "close_price": 785.14,
+        "volume": 433745,
+        "turnover": 341489180000,
+        "open_interest": 143824
+      },
+      {
+        "timestamp": 1745942400000,
+        "open_price": 784,
+        "high_price": 788.34,
+        "low_price": 780.02,
+        "close_price": 780.3,
+        "volume": 246636,
+        "turnover": 193334190000,
+        "open_interest": 127440
+      },
+      {
+        "timestamp": 1746460800000,
+        "open_price": 784.36,
+        "high_price": 799.56,
+        "low_price": 783.5,
+        "close_price": 794.8,
+        "volume": 197963,
+        "turnover": 157193550000,
+        "open_interest": 127407
+      },
+      {
+        "timestamp": 1746547200000,
+        "open_price": 802,
+        "high_price": 809.36,
+        "low_price": 795.6,
+        "close_price": 803.5,
+        "volume": 413639,
+        "turnover": 331786940000,
+        "open_interest": 188308
+      },
+      {
+        "timestamp": 1746633600000,
+        "open_price": 803.1,
+        "high_price": 809.88,
+        "low_price": 788.78,
+        "close_price": 790.78,
+        "volume": 565698,
+        "turnover": 453097600000,
+        "open_interest": 198555
+      },
+      {
+        "timestamp": 1746720000000,
+        "open_price": 795.86,
+        "high_price": 797.5,
+        "low_price": 777.1,
+        "close_price": 788.42,
+        "volume": 663192,
+        "turnover": 522704830000,
+        "open_interest": 205859
+      },
+      {
+        "timestamp": 1746979200000,
+        "open_price": 790.16,
+        "high_price": 792.64,
+        "low_price": 767.5,
+        "close_price": 772.28,
+        "volume": 608130,
+        "turnover": 474573010000,
+        "open_interest": 210772
+      },
+      {
+        "timestamp": 1747065600000,
+        "open_price": 760.8,
+        "high_price": 768.66,
+        "low_price": 756.02,
+        "close_price": 767.68,
+        "volume": 625489,
+        "turnover": 476967550000,
+        "open_interest": 214581
+      },
+      {
+        "timestamp": 1747152000000,
+        "open_price": 764,
+        "high_price": 768.28,
+        "low_price": 760.78,
+        "close_price": 761.72,
+        "volume": 497536,
+        "turnover": 380255870000,
+        "open_interest": 214778
+      },
+      {
+        "timestamp": 1747238400000,
+        "open_price": 750,
+        "high_price": 752.74,
+        "low_price": 732.64,
+        "close_price": 739.82,
+        "volume": 744074,
+        "turnover": 554508680000,
+        "open_interest": 211188
+      },
+      {
+        "timestamp": 1747324800000,
+        "open_price": 747.8,
+        "high_price": 759.2,
+        "low_price": 746.44,
+        "close_price": 751.8,
+        "volume": 481303,
+        "turnover": 361863200000,
+        "open_interest": 211481
+      },
+      {
+        "timestamp": 1747584000000,
+        "open_price": 743.7,
+        "high_price": 761.04,
+        "low_price": 743.04,
+        "close_price": 755.86,
+        "volume": 354299,
+        "turnover": 265995160000,
+        "open_interest": 209904
+      },
+      {
+        "timestamp": 1747670400000,
+        "open_price": 757,
+        "high_price": 759.56,
+        "low_price": 753.12,
+        "close_price": 754.38,
+        "volume": 268945,
+        "turnover": 203379890000,
+        "open_interest": 211353
+      },
+      {
+        "timestamp": 1747756800000,
+        "open_price": 760.6,
+        "high_price": 779.2,
+        "low_price": 758.68,
+        "close_price": 778.78,
+        "volume": 396470,
+        "turnover": 305552130000,
+        "open_interest": 222494
+      },
+      {
+        "timestamp": 1747843200000,
+        "open_price": 775.16,
+        "high_price": 785.36,
+        "low_price": 773.66,
+        "close_price": 780.1,
+        "volume": 307544,
+        "turnover": 239664660000,
+        "open_interest": 224053
+      },
+      {
+        "timestamp": 1747929600000,
+        "open_price": 775.22,
+        "high_price": 780.58,
+        "low_price": 770,
+        "close_price": 780.1,
+        "volume": 330158,
+        "turnover": 255889710000,
+        "open_interest": 220512
+      },
+      {
+        "timestamp": 1748188800000,
+        "open_price": 785,
+        "high_price": 786.82,
+        "low_price": 777.1,
+        "close_price": 777.3,
+        "volume": 296331,
+        "turnover": 231607390000,
+        "open_interest": 216132
+      },
+      {
+        "timestamp": 1748275200000,
+        "open_price": 777.9,
+        "high_price": 780.98,
+        "low_price": 770.38,
+        "close_price": 771.6,
+        "volume": 228706,
+        "turnover": 177671730000,
+        "open_interest": 204795
+      },
+      {
+        "timestamp": 1748361600000,
+        "open_price": 769.1,
+        "high_price": 773.8,
+        "low_price": 767.2,
+        "close_price": 772.28,
+        "volume": 210848,
+        "turnover": 162468700000,
+        "open_interest": 199056
+      },
+      {
+        "timestamp": 1748448000000,
+        "open_price": 772.7,
+        "high_price": 773.74,
+        "low_price": 759.3,
+        "close_price": 764.32,
+        "volume": 250594,
+        "turnover": 192061390000,
+        "open_interest": 195076
+      },
+      {
+        "timestamp": 1748534400000,
+        "open_price": 773.58,
+        "high_price": 776.16,
+        "low_price": 768.6,
+        "close_price": 771.8,
+        "volume": 236013,
+        "turnover": 182268880000,
+        "open_interest": 181246
+      },
+      {
+        "timestamp": 1748880000000,
+        "open_price": 789.4,
+        "high_price": 790,
+        "low_price": 781.6,
+        "close_price": 783.1,
+        "volume": 131022,
+        "turnover": 102942949000,
+        "open_interest": 180833
+      },
+      {
+        "timestamp": 1748966400000,
+        "open_price": 783.1,
+        "high_price": 785.78,
+        "low_price": 777.5,
+        "close_price": 782.42,
+        "volume": 191944,
+        "turnover": 150091570000,
+        "open_interest": 180310
+      },
+      {
+        "timestamp": 1749052800000,
+        "open_price": 782.4,
+        "high_price": 787.96,
+        "low_price": 780.72,
+        "close_price": 783.72,
+        "volume": 198422,
+        "turnover": 155637510000,
+        "open_interest": 182808
+      },
+      {
+        "timestamp": 1749139200000,
+        "open_price": 785.92,
+        "high_price": 786.9,
+        "low_price": 776.68,
+        "close_price": 783.24,
+        "volume": 272195,
+        "turnover": 213037960000,
+        "open_interest": 178314
+      },
+      {
+        "timestamp": 1749398400000,
+        "open_price": 781.12,
+        "high_price": 783.08,
+        "low_price": 767.08,
+        "close_price": 774.72,
+        "volume": 255991,
+        "turnover": 198453300000,
+        "open_interest": 173184
+      },
+      {
+        "timestamp": 1749484800000,
+        "open_price": 774,
+        "high_price": 777.16,
+        "low_price": 769.42,
+        "close_price": 775.06,
+        "volume": 179960,
+        "turnover": 139154100000,
+        "open_interest": 170163
+      },
+      {
+        "timestamp": 1749571200000,
+        "open_price": 777.7,
+        "high_price": 779.76,
+        "low_price": 774.02,
+        "close_price": 777.54,
+        "volume": 165488,
+        "turnover": 128595554000,
+        "open_interest": 168745
+      },
+      {
+        "timestamp": 1749657600000,
+        "open_price": 777,
+        "high_price": 786.5,
+        "low_price": 774.98,
+        "close_price": 785.16,
+        "volume": 218198,
+        "turnover": 170402670000,
+        "open_interest": 172351
+      },
+      {
+        "timestamp": 1749744000000,
+        "open_price": 786.98,
+        "high_price": 801.14,
+        "low_price": 785.16,
+        "close_price": 794.36,
+        "volume": 294538,
+        "turnover": 233563180000,
+        "open_interest": 176354
+      },
+      {
+        "timestamp": 1750003200000,
+        "open_price": 798.4,
+        "high_price": 800.3,
+        "low_price": 791.1,
+        "close_price": 792.3,
+        "volume": 228842,
+        "turnover": 182321430000,
+        "open_interest": 176263
+      },
+      {
+        "timestamp": 1750089600000,
+        "open_price": 792.68,
+        "high_price": 792.68,
+        "low_price": 782.1,
+        "close_price": 785.08,
+        "volume": 192889,
+        "turnover": 151822110000,
+        "open_interest": 168935
+      },
+      {
+        "timestamp": 1750176000000,
+        "open_price": 785.36,
+        "high_price": 787.48,
+        "low_price": 781.54,
+        "close_price": 785.42,
+        "volume": 164233,
+        "turnover": 128939743000,
+        "open_interest": 162421
+      },
+      {
+        "timestamp": 1750262400000,
+        "open_price": 786.5,
+        "high_price": 789.1,
+        "low_price": 779.26,
+        "close_price": 781.24,
+        "volume": 190490,
+        "turnover": 149519620000,
+        "open_interest": 161031
+      },
+      {
+        "timestamp": 1750348800000,
+        "open_price": 783.1,
+        "high_price": 784.98,
+        "low_price": 777.22,
+        "close_price": 778.58,
+        "volume": 149695,
+        "turnover": 116926336000,
+        "open_interest": 156301
+      },
+      {
+        "timestamp": 1750608000000,
+        "open_price": 777.26,
+        "high_price": 784.48,
+        "low_price": 776.46,
+        "close_price": 781.3,
+        "volume": 158979,
+        "turnover": 124283234000,
+        "open_interest": 152462
+      },
+      {
+        "timestamp": 1750694400000,
+        "open_price": 782,
+        "high_price": 787.96,
+        "low_price": 769.66,
+        "close_price": 771.86,
+        "volume": 248445,
+        "turnover": 193732300000,
+        "open_interest": 147344
+      },
+      {
+        "timestamp": 1750780800000,
+        "open_price": 769.86,
+        "high_price": 774.42,
+        "low_price": 764.98,
+        "close_price": 773.94,
+        "volume": 159583,
+        "turnover": 122879082000,
+        "open_interest": 145732
+      },
+      {
+        "timestamp": 1750867200000,
+        "open_price": 771.9,
+        "high_price": 775.68,
+        "low_price": 770.22,
+        "close_price": 775.28,
+        "volume": 128026,
+        "turnover": 98986153000,
+        "open_interest": 135267
+      },
+      {
+        "timestamp": 1750953600000,
+        "open_price": 772,
+        "high_price": 774.7,
+        "low_price": 764.96,
+        "close_price": 766.4,
+        "volume": 169217,
+        "turnover": 130322890000,
+        "open_interest": 129822
+      },
+      {
+        "timestamp": 1751212800000,
+        "open_price": 764.1,
+        "high_price": 768.58,
+        "low_price": 760.58,
+        "close_price": 767.58,
+        "volume": 211285,
+        "turnover": 161615580000,
+        "open_interest": 155821
+      },
+      {
+        "timestamp": 1751299200000,
+        "open_price": 766.18,
+        "high_price": 776.64,
+        "low_price": 765.4,
+        "close_price": 776.1,
+        "volume": 171739,
+        "turnover": 132350816000,
+        "open_interest": 167465
+      },
+      {
+        "timestamp": 1751385600000,
+        "open_price": 780.8,
+        "high_price": 781,
+        "low_price": 775.02,
+        "close_price": 776.04,
+        "volume": 202457,
+        "turnover": 157440380000,
+        "open_interest": 168596
+      },
+      {
+        "timestamp": 1751472000000,
+        "open_price": 779.02,
+        "high_price": 782.24,
+        "low_price": 776.22,
+        "close_price": 781.28,
+        "volume": 189582,
+        "turnover": 147639930000,
+        "open_interest": 175461
+      },
+      {
+        "timestamp": 1751558400000,
+        "open_price": 774.02,
+        "high_price": 777.88,
+        "low_price": 773.5,
+        "close_price": 777.06,
+        "volume": 213782,
+        "turnover": 165795200000,
+        "open_interest": 175040
+      },
+      {
+        "timestamp": 1751817600000,
+        "open_price": 775.38,
+        "high_price": 777.2,
+        "low_price": 769.34,
+        "close_price": 771.3,
+        "volume": 190256,
+        "turnover": 147051310000,
+        "open_interest": 175760
+      },
+      {
+        "timestamp": 1751904000000,
+        "open_price": 771.66,
+        "high_price": 777.28,
+        "low_price": 770.74,
+        "close_price": 776.22,
+        "volume": 187574,
+        "turnover": 145288650000,
+        "open_interest": 179131
+      },
+      {
+        "timestamp": 1751990400000,
+        "open_price": 774.98,
+        "high_price": 775.3,
+        "low_price": 765.22,
+        "close_price": 766.82,
+        "volume": 310838,
+        "turnover": 239203530000,
+        "open_interest": 181258
+      },
+      {
+        "timestamp": 1752076800000,
+        "open_price": 767.5,
+        "high_price": 774.08,
+        "low_price": 767.08,
+        "close_price": 773.3,
+        "volume": 205604,
+        "turnover": 158551160000,
+        "open_interest": 184003
+      },
+      {
+        "timestamp": 1752163200000,
+        "open_price": 773.3,
+        "high_price": 775.88,
+        "low_price": 770.46,
+        "close_price": 773.56,
+        "volume": 217649,
+        "turnover": 168281660000,
+        "open_interest": 181932
+      },
+      {
+        "timestamp": 1752422400000,
+        "open_price": 777.62,
+        "high_price": 781.46,
+        "low_price": 776.24,
+        "close_price": 781.4,
+        "volume": 249578,
+        "turnover": 194298420000,
+        "open_interest": 191083
+      },
+      {
+        "timestamp": 1752508800000,
+        "open_price": 777,
+        "high_price": 781.52,
+        "low_price": 775.84,
+        "close_price": 780.4,
+        "volume": 216294,
+        "turnover": 168316790000,
+        "open_interest": 198270
+      },
+      {
+        "timestamp": 1752595200000,
+        "open_price": 778,
+        "high_price": 779.4,
+        "low_price": 773.84,
+        "close_price": 776.66,
+        "volume": 259450,
+        "turnover": 201473350000,
+        "open_interest": 200708
+      },
+      {
+        "timestamp": 1752681600000,
+        "open_price": 776.22,
+        "high_price": 782.84,
+        "low_price": 773.64,
+        "close_price": 776.28,
+        "volume": 375362,
+        "turnover": 291920850000,
+        "open_interest": 203084
+      },
+      {
+        "timestamp": 1752768000000,
+        "open_price": 772,
+        "high_price": 777.66,
+        "low_price": 771.9,
+        "close_price": 777.02,
+        "volume": 221277,
+        "turnover": 171576880000,
+        "open_interest": 202287
+      },
+      {
+        "timestamp": 1753027200000,
+        "open_price": 780.1,
+        "high_price": 782.58,
+        "low_price": 778.08,
+        "close_price": 781.7,
+        "volume": 216188,
+        "turnover": 168586310000,
+        "open_interest": 211239
+      },
+      {
+        "timestamp": 1753113600000,
+        "open_price": 784.7,
+        "high_price": 787.8,
+        "low_price": 784.2,
+        "close_price": 784.84,
+        "volume": 215395,
+        "turnover": 169258120000,
+        "open_interest": 216722
+      },
+      {
+        "timestamp": 1753200000000,
+        "open_price": 788.5,
+        "high_price": 794,
+        "low_price": 787.6,
+        "close_price": 792.9,
+        "volume": 286795,
+        "turnover": 226959200000,
+        "open_interest": 222387
+      },
+      {
+        "timestamp": 1753286400000,
+        "open_price": 790.98,
+        "high_price": 791.22,
+        "low_price": 777.66,
+        "close_price": 778.74,
+        "volume": 331217,
+        "turnover": 259758690000,
+        "open_interest": 213456
+      },
+      {
+        "timestamp": 1753372800000,
+        "open_price": 774.88,
+        "high_price": 779.24,
+        "low_price": 774.32,
+        "close_price": 777.32,
+        "volume": 190255,
+        "turnover": 147897020000,
+        "open_interest": 211851
+      },
+      {
+        "timestamp": 1753632000000,
+        "open_price": 772.82,
+        "high_price": 775.84,
+        "low_price": 770.58,
+        "close_price": 774.78,
+        "volume": 256019,
+        "turnover": 197964280000,
+        "open_interest": 209675
+      },
+      {
+        "timestamp": 1753718400000,
+        "open_price": 772.66,
+        "high_price": 773.3,
+        "low_price": 767.68,
+        "close_price": 771.44,
+        "volume": 219932,
+        "turnover": 169458360000,
+        "open_interest": 212407
+      },
+      {
+        "timestamp": 1753804800000,
+        "open_price": 772.7,
+        "high_price": 775.08,
+        "low_price": 770.84,
+        "close_price": 773.78,
+        "volume": 206379,
+        "turnover": 159549570000,
+        "open_interest": 214105
+      },
+      {
+        "timestamp": 1753891200000,
+        "open_price": 771.3,
+        "high_price": 772.44,
+        "low_price": 766.86,
+        "close_price": 770.28,
+        "volume": 260701,
+        "turnover": 200735410000,
+        "open_interest": 217080
+      },
+      {
+        "timestamp": 1753977600000,
+        "open_price": 772.5,
+        "high_price": 773.16,
+        "low_price": 768.5,
+        "close_price": 770.72,
+        "volume": 189185,
+        "turnover": 145841830000,
+        "open_interest": 218768
+      },
+      {
+        "timestamp": 1754236800000,
+        "open_price": 778.5,
+        "high_price": 781.78,
+        "low_price": 778.42,
+        "close_price": 781.42,
+        "volume": 271828,
+        "turnover": 212145040000,
+        "open_interest": 217696
+      },
+      {
+        "timestamp": 1754323200000,
+        "open_price": 782.4,
+        "high_price": 786.18,
+        "low_price": 782.3,
+        "close_price": 782.5,
+        "volume": 193353,
+        "turnover": 151648870000,
+        "open_interest": 218652
+      },
+      {
+        "timestamp": 1754409600000,
+        "open_price": 782.8,
+        "high_price": 785.82,
+        "low_price": 782.58,
+        "close_price": 783.68,
+        "volume": 191341,
+        "turnover": 150055890000,
+        "open_interest": 215212
+      },
+      {
+        "timestamp": 1754496000000,
+        "open_price": 782.28,
+        "high_price": 785.5,
+        "low_price": 781.08,
+        "close_price": 785.02,
+        "volume": 187081,
+        "turnover": 146557650000,
+        "open_interest": 217630
+      },
+      {
+        "timestamp": 1754582400000,
+        "open_price": 784.18,
+        "high_price": 788.36,
+        "low_price": 783.34,
+        "close_price": 787.8,
+        "volume": 251828,
+        "turnover": 197905900000,
+        "open_interest": 220321
+      },
+      {
+        "timestamp": 1754841600000,
+        "open_price": 787.02,
+        "high_price": 788.92,
+        "low_price": 778.74,
+        "close_price": 779.48,
+        "volume": 278074,
+        "turnover": 218226160000,
+        "open_interest": 211644
+      },
+      {
+        "timestamp": 1754928000000,
+        "open_price": 777.52,
+        "high_price": 778.78,
+        "low_price": 775.52,
+        "close_price": 776.04,
+        "volume": 194063,
+        "turnover": 150812260000,
+        "open_interest": 204736
+      },
+      {
+        "timestamp": 1755014400000,
+        "open_price": 777.28,
+        "high_price": 777.82,
+        "low_price": 773.8,
+        "close_price": 777.72,
+        "volume": 206809,
+        "turnover": 160544870000,
+        "open_interest": 201477
+      },
+      {
+        "timestamp": 1755100800000,
+        "open_price": 778.12,
+        "high_price": 780.58,
+        "low_price": 777.02,
+        "close_price": 778.7,
+        "volume": 149006,
+        "turnover": 116046380000,
+        "open_interest": 199577
+      },
+      {
+        "timestamp": 1755187200000,
+        "open_price": 776.9,
+        "high_price": 777.32,
+        "low_price": 773.22,
+        "close_price": 775.8,
+        "volume": 160609,
+        "turnover": 124502230000,
+        "open_interest": 197655
+      },
+      {
+        "timestamp": 1755446400000,
+        "open_price": 775.92,
+        "high_price": 777.84,
+        "low_price": 774.52,
+        "close_price": 777.66,
+        "volume": 129189,
+        "turnover": 100259048000,
+        "open_interest": 194004
+      },
+      {
+        "timestamp": 1755532800000,
+        "open_price": 776.98,
+        "high_price": 776.98,
+        "low_price": 773.84,
+        "close_price": 775.06,
+        "volume": 121675,
+        "turnover": 94342819000,
+        "open_interest": 191435
+      },
+      {
+        "timestamp": 1755619200000,
+        "open_price": 774.72,
+        "high_price": 775.54,
+        "low_price": 770.38,
+        "close_price": 772.68,
+        "volume": 153091,
+        "turnover": 118310944000,
+        "open_interest": 191474
+      },
+      {
+        "timestamp": 1755705600000,
+        "open_price": 776.5,
+        "high_price": 777.5,
+        "low_price": 774.32,
+        "close_price": 775.12,
+        "volume": 128755,
+        "turnover": 99936308000,
+        "open_interest": 183215
+      },
+      {
+        "timestamp": 1755792000000,
+        "open_price": 776,
+        "high_price": 777.22,
+        "low_price": 772.74,
+        "close_price": 773.4,
+        "volume": 139379,
+        "turnover": 108106153000,
+        "open_interest": 181769
+      },
+      {
+        "timestamp": 1756051200000,
+        "open_price": 772.6,
+        "high_price": 781.88,
+        "low_price": 772.12,
+        "close_price": 779.18,
+        "volume": 226253,
+        "turnover": 176259170000,
+        "open_interest": 180151
+      },
+      {
+        "timestamp": 1756137600000,
+        "open_price": 778.44,
+        "high_price": 782.4,
+        "low_price": 778.26,
+        "close_price": 781.12,
+        "volume": 118442,
+        "turnover": 92414971000,
+        "open_interest": 174588
+      },
+      {
+        "timestamp": 1756224000000,
+        "open_price": 780.68,
+        "high_price": 783.28,
+        "low_price": 780,
+        "close_price": 781.16,
+        "volume": 135834,
+        "turnover": 106164382000,
+        "open_interest": 166596
+      },
+      {
+        "timestamp": 1756310400000,
+        "open_price": 782,
+        "high_price": 784.58,
+        "low_price": 781.4,
+        "close_price": 783.22,
+        "volume": 148309,
+        "turnover": 116089104000,
+        "open_interest": 144469
+      },
+      {
+        "timestamp": 1756396800000,
+        "open_price": 783,
+        "high_price": 785.4,
+        "low_price": 782.18,
+        "close_price": 785.12,
+        "volume": 145863,
+        "turnover": 114396625000,
+        "open_interest": 136691
+      },
+      {
+        "timestamp": 1756656000000,
+        "open_price": 786.1,
+        "high_price": 802.38,
+        "low_price": 785.7,
+        "close_price": 800.56,
+        "volume": 313792,
+        "turnover": 249375540000,
+        "open_interest": 140691
+      },
+      {
+        "timestamp": 1756742400000,
+        "open_price": 799.54,
+        "high_price": 809.98,
+        "low_price": 799.08,
+        "close_price": 804.32,
+        "volume": 199052,
+        "turnover": 160102500000,
+        "open_interest": 138624
+      },
+      {
+        "timestamp": 1756828800000,
+        "open_price": 804.42,
+        "high_price": 816.78,
+        "low_price": 802.5,
+        "close_price": 814.88,
+        "volume": 265502,
+        "turnover": 215148570000,
+        "open_interest": 142330
+      },
+      {
+        "timestamp": 1756915200000,
+        "open_price": 817.5,
+        "high_price": 823.24,
+        "low_price": 807.18,
+        "close_price": 812.98,
+        "volume": 302967,
+        "turnover": 247247870000,
+        "open_interest": 136664
+      },
+      {
+        "timestamp": 1757001600000,
+        "open_price": 815.06,
+        "high_price": 817.76,
+        "low_price": 811.36,
+        "close_price": 815.6,
+        "volume": 183319,
+        "turnover": 149333070000,
+        "open_interest": 132985
+      },
+      {
+        "timestamp": 1757260800000,
+        "open_price": 822.1,
+        "high_price": 824.42,
+        "low_price": 818.04,
+        "close_price": 822.86,
+        "volume": 258829,
+        "turnover": 212582360000,
+        "open_interest": 129838
+      },
+      {
+        "timestamp": 1757347200000,
+        "open_price": 827.5,
+        "high_price": 836.96,
+        "low_price": 827.36,
+        "close_price": 834.48,
+        "volume": 262249,
+        "turnover": 218105200000,
+        "open_interest": 124881
+      },
+      {
+        "timestamp": 1757433600000,
+        "open_price": 834.06,
+        "high_price": 840.82,
+        "low_price": 827.26,
+        "close_price": 833.42,
+        "volume": 297857,
+        "turnover": 248224310000,
+        "open_interest": 119424
+      },
+      {
+        "timestamp": 1757520000000,
+        "open_price": 833.38,
+        "high_price": 836.62,
+        "low_price": 828.5,
+        "close_price": 830.78,
+        "volume": 165360,
+        "turnover": 137807170000,
+        "open_interest": 114423
+      },
+      {
+        "timestamp": 1757606400000,
+        "open_price": 829.52,
+        "high_price": 835.28,
+        "low_price": 826.64,
+        "close_price": 834.22,
+        "volume": 170217,
+        "turnover": 141404750000,
+        "open_interest": 109267
+      },
+      {
+        "timestamp": 1757865600000,
+        "open_price": 833.82,
+        "high_price": 835.34,
+        "low_price": 828.42,
+        "close_price": 831.6,
+        "volume": 131159,
+        "turnover": 109199952000,
+        "open_interest": 104349
+      },
+      {
+        "timestamp": 1757952000000,
+        "open_price": 833.48,
+        "high_price": 842.4,
+        "low_price": 833.14,
+        "close_price": 842.08,
+        "volume": 152819,
+        "turnover": 128081999000,
+        "open_interest": 104060
+      },
+      {
+        "timestamp": 1758038400000,
+        "open_price": 841.16,
+        "high_price": 843.42,
+        "low_price": 834.16,
+        "close_price": 835.08,
+        "volume": 164311,
+        "turnover": 137859320000,
+        "open_interest": 96007
+      },
+      {
+        "timestamp": 1758124800000,
+        "open_price": 835.34,
+        "high_price": 839,
+        "low_price": 823.96,
+        "close_price": 824.1,
+        "volume": 192704,
+        "turnover": 160290040000,
+        "open_interest": 87731
+      },
+      {
+        "timestamp": 1758211200000,
+        "open_price": 832.12,
+        "high_price": 833.16,
+        "low_price": 826.86,
+        "close_price": 830.56,
+        "volume": 210003,
+        "turnover": 174250520000,
+        "open_interest": 240177
+      },
+      {
+        "timestamp": 1758470400000,
+        "open_price": 831.02,
+        "high_price": 847.26,
+        "low_price": 829.86,
+        "close_price": 846.5,
+        "volume": 230847,
+        "turnover": 193617020000,
+        "open_interest": 260256
+      },
+      {
+        "timestamp": 1758556800000,
+        "open_price": 847.5,
+        "high_price": 856.3,
+        "low_price": 845.04,
+        "close_price": 855.44,
+        "volume": 258495,
+        "turnover": 220035020000,
+        "open_interest": 271554
+      },
+      {
+        "timestamp": 1758643200000,
+        "open_price": 861.34,
+        "high_price": 862.1,
+        "low_price": 853.74,
+        "close_price": 860,
+        "volume": 285621,
+        "turnover": 245238810000,
+        "open_interest": 274765
+      },
+      {
+        "timestamp": 1758729600000,
+        "open_price": 860,
+        "high_price": 861.22,
+        "low_price": 852.08,
+        "close_price": 854.72,
+        "volume": 270576,
+        "turnover": 231598930000,
+        "open_interest": 266629
+      },
+      {
+        "timestamp": 1758816000000,
+        "open_price": 854,
+        "high_price": 859.04,
+        "low_price": 850.74,
+        "close_price": 856.06,
+        "volume": 270430,
+        "turnover": 231236490000,
+        "open_interest": 264305
+      },
+      {
+        "timestamp": 1759075200000,
+        "open_price": 857.7,
+        "high_price": 867,
+        "low_price": 855.56,
+        "close_price": 866.52,
+        "volume": 333591,
+        "turnover": 287446920000,
+        "open_interest": 263220
+      },
+      {
+        "timestamp": 1759161600000,
+        "open_price": 866.88,
+        "high_price": 880,
+        "low_price": 865.08,
+        "close_price": 874.4,
+        "volume": 226548,
+        "turnover": 197630400000,
+        "open_interest": 256876
+      },
+      {
+        "timestamp": 1759939200000,
+        "open_price": 909.96,
+        "high_price": 918.88,
+        "low_price": 903.4,
+        "close_price": 914.32,
+        "volume": 196141,
+        "turnover": 179074470000,
+        "open_interest": 251137
+      },
+      {
+        "timestamp": 1760025600000,
+        "open_price": 918.06,
+        "high_price": 921.4,
+        "low_price": 898.06,
+        "close_price": 901.56,
+        "volume": 434566,
+        "turnover": 395205630000,
+        "open_interest": 238522
+      },
+      {
+        "timestamp": 1760284800000,
+        "open_price": 904.88,
+        "high_price": 928.88,
+        "low_price": 901.8,
+        "close_price": 927.56,
+        "volume": 446705,
+        "turnover": 408418780000,
+        "open_interest": 239996
+      },
+      {
+        "timestamp": 1760371200000,
+        "open_price": 929.5,
+        "high_price": 958.1,
+        "low_price": 929.14,
+        "close_price": 938.98,
+        "volume": 555171,
+        "turnover": 522219120000,
+        "open_interest": 228459
+      },
+      {
+        "timestamp": 1760457600000,
+        "open_price": 937.5,
+        "high_price": 960.42,
+        "low_price": 934.5,
+        "close_price": 960.34,
+        "volume": 420246,
+        "turnover": 398789690000,
+        "open_interest": 230686
+      },
+      {
+        "timestamp": 1760544000000,
+        "open_price": 958,
+        "high_price": 971.58,
+        "low_price": 956.38,
+        "close_price": 966.42,
+        "volume": 459193,
+        "turnover": 442207890000,
+        "open_interest": 225159
+      },
+      {
+        "timestamp": 1760630400000,
+        "open_price": 968.56,
+        "high_price": 1001,
+        "low_price": 968.56,
+        "close_price": 999.8,
+        "volume": 640615,
+        "turnover": 631901360000,
+        "open_interest": 222192
+      },
+      {
+        "timestamp": 1760889600000,
+        "open_price": 989.7,
+        "high_price": 989.8,
+        "low_price": 960.06,
+        "close_price": 970.32,
+        "volume": 728228,
+        "turnover": 709601750000,
+        "open_interest": 207916
+      },
+      {
+        "timestamp": 1760976000000,
+        "open_price": 990,
+        "high_price": 1001.96,
+        "low_price": 982.28,
+        "close_price": 994.06,
+        "volume": 496445,
+        "turnover": 492196730000,
+        "open_interest": 205110
+      },
+      {
+        "timestamp": 1761062400000,
+        "open_price": 962.82,
+        "high_price": 966.64,
+        "low_price": 933.08,
+        "close_price": 952.56,
+        "volume": 728934,
+        "turnover": 692189880000,
+        "open_interest": 192803
+      },
+      {
+        "timestamp": 1761148800000,
+        "open_price": 927.66,
+        "high_price": 948,
+        "low_price": 923.62,
+        "close_price": 942.28,
+        "volume": 555735,
+        "turnover": 519117280000,
+        "open_interest": 189131
+      },
+      {
+        "timestamp": 1761235200000,
+        "open_price": 945.02,
+        "high_price": 951.86,
+        "low_price": 935.56,
+        "close_price": 938.1,
+        "volume": 370912,
+        "turnover": 350822650000,
+        "open_interest": 185813
+      },
+      {
+        "timestamp": 1761494400000,
+        "open_price": 936.16,
+        "high_price": 948.46,
+        "low_price": 931.2,
+        "close_price": 934.14,
+        "volume": 386272,
+        "turnover": 363440540000,
+        "open_interest": 180815
+      },
+      {
+        "timestamp": 1761580800000,
+        "open_price": 926.92,
+        "high_price": 928.56,
+        "low_price": 900.62,
+        "close_price": 901.38,
+        "volume": 474483,
+        "turnover": 434572020000,
+        "open_interest": 175916
+      },
+      {
+        "timestamp": 1761667200000,
+        "open_price": 895.12,
+        "high_price": 911.98,
+        "low_price": 893.64,
+        "close_price": 910.88,
+        "volume": 363239,
+        "turnover": 328640020000,
+        "open_interest": 168691
+      },
+      {
+        "timestamp": 1761753600000,
+        "open_price": 919.7,
+        "high_price": 920.24,
+        "low_price": 896,
+        "close_price": 912.16,
+        "volume": 412100,
+        "turnover": 375150690000,
+        "open_interest": 163611
+      },
+      {
+        "timestamp": 1761840000000,
+        "open_price": 910,
+        "high_price": 926.3,
+        "low_price": 908.8,
+        "close_price": 921.92,
+        "volume": 395964,
+        "turnover": 363614820000,
+        "open_interest": 156891
+      },
+      {
+        "timestamp": 1762099200000,
+        "open_price": 924.6,
+        "high_price": 927.28,
+        "low_price": 911.18,
+        "close_price": 922.58,
+        "volume": 341261,
+        "turnover": 314035710000,
+        "open_interest": 151373
+      },
+      {
+        "timestamp": 1762185600000,
+        "open_price": 921.9,
+        "high_price": 925.86,
+        "low_price": 912.08,
+        "close_price": 915.58,
+        "volume": 332993,
+        "turnover": 306153540000,
+        "open_interest": 144602
+      },
+      {
+        "timestamp": 1762272000000,
+        "open_price": 915.42,
+        "high_price": 918.7,
+        "low_price": 903.86,
+        "close_price": 912.26,
+        "volume": 338110,
+        "turnover": 307892100000,
+        "open_interest": 141428
+      },
+      {
+        "timestamp": 1762358400000,
+        "open_price": 913.5,
+        "high_price": 917.8,
+        "low_price": 911.68,
+        "close_price": 917.8,
+        "volume": 238433,
+        "turnover": 218100210000,
+        "open_interest": 137883
+      },
+      {
+        "timestamp": 1762444800000,
+        "open_price": 920.3,
+        "high_price": 922.84,
+        "low_price": 912,
+        "close_price": 921.26,
+        "volume": 274053,
+        "turnover": 251501190000,
+        "open_interest": 136660
+      },
+      {
+        "timestamp": 1762704000000,
+        "open_price": 918.74,
+        "high_price": 937.08,
+        "low_price": 916.28,
+        "close_price": 935.98,
+        "volume": 320688,
+        "turnover": 296382150000,
+        "open_interest": 136657
+      },
+      {
+        "timestamp": 1762790400000,
+        "open_price": 940.18,
+        "high_price": 952.9,
+        "low_price": 936.2,
+        "close_price": 948.88,
+        "volume": 282349,
+        "turnover": 266618920000,
+        "open_interest": 131045
+      },
+      {
+        "timestamp": 1762876800000,
+        "open_price": 949.84,
+        "high_price": 952.08,
+        "low_price": 940.78,
+        "close_price": 945.76,
+        "volume": 260377,
+        "turnover": 246452700000,
+        "open_interest": 124540
+      },
+      {
+        "timestamp": 1762963200000,
+        "open_price": 947.6,
+        "high_price": 963.96,
+        "low_price": 945.96,
+        "close_price": 961.22,
+        "volume": 307850,
+        "turnover": 294289450000,
+        "open_interest": 124239
+      },
+      {
+        "timestamp": 1763049600000,
+        "open_price": 967.2,
+        "high_price": 967.96,
+        "low_price": 952,
+        "close_price": 953.2,
+        "volume": 307687,
+        "turnover": 295107690000,
+        "open_interest": 113597
+      },
+      {
+        "timestamp": 1763308800000,
+        "open_price": 940.88,
+        "high_price": 940.88,
+        "low_price": 921.38,
+        "close_price": 929.46,
+        "volume": 402784,
+        "turnover": 374939780000,
+        "open_interest": 101723
+      },
+      {
+        "timestamp": 1763395200000,
+        "open_price": 932.26,
+        "high_price": 935.52,
+        "low_price": 917.58,
+        "close_price": 918.52,
+        "volume": 236915,
+        "turnover": 219597800000,
+        "open_interest": 90872
+      },
+      {
+        "timestamp": 1763481600000,
+        "open_price": 922.54,
+        "high_price": 938.32,
+        "low_price": 922.54,
+        "close_price": 937,
+        "volume": 239515,
+        "turnover": 222875050000,
+        "open_interest": 82838
+      },
+      {
+        "timestamp": 1763568000000,
+        "open_price": 941.98,
+        "high_price": 945.8,
+        "low_price": 929.2,
+        "close_price": 932.56,
+        "volume": 223736,
+        "turnover": 209710940000,
+        "open_interest": 73837
+      },
+      {
+        "timestamp": 1763654400000,
+        "open_price": 938.54,
+        "high_price": 942.94,
+        "low_price": 926.12,
+        "close_price": 926.94,
+        "volume": 352583,
+        "turnover": 329734860000,
+        "open_interest": 160310
+      },
+      {
+        "timestamp": 1763913600000,
+        "open_price": 933.98,
+        "high_price": 940.08,
+        "low_price": 927.52,
+        "close_price": 930.32,
+        "volume": 314958,
+        "turnover": 293771890000,
+        "open_interest": 164620
+      },
+      {
+        "timestamp": 1764000000000,
+        "open_price": 935.6,
+        "high_price": 949.78,
+        "low_price": 933.38,
+        "close_price": 946.5,
+        "volume": 299689,
+        "turnover": 282175500000,
+        "open_interest": 181169
+      },
+      {
+        "timestamp": 1764086400000,
+        "open_price": 942.56,
+        "high_price": 950.8,
+        "low_price": 939.04,
+        "close_price": 946.72,
+        "volume": 341225,
+        "turnover": 322740720000,
+        "open_interest": 188763
+      },
+      {
+        "timestamp": 1764172800000,
+        "open_price": 947,
+        "high_price": 949.94,
+        "low_price": 943.2,
+        "close_price": 947.16,
+        "volume": 273359,
+        "turnover": 258810840000,
+        "open_interest": 195755
+      },
+      {
+        "timestamp": 1764259200000,
+        "open_price": 947.02,
+        "high_price": 955.5,
+        "low_price": 945.74,
+        "close_price": 953.92,
+        "volume": 189713,
+        "turnover": 180339330000,
+        "open_interest": 202129
+      },
+      {
+        "timestamp": 1764518400000,
+        "open_price": 951.92,
+        "high_price": 968.16,
+        "low_price": 948.14,
+        "close_price": 963.28,
+        "volume": 342979,
+        "turnover": 328694260000,
+        "open_interest": 205325
+      },
+      {
+        "timestamp": 1764604800000,
+        "open_price": 964.82,
+        "high_price": 968.26,
+        "low_price": 955.22,
+        "close_price": 958.42,
+        "volume": 313720,
+        "turnover": 301797970000,
+        "open_interest": 202038
+      },
+      {
+        "timestamp": 1764691200000,
+        "open_price": 958,
+        "high_price": 962.18,
+        "low_price": 948.18,
+        "close_price": 956.7,
+        "volume": 300096,
+        "turnover": 287134820000,
+        "open_interest": 197799
+      },
+      {
+        "timestamp": 1764777600000,
+        "open_price": 958,
+        "high_price": 964.12,
+        "low_price": 949.78,
+        "close_price": 953.42,
+        "volume": 310489,
+        "turnover": 297337260000,
+        "open_interest": 197638
+      },
+      {
+        "timestamp": 1764864000000,
+        "open_price": 954.5,
+        "high_price": 962.3,
+        "low_price": 952.62,
+        "close_price": 961.04,
+        "volume": 237697,
+        "turnover": 227556330000,
+        "open_interest": 196953
+      },
+      {
+        "timestamp": 1765123200000,
+        "open_price": 962.34,
+        "high_price": 967.88,
+        "low_price": 954.5,
+        "close_price": 958.7,
+        "volume": 298231,
+        "turnover": 286443740000,
+        "open_interest": 197193
+      },
+      {
+        "timestamp": 1765209600000,
+        "open_price": 958.04,
+        "high_price": 958.5,
+        "low_price": 949,
+        "close_price": 951.54,
+        "volume": 229564,
+        "turnover": 218971700000,
+        "open_interest": 194493
+      },
+      {
+        "timestamp": 1765296000000,
+        "open_price": 955.7,
+        "high_price": 959.02,
+        "low_price": 952.22,
+        "close_price": 956.4,
+        "volume": 222609,
+        "turnover": 212817820000,
+        "open_interest": 192659
+      },
+      {
+        "timestamp": 1765382400000,
+        "open_price": 954.48,
+        "high_price": 966.6,
+        "low_price": 953.2,
+        "close_price": 957.9,
+        "volume": 242710,
+        "turnover": 232509560000,
+        "open_interest": 192178
+      },
+      {
+        "timestamp": 1765468800000,
+        "open_price": 958.9,
+        "high_price": 970.88,
+        "low_price": 955.5,
+        "close_price": 970.66,
+        "volume": 291736,
+        "turnover": 281433360000,
+        "open_interest": 203874
+      },
+      {
+        "timestamp": 1765728000000,
+        "open_price": 980.62,
+        "high_price": 985.78,
+        "low_price": 963.5,
+        "close_price": 983.16,
+        "volume": 439762,
+        "turnover": 429779190000,
+        "open_interest": 203038
+      },
+      {
+        "timestamp": 1765814400000,
+        "open_price": 983.34,
+        "high_price": 983.8,
+        "low_price": 967.08,
+        "close_price": 971.42,
+        "volume": 293904,
+        "turnover": 286727200000,
+        "open_interest": 196206
+      },
+      {
+        "timestamp": 1765900800000,
+        "open_price": 972.5,
+        "high_price": 982.78,
+        "low_price": 971.72,
+        "close_price": 979.72,
+        "volume": 275889,
+        "turnover": 269635010000,
+        "open_interest": 197105
+      },
+      {
+        "timestamp": 1765987200000,
+        "open_price": 977,
+        "high_price": 982.92,
+        "low_price": 976.54,
+        "close_price": 980.5,
+        "volume": 241116,
+        "turnover": 236279420000,
+        "open_interest": 196752
+      },
+      {
+        "timestamp": 1766073600000,
+        "open_price": 977.6,
+        "high_price": 988.8,
+        "low_price": 975.14,
+        "close_price": 979.9,
+        "volume": 328878,
+        "turnover": 322398100000,
+        "open_interest": 189662
+      },
+      {
+        "timestamp": 1766332800000,
+        "open_price": 979.9,
+        "high_price": 1000.86,
+        "low_price": 978.32,
+        "close_price": 1000.86,
+        "volume": 278793,
+        "turnover": 275257810000,
+        "open_interest": 202290
+      },
+      {
+        "timestamp": 1766419200000,
+        "open_price": 999.36,
+        "high_price": 1018.68,
+        "low_price": 998,
+        "close_price": 1014.24,
+        "volume": 276418,
+        "turnover": 278733150000,
+        "open_interest": 199893
+      },
+      {
+        "timestamp": 1766505600000,
+        "open_price": 1015,
+        "high_price": 1022.88,
+        "low_price": 1000.5,
+        "close_price": 1014.68,
+        "volume": 351301,
+        "turnover": 355744640000,
+        "open_interest": 186798
+      },
+      {
+        "timestamp": 1766592000000,
+        "open_price": 1013.94,
+        "high_price": 1014.28,
+        "low_price": 1003.12,
+        "close_price": 1008.76,
+        "volume": 220136,
+        "turnover": 222079600000,
+        "open_interest": 182179
+      },
+      {
+        "timestamp": 1766678400000,
+        "open_price": 1007,
+        "high_price": 1023.96,
+        "low_price": 1007,
+        "close_price": 1016.3,
+        "volume": 224588,
+        "turnover": 228279780000,
+        "open_interest": 180712
+      },
+      {
+        "timestamp": 1766937600000,
+        "open_price": 1015.38,
+        "high_price": 1024,
+        "low_price": 1006,
+        "close_price": 1007.18,
+        "volume": 345222,
+        "turnover": 350911690000,
+        "open_interest": 166024
+      },
+      {
+        "timestamp": 1767024000000,
+        "open_price": 1004.72,
+        "high_price": 1007.12,
+        "low_price": 970.02,
+        "close_price": 984.84,
+        "volume": 391541,
+        "turnover": 386037070000,
+        "open_interest": 144462
+      },
+      {
+        "timestamp": 1767110400000,
+        "open_price": 993.76,
+        "high_price": 993.76,
+        "low_price": 964,
+        "close_price": 977.56,
+        "volume": 284555,
+        "turnover": 279213840000,
+        "open_interest": 136303
+      },
+      {
+        "timestamp": 1767542400000,
+        "open_price": 991,
+        "high_price": 997.22,
+        "low_price": 988.52,
+        "close_price": 995,
+        "volume": 115296,
+        "turnover": 114418140000,
+        "open_interest": 132523
+      },
+      {
+        "timestamp": 1767628800000,
+        "open_price": 994.02,
+        "high_price": 1007.42,
+        "low_price": 991.6,
+        "close_price": 1004.98,
+        "volume": 192491,
+        "turnover": 192610800000,
+        "open_interest": 130227
+      },
+      {
+        "timestamp": 1767715200000,
+        "open_price": 1006,
+        "high_price": 1011,
+        "low_price": 997.64,
+        "close_price": 998.9,
+        "volume": 200100,
+        "turnover": 201161620000,
+        "open_interest": 126147
+      },
+      {
+        "timestamp": 1767801600000,
+        "open_price": 999.4,
+        "high_price": 1004.94,
+        "low_price": 993.58,
+        "close_price": 997.94,
+        "volume": 193114,
+        "turnover": 193063270000,
+        "open_interest": 119995
+      },
+      {
+        "timestamp": 1767888000000,
+        "open_price": 996.7,
+        "high_price": 1007,
+        "low_price": 993,
+        "close_price": 1006.48,
+        "volume": 161188,
+        "turnover": 161278220000,
+        "open_interest": 119286
+      },
+      {
+        "timestamp": 1768147200000,
+        "open_price": 1004.48,
+        "high_price": 1031.3,
+        "low_price": 1003.38,
+        "close_price": 1026.28,
+        "volume": 238327,
+        "turnover": 242368870000,
+        "open_interest": 116450
+      },
+      {
+        "timestamp": 1768233600000,
+        "open_price": 1026.86,
+        "high_price": 1035.34,
+        "low_price": 1025.1,
+        "close_price": 1027.18,
+        "volume": 197421,
+        "turnover": 203276590000,
+        "open_interest": 103633
+      },
+      {
+        "timestamp": 1768320000000,
+        "open_price": 1028.82,
+        "high_price": 1041,
+        "low_price": 1028.24,
+        "close_price": 1040.62,
+        "volume": 201087,
+        "turnover": 208140030000,
+        "open_interest": 100679
+      },
+      {
+        "timestamp": 1768406400000,
+        "open_price": 1041,
+        "high_price": 1042.94,
+        "low_price": 1028.7,
+        "close_price": 1035.2,
+        "volume": 190102,
+        "turnover": 196850370000,
+        "open_interest": 93351
+      },
+      {
+        "timestamp": 1768492800000,
+        "open_price": 1035.22,
+        "high_price": 1037,
+        "low_price": 1027,
+        "close_price": 1032.32,
+        "volume": 123247,
+        "turnover": 127316718000,
+        "open_interest": 87298
+      },
+      {
+        "timestamp": 1768752000000,
+        "open_price": 1032.64,
+        "high_price": 1050.4,
+        "low_price": 1018.78,
+        "close_price": 1048.88,
+        "volume": 155786,
+        "turnover": 161332610000,
+        "open_interest": 84463
+      },
+      {
+        "timestamp": 1768838400000,
+        "open_price": 1050.16,
+        "high_price": 1061.16,
+        "low_price": 1047.8,
+        "close_price": 1060.16,
+        "volume": 168464,
+        "turnover": 177459910000,
+        "open_interest": 185964
+      },
+      {
+        "timestamp": 1768924800000,
+        "open_price": 1063,
+        "high_price": 1101.92,
+        "low_price": 1060.1,
+        "close_price": 1092.3,
+        "volume": 350273,
+        "turnover": 378330010000,
+        "open_interest": 207266
+      },
+      {
+        "timestamp": 1769011200000,
+        "open_price": 1097,
+        "high_price": 1099.62,
+        "low_price": 1074,
+        "close_price": 1087.58,
+        "volume": 369271,
+        "turnover": 401736870000,
+        "open_interest": 201382
+      },
+      {
+        "timestamp": 1769097600000,
+        "open_price": 1087,
+        "high_price": 1119.12,
+        "low_price": 1084.8,
+        "close_price": 1115.64,
+        "volume": 288050,
+        "turnover": 317692160000,
+        "open_interest": 206580
+      },
+      {
+        "timestamp": 1769356800000,
+        "open_price": 1113,
+        "high_price": 1151.7,
+        "low_price": 1108.5,
+        "close_price": 1143.32,
+        "volume": 395962,
+        "turnover": 447930580000,
+        "open_interest": 215820
+      },
+      {
+        "timestamp": 1769443200000,
+        "open_price": 1145.94,
+        "high_price": 1154.46,
+        "low_price": 1112.78,
+        "close_price": 1148.38,
+        "volume": 401545,
+        "turnover": 459872520000,
+        "open_interest": 217484
+      },
+      {
+        "timestamp": 1769529600000,
+        "open_price": 1146.8,
+        "high_price": 1186.76,
+        "low_price": 1134.7,
+        "close_price": 1186.2,
+        "volume": 430617,
+        "turnover": 498607730000,
+        "open_interest": 222473
+      },
+      {
+        "timestamp": 1769616000000,
+        "open_price": 1189.6,
+        "high_price": 1258.72,
+        "low_price": 1180,
+        "close_price": 1249.12,
+        "volume": 521258,
+        "turnover": 635356010000,
+        "open_interest": 211820
+      },
+      {
+        "timestamp": 1769702400000,
+        "open_price": 1246,
+        "high_price": 1251.28,
+        "low_price": 1140,
+        "close_price": 1161.42,
+        "volume": 894024,
+        "turnover": 1070090430000,
+        "open_interest": 187299
+      },
+      {
+        "timestamp": 1769961600000,
+        "open_price": 1140,
+        "high_price": 1154.78,
+        "low_price": 1005.4,
+        "close_price": 1008.6,
+        "volume": 893317,
+        "turnover": 970992010000,
+        "open_interest": 178401
+      },
+      {
+        "timestamp": 1770048000000,
+        "open_price": 1068.46,
+        "high_price": 1098.3,
+        "low_price": 1033.5,
+        "close_price": 1093.78,
+        "volume": 726056,
+        "turnover": 772604190000,
+        "open_interest": 179295
+      },
+      {
+        "timestamp": 1770134400000,
+        "open_price": 1100.02,
+        "high_price": 1143.36,
+        "low_price": 1098.68,
+        "close_price": 1141.7,
+        "volume": 462718,
+        "turnover": 518681990000,
+        "open_interest": 178544
+      },
+      {
+        "timestamp": 1770220800000,
+        "open_price": 1131.84,
+        "high_price": 1139.8,
+        "low_price": 1077.02,
+        "close_price": 1105.76,
+        "volume": 631419,
+        "turnover": 702522410000,
+        "open_interest": 172503
+      },
+      {
+        "timestamp": 1770307200000,
+        "open_price": 1089,
+        "high_price": 1105.6,
+        "low_price": 1050.02,
+        "close_price": 1090.12,
+        "volume": 494742,
+        "turnover": 536264080000,
+        "open_interest": 163840
+      },
+      {
+        "timestamp": 1770566400000,
+        "open_price": 1104,
+        "high_price": 1133.16,
+        "low_price": 1098.38,
+        "close_price": 1125.94,
+        "volume": 331307,
+        "turnover": 369702190000,
+        "open_interest": 158759
+      },
+      {
+        "timestamp": 1770652800000,
+        "open_price": 1122.92,
+        "high_price": 1134.46,
+        "low_price": 1116.4,
+        "close_price": 1121.22,
+        "volume": 218097,
+        "turnover": 245144610000,
+        "open_interest": 156910
+      },
+      {
+        "timestamp": 1770739200000,
+        "open_price": 1122.68,
+        "high_price": 1132.6,
+        "low_price": 1117,
+        "close_price": 1130.4,
+        "volume": 217933,
+        "turnover": 245360300000,
+        "open_interest": 160510
+      },
+      {
+        "timestamp": 1770825600000,
+        "open_price": 1133.8,
+        "high_price": 1135.94,
+        "low_price": 1118.2,
+        "close_price": 1126.12,
+        "volume": 246621,
+        "turnover": 278268080000,
+        "open_interest": 154552
+      },
+      {
+        "timestamp": 1770912000000,
+        "open_price": 1123.94,
+        "high_price": 1130.38,
+        "low_price": 1087.32,
+        "close_price": 1110.1,
+        "volume": 303568,
+        "turnover": 337375530000,
+        "open_interest": 153140
+      },
+      {
+        "timestamp": 1771862400000,
+        "open_price": 1160,
+        "high_price": 1162.32,
+        "low_price": 1142,
+        "close_price": 1150.5,
+        "volume": 126903,
+        "turnover": 146134940000,
+        "open_interest": 157411
+      },
+      {
+        "timestamp": 1771948800000,
+        "open_price": 1144.8,
+        "high_price": 1154.98,
+        "low_price": 1134,
+        "close_price": 1151.06,
+        "volume": 198537,
+        "turnover": 227607040000,
+        "open_interest": 155075
+      },
+      {
+        "timestamp": 1772035200000,
+        "open_price": 1148.68,
+        "high_price": 1154.46,
+        "low_price": 1144.08,
+        "close_price": 1146.48,
+        "volume": 169407,
+        "turnover": 194637020000,
+        "open_interest": 151642
+      },
+      {
+        "timestamp": 1772121600000,
+        "open_price": 1144.5,
+        "high_price": 1150.2,
+        "low_price": 1136.02,
+        "close_price": 1147.9,
+        "volume": 194710,
+        "turnover": 222954470000,
+        "open_interest": 150146
+      },
+      {
+        "timestamp": 1772380800000,
+        "open_price": 1150.16,
+        "high_price": 1197.36,
+        "low_price": 1148.62,
+        "close_price": 1197.22,
+        "volume": 319930,
+        "turnover": 374793960000,
+        "open_interest": 154593
+      },
+      {
+        "timestamp": 1772467200000,
+        "open_price": 1199.52,
+        "high_price": 1205.78,
+        "low_price": 1175.06,
+        "close_price": 1182,
+        "volume": 392785,
+        "turnover": 467413410000,
+        "open_interest": 139773
+      },
+      {
+        "timestamp": 1772553600000,
+        "open_price": 1163.2,
+        "high_price": 1165,
+        "low_price": 1124.14,
+        "close_price": 1153.06,
+        "volume": 418498,
+        "turnover": 479924790000,
+        "open_interest": 126419
+      },
+      {
+        "timestamp": 1772640000000,
+        "open_price": 1153.56,
+        "high_price": 1159.92,
+        "low_price": 1141.54,
+        "close_price": 1152,
+        "volume": 233912,
+        "turnover": 269241820000,
+        "open_interest": 125041
+      },
+      {
+        "timestamp": 1772726400000,
+        "open_price": 1151.4,
+        "high_price": 1151.8,
+        "low_price": 1131.22,
+        "close_price": 1140.8,
+        "volume": 272430,
+        "turnover": 310827870000,
+        "open_interest": 113842
+      },
+      {
+        "timestamp": 1772985600000,
+        "open_price": 1136,
+        "high_price": 1152.88,
+        "low_price": 1120,
+        "close_price": 1140,
+        "volume": 312400,
+        "turnover": 356425910000,
+        "open_interest": 110867
+      },
+      {
+        "timestamp": 1773072000000,
+        "open_price": 1139,
+        "high_price": 1153.74,
+        "low_price": 1134,
+        "close_price": 1150,
+        "volume": 203619,
+        "turnover": 232872320000,
+        "open_interest": 111758
+      },
+      {
+        "timestamp": 1773158400000,
+        "open_price": 1150.4,
+        "high_price": 1161.02,
+        "low_price": 1146.42,
+        "close_price": 1151.98,
+        "volume": 179567,
+        "turnover": 207528950000,
+        "open_interest": 107728
+      },
+      {
+        "timestamp": 1773244800000,
+        "open_price": 1148,
+        "high_price": 1153.5,
+        "low_price": 1142.6,
+        "close_price": 1148.1,
+        "volume": 163830,
+        "turnover": 188138880000,
+        "open_interest": 105803
+      },
+      {
+        "timestamp": 1773331200000,
+        "open_price": 1150.94,
+        "high_price": 1151.52,
+        "low_price": 1132.1,
+        "close_price": 1133,
+        "volume": 178365,
+        "turnover": 203634320000,
+        "open_interest": 102674
+      },
+      {
+        "timestamp": 1773590400000,
+        "open_price": 1140.7,
+        "high_price": 1140.7,
+        "low_price": 1110.58,
+        "close_price": 1118.34,
+        "volume": 214294,
+        "turnover": 241118890000,
+        "open_interest": 94528
+      },
+      {
+        "timestamp": 1773676800000,
+        "open_price": 1120,
+        "high_price": 1122,
+        "low_price": 1109.2,
+        "close_price": 1116.2,
+        "volume": 146932,
+        "turnover": 164009840000,
+        "open_interest": 90930
+      },
+      {
+        "timestamp": 1773763200000,
+        "open_price": 1115.7,
+        "high_price": 1119.2,
+        "low_price": 1107.8,
+        "close_price": 1113.52,
+        "volume": 130531,
+        "turnover": 145367700000,
+        "open_interest": 85832
+      },
+      {
+        "timestamp": 1773849600000,
+        "open_price": 1089,
+        "high_price": 1091.7,
+        "low_price": 1057.2,
+        "close_price": 1062,
+        "volume": 244568,
+        "turnover": 264294560000,
+        "open_interest": 78537
+      },
+      {
+        "timestamp": 1773936000000,
+        "open_price": 1020,
+        "high_price": 1056.14,
+        "low_price": 1002.14,
+        "close_price": 1039.22,
+        "volume": 343231,
+        "turnover": 353074150000,
+        "open_interest": 68993
+      },
+      {
+        "timestamp": 1774195200000,
+        "open_price": 1041.78,
+        "high_price": 1042,
+        "low_price": 926.48,
+        "close_price": 940,
+        "volume": 386422,
+        "turnover": 383677200000,
+        "open_interest": 62764
+      },
+      {
+        "timestamp": 1774281600000,
+        "open_price": 992.8,
+        "high_price": 998.38,
+        "low_price": 956.66,
+        "close_price": 977.28,
+        "volume": 282408,
+        "turnover": 275987080000,
+        "open_interest": 54345
+      },
+      {
+        "timestamp": 1774368000000,
+        "open_price": 977,
+        "high_price": 1027.88,
+        "low_price": 970.26,
+        "close_price": 1013.96,
+        "volume": 317182,
+        "turnover": 316782830000,
+        "open_interest": 169532
+      },
+      {
+        "timestamp": 1774454400000,
+        "open_price": 1014.5,
+        "high_price": 1022.64,
+        "low_price": 986.02,
+        "close_price": 995.98,
+        "volume": 291301,
+        "turnover": 293809580000,
+        "open_interest": 170696
+      },
+      {
+        "timestamp": 1774540800000,
+        "open_price": 991.18,
+        "high_price": 1002.76,
+        "low_price": 978.1,
+        "close_price": 998.66,
+        "volume": 316403,
+        "turnover": 313950810000,
+        "open_interest": 169083
+      },
+      {
+        "timestamp": 1774800000000,
+        "open_price": 993.46,
+        "high_price": 1019.5,
+        "low_price": 988.1,
+        "close_price": 1014.88,
+        "volume": 393515,
+        "turnover": 395650410000,
+        "open_interest": 180953
+      },
+      {
+        "timestamp": 1774886400000,
+        "open_price": 1023.8,
+        "high_price": 1034.2,
+        "low_price": 1011,
+        "close_price": 1020.1,
+        "volume": 335355,
+        "turnover": 342290290000,
+        "open_interest": 180433
+      },
+      {
+        "timestamp": 1774972800000,
+        "open_price": 1022.92,
+        "high_price": 1053.5,
+        "low_price": 1021.1,
+        "close_price": 1053.18,
+        "volume": 315640,
+        "turnover": 327314840000,
+        "open_interest": 187601
+      },
+      {
+        "timestamp": 1775059200000,
+        "open_price": 1052.78,
+        "high_price": 1065.3,
+        "low_price": 1013.72,
+        "close_price": 1023.78,
+        "volume": 463035,
+        "turnover": 483561590000,
+        "open_interest": 176413
+      },
+      {
+        "timestamp": 1775145600000,
+        "open_price": 1024.64,
+        "high_price": 1047.44,
+        "low_price": 1019.12,
+        "close_price": 1033,
+        "volume": 306760,
+        "turnover": 317698420000,
+        "open_interest": 174544
+      },
+      {
+        "timestamp": 1775491200000,
+        "open_price": 1035,
+        "high_price": 1037.7,
+        "low_price": 1027.76,
+        "close_price": 1034.28,
+        "volume": 124206,
+        "turnover": 128276281000,
+        "open_interest": 174903
+      },
+      {
+        "timestamp": 1775577600000,
+        "open_price": 1032.98,
+        "high_price": 1070,
+        "low_price": 1023,
+        "close_price": 1062,
+        "volume": 311307,
+        "turnover": 325942360000,
+        "open_interest": 187085
+      },
+      {
+        "timestamp": 1775664000000,
+        "open_price": 1059.7,
+        "high_price": 1060,
+        "low_price": 1038.78,
+        "close_price": 1041.32,
+        "volume": 265623,
+        "turnover": 278518850000,
+        "open_interest": 182700
+      },
+      {
+        "timestamp": 1775750400000,
+        "open_price": 1048.5,
+        "high_price": 1059,
+        "low_price": 1046.18,
+        "close_price": 1048.36,
+        "volume": 221263,
+        "turnover": 232938180000,
+        "open_interest": 182266
+      },
+      {
+        "timestamp": 1776009600000,
+        "open_price": 1053.42,
+        "high_price": 1056.86,
+        "low_price": 1036.8,
+        "close_price": 1043.4,
+        "volume": 227711,
+        "turnover": 238657630000,
+        "open_interest": 182565
+      },
+      {
+        "timestamp": 1776096000000,
+        "open_price": 1043.02,
+        "high_price": 1053,
+        "low_price": 1038.34,
+        "close_price": 1052.82,
+        "volume": 216470,
+        "turnover": 226438590000,
+        "open_interest": 184072
+      },
+      {
+        "timestamp": 1776182400000,
+        "open_price": 1050,
+        "high_price": 1070.92,
+        "low_price": 1050,
+        "close_price": 1058.24,
+        "volume": 250768,
+        "turnover": 265741000000,
+        "open_interest": 188609
+      },
+      {
+        "timestamp": 1776268800000,
+        "open_price": 1058.96,
+        "high_price": 1064.3,
+        "low_price": 1052,
+        "close_price": 1061.5,
+        "volume": 173059,
+        "turnover": 183425560000,
+        "open_interest": 186942
+      },
+      {
+        "timestamp": 1776355200000,
+        "open_price": 1060,
+        "high_price": 1061.62,
+        "low_price": 1050.06,
+        "close_price": 1054.02,
+        "volume": 204155,
+        "turnover": 215540490000,
+        "open_interest": 181300
+      },
+      {
+        "timestamp": 1776614400000,
+        "open_price": 1065,
+        "high_price": 1074.44,
+        "low_price": 1047.22,
+        "close_price": 1054.96,
+        "volume": 308208,
+        "turnover": 327684320000,
+        "open_interest": 183295
+      },
+      {
+        "timestamp": 1776700800000,
+        "open_price": 1056,
+        "high_price": 1060.66,
+        "low_price": 1051.1,
+        "close_price": 1051.7,
+        "volume": 186441,
+        "turnover": 196928760000,
+        "open_interest": 180050
+      },
+      {
+        "timestamp": 1776787200000,
+        "open_price": 1051.86,
+        "high_price": 1055.46,
+        "low_price": 1037.32,
+        "close_price": 1051.4,
+        "volume": 258135,
+        "turnover": 270341560000,
+        "open_interest": 178517
+      },
+      {
+        "timestamp": 1776873600000,
+        "open_price": 1048,
+        "high_price": 1050,
+        "low_price": 1036,
+        "close_price": 1040.06,
+        "volume": 209677,
+        "turnover": 218821270000,
+        "open_interest": 181016
+      },
+      {
+        "timestamp": 1776960000000,
+        "open_price": 1045,
+        "high_price": 1045.54,
+        "low_price": 1030.7,
+        "close_price": 1032.12,
+        "volume": 232408,
+        "turnover": 241404160000,
+        "open_interest": 179211
+      },
+      {
+        "timestamp": 1777219200000,
+        "open_price": 1036.8,
+        "high_price": 1045.42,
+        "low_price": 1035.1,
+        "close_price": 1039.42,
+        "volume": 182039,
+        "turnover": 189399990000,
+        "open_interest": 173811
+      },
+      {
+        "timestamp": 1777305600000,
+        "open_price": 1036.24,
+        "high_price": 1036.86,
+        "low_price": 1020.08,
+        "close_price": 1022.1,
+        "volume": 210036,
+        "turnover": 216234960000,
+        "open_interest": 166178
+      },
+      {
+        "timestamp": 1777392000000,
+        "open_price": 1015.18,
+        "high_price": 1016.76,
+        "low_price": 1007.24,
+        "close_price": 1011.88,
+        "volume": 223967,
+        "turnover": 226681700000,
+        "open_interest": 159022
+      },
+      {
+        "timestamp": 1777478400000,
+        "open_price": 1005,
+        "high_price": 1016.38,
+        "low_price": 996.12,
+        "close_price": 1016.12,
+        "volume": 230115,
+        "turnover": 231410410000,
+        "open_interest": 153650
+      },
+      {
+        "timestamp": 1777996800000,
+        "open_price": 1018.64,
+        "high_price": 1028.68,
+        "low_price": 1015.88,
+        "close_price": 1028.48,
+        "volume": 90326,
+        "turnover": 92390439000,
+        "open_interest": 154376
+      },
+      {
+        "timestamp": 1778083200000,
+        "open_price": 1031.1,
+        "high_price": 1043.74,
+        "low_price": 1028.72,
+        "close_price": 1040.98,
+        "volume": 191181,
+        "turnover": 197939980000,
+        "open_interest": 157066
+      },
+      {
+        "timestamp": 1778169600000,
+        "open_price": 1043.28,
+        "high_price": 1046.36,
+        "low_price": 1031.4,
+        "close_price": 1038.22,
+        "volume": 210748,
+        "turnover": 219072390000,
+        "open_interest": 156060
+      },
+      {
+        "timestamp": 1778428800000,
+        "open_price": 1038,
+        "high_price": 1042.58,
+        "low_price": 1020.16,
+        "close_price": 1026.8,
+        "volume": 228085,
+        "turnover": 235338180000,
+        "open_interest": 152540
+      },
+      {
+        "timestamp": 1778515200000,
+        "open_price": 1031.58,
+        "high_price": 1042.9,
+        "low_price": 1029.46,
+        "close_price": 1030.12,
+        "volume": 199947,
+        "turnover": 207140140000,
+        "open_interest": 146394
+      },
+      {
+        "timestamp": 1778601600000,
+        "open_price": 1032.56,
+        "high_price": 1034.42,
+        "low_price": 1018,
+        "close_price": 1030.56,
+        "volume": 181642,
+        "turnover": 186747650000,
+        "open_interest": 141285
+      },
+      {
+        "timestamp": 1778688000000,
+        "open_price": 1027,
+        "high_price": 1032.44,
+        "low_price": 1024.08,
+        "close_price": 1029.6,
+        "volume": 165276,
+        "turnover": 169885120000,
+        "open_interest": 138738
+      },
+      {
+        "timestamp": 1778774400000,
+        "open_price": 1030,
+        "high_price": 1031.34,
+        "low_price": 1000.76,
+        "close_price": 1004.38,
+        "volume": 240014,
+        "turnover": 243602280000,
+        "open_interest": 127211
+      },
+      {
+        "timestamp": 1779033600000,
+        "open_price": 999.62,
+        "high_price": 1004.5,
+        "low_price": 987.7,
+        "close_price": 999.8,
+        "volume": 243427,
+        "turnover": 242877070000,
+        "open_interest": 117961
+      },
+      {
+        "timestamp": 1779120000000,
+        "open_price": 1003.26,
+        "high_price": 1006.6,
+        "low_price": 995.84,
+        "close_price": 999.58,
+        "volume": 178598,
+        "turnover": 178713220000,
+        "open_interest": 109808
+      },
+      {
+        "timestamp": 1779206400000,
+        "open_price": 998.74,
+        "high_price": 998.74,
+        "low_price": 830.52,
+        "close_price": 983.92,
+        "volume": 216716,
+        "turnover": 213939990000,
+        "open_interest": 99130
+      },
+      {
+        "timestamp": 1779292800000,
+        "open_price": 987.86,
+        "high_price": 1002.78,
+        "low_price": 981.7,
+        "close_price": 992.74,
+        "volume": 168120,
+        "turnover": 167006550000,
+        "open_interest": 89779
+      },
+      {
+        "timestamp": 1779379200000,
+        "open_price": 988.98,
+        "high_price": 999.5,
+        "low_price": 986,
+        "close_price": 993.34,
+        "volume": 125657,
+        "turnover": 124606782000,
+        "open_interest": 82798
+      },
+      {
+        "timestamp": 1779638400000,
+        "open_price": 992.16,
+        "high_price": 1002.76,
+        "low_price": 985.34,
+        "close_price": 998.7,
+        "volume": 111305,
+        "turnover": 110638858000,
+        "open_interest": 75592
+      },
+      {
+        "timestamp": 1779724800000,
+        "open_price": 1003.86,
+        "high_price": 1005.22,
+        "low_price": 993.02,
+        "close_price": 995,
+        "volume": 132467,
+        "turnover": 132380422000,
+        "open_interest": 176674
+      },
+      {
+        "timestamp": 1779811200000,
+        "open_price": 991.86,
+        "high_price": 995.08,
+        "low_price": 982.6,
+        "close_price": 983.56,
+        "volume": 178157,
+        "turnover": 176243130000,
+        "open_interest": 188353
+      },
+      {
+        "timestamp": 1779897600000,
+        "open_price": 973.82,
+        "high_price": 976.98,
+        "low_price": 959.08,
+        "close_price": 961.18,
+        "volume": 280818,
+        "turnover": 271937420000,
+        "open_interest": 192817
+      },
+      {
+        "timestamp": 1779984000000,
+        "open_price": 969.86,
+        "high_price": 989.96,
+        "low_price": 967.82,
+        "close_price": 989.4,
+        "volume": 273149,
+        "turnover": 267834160000,
+        "open_interest": 191808
+      },
+      {
+        "timestamp": 1780243200000,
+        "open_price": 987.92,
+        "high_price": 1003.22,
+        "low_price": 983.5,
+        "close_price": 983.58,
+        "volume": 240345,
+        "turnover": 238683730000,
+        "open_interest": 193569
+      },
+      {
+        "timestamp": 1780329600000,
+        "open_price": 982.6,
+        "high_price": 990.96,
+        "low_price": 972.58,
+        "close_price": 990.6,
+        "volume": 206219,
+        "turnover": 202052750000,
+        "open_interest": 190813
+      },
+      {
+        "timestamp": 1780416000000,
+        "open_price": 986.48,
+        "high_price": 988.2,
+        "low_price": 974.58,
+        "close_price": 977.08,
+        "volume": 153332,
+        "turnover": 150374660000,
+        "open_interest": 192532
+      },
+      {
+        "timestamp": 1780502400000,
+        "open_price": 976.7,
+        "high_price": 980.2,
+        "low_price": 969,
+        "close_price": 977.94,
+        "volume": 165956,
+        "turnover": 161927360000,
+        "open_interest": 191537
+      },
+      {
+        "timestamp": 1780588800000,
+        "open_price": 985.18,
+        "high_price": 987.96,
+        "low_price": 968.88,
+        "close_price": 974.02,
+        "volume": 196978,
+        "turnover": 192650050000,
+        "open_interest": 191132
+      },
+      {
+        "timestamp": 1780848000000,
+        "open_price": 964.96,
+        "high_price": 967.18,
+        "low_price": 934.8,
+        "close_price": 942.2,
+        "volume": 320792,
+        "turnover": 305205210000,
+        "open_interest": 188517
+      },
+      {
+        "timestamp": 1780934400000,
+        "open_price": 947.48,
+        "high_price": 952.62,
+        "low_price": 945.62,
+        "close_price": 947.04,
+        "volume": 190012,
+        "turnover": 180341210000,
+        "open_interest": 181455
+      },
+      {
+        "timestamp": 1781020800000,
+        "open_price": 949.62,
+        "high_price": 954.5,
+        "low_price": 911.8,
+        "close_price": 919.32,
+        "volume": 346135,
+        "turnover": 322005540000,
+        "open_interest": 181124
+      },
+      {
+        "timestamp": 1781107200000,
+        "open_price": 906.94,
+        "high_price": 915.5,
+        "low_price": 885.5,
+        "close_price": 895,
+        "volume": 398186,
+        "turnover": 358309610000,
+        "open_interest": 182214
+      },
+      {
+        "timestamp": 1781193600000,
+        "open_price": 892,
+        "high_price": 918.44,
+        "low_price": 885.44,
+        "close_price": 911.62,
+        "volume": 323359,
+        "turnover": 291306570000,
+        "open_interest": 178261
+      },
+      {
+        "timestamp": 1781452800000,
+        "open_price": 912.9,
+        "high_price": 945.5,
+        "low_price": 910.8,
+        "close_price": 938.94,
+        "volume": 262444,
+        "turnover": 243143070000,
+        "open_interest": 172994
+      },
+      {
+        "timestamp": 1781539200000,
+        "open_price": 947,
+        "high_price": 951.54,
+        "low_price": 938.62,
+        "close_price": 941.72,
+        "volume": 193146,
+        "turnover": 182567050000,
+        "open_interest": 171507
+      },
+      {
+        "timestamp": 1781625600000,
+        "open_price": 948.38,
+        "high_price": 948.68,
+        "low_price": 939.1,
+        "close_price": 942.94,
+        "volume": 176370,
+        "turnover": 166359820000,
+        "open_interest": 171271
+      },
+      {
+        "timestamp": 1781712000000,
+        "open_price": 943.4,
+        "high_price": 953.8,
+        "low_price": 932.24,
+        "close_price": 937.96,
+        "volume": 258473,
+        "turnover": 243737470000,
+        "open_interest": 167662
+      },
+      {
+        "timestamp": 1782057600000,
+        "open_price": 917,
+        "high_price": 922.32,
+        "low_price": 910.92,
+        "close_price": 916.92,
+        "volume": 110330,
+        "turnover": 101125553000,
+        "open_interest": 167026
+      },
+      {
+        "timestamp": 1782144000000,
+        "open_price": 915.88,
+        "high_price": 919.68,
+        "low_price": 897.04,
+        "close_price": 897.9,
+        "volume": 212566,
+        "turnover": 193330940000,
+        "open_interest": 169010
+      },
+      {
+        "timestamp": 1782230400000,
+        "open_price": 898.82,
+        "high_price": 906.48,
+        "low_price": 886.34,
+        "close_price": 896.04,
+        "volume": 241146,
+        "turnover": 216347950000,
+        "open_interest": 159725
+      },
+      {
+        "timestamp": 1782316800000,
+        "open_price": 877,
+        "high_price": 887.34,
+        "low_price": 868.34,
+        "close_price": 872,
+        "volume": 341068,
+        "turnover": 298883080000,
+        "open_interest": 156619
+      },
+      {
+        "timestamp": 1782403200000,
+        "open_price": 878.5,
+        "high_price": 886.62,
+        "low_price": 872.86,
+        "close_price": 883.3,
+        "volume": 272086,
+        "turnover": 239599710000,
+        "open_interest": 148354
+      },
+      {
+        "timestamp": 1782662400000,
+        "open_price": 888.12,
+        "high_price": 896.92,
+        "low_price": 884,
+        "close_price": 888.72,
+        "volume": 233900,
+        "turnover": 208448360000,
+        "open_interest": 145195
+      },
+      {
+        "timestamp": 1782748800000,
+        "open_price": 885.1,
+        "high_price": 887.16,
+        "low_price": 863.1,
+        "close_price": 881.24,
+        "volume": 257048,
+        "turnover": 224923630000,
+        "open_interest": 139909
+      },
+      {
+        "timestamp": 1782835200000,
+        "open_price": 877,
+        "high_price": 888.56,
+        "low_price": 867.62,
+        "close_price": 869.82,
+        "volume": 212970,
+        "turnover": 186831020000,
+        "open_interest": 137368
+      },
+      {
+        "timestamp": 1782921600000,
+        "open_price": 881,
+        "high_price": 899.66,
+        "low_price": 878.34,
+        "close_price": 890.66,
+        "volume": 284908,
+        "turnover": 253690320000,
+        "open_interest": 134093
+      },
+      {
+        "timestamp": 1783008000000,
+        "open_price": 900,
+        "high_price": 916.5,
+        "low_price": 896.08,
+        "close_price": 911.4,
+        "volume": 271945,
+        "turnover": 246239690000,
+        "open_interest": 135048
+      },
+      {
+        "timestamp": 1783267200000,
+        "open_price": 911.56,
+        "high_price": 918.5,
+        "low_price": 906.3,
+        "close_price": 907.82,
+        "volume": 158114,
+        "turnover": 144093440000,
+        "open_interest": 134180
+      },
+      {
+        "timestamp": 1783353600000,
+        "open_price": 906,
+        "high_price": 910.6,
+        "low_price": 900.34,
+        "close_price": 903.76,
+        "volume": 155508,
+        "turnover": 140801660000,
+        "open_interest": 133556
+      },
+      {
+        "timestamp": 1783440000000,
+        "open_price": 911.54,
+        "high_price": 913.68,
+        "low_price": 896.52,
+        "close_price": 902.76,
+        "volume": 188949,
+        "turnover": 171102430000,
+        "open_interest": 128436
+      },
+      {
+        "timestamp": 1783526400000,
+        "open_price": 892.5,
+        "high_price": 899.22,
+        "low_price": 882,
+        "close_price": 898.86,
+        "volume": 243897,
+        "turnover": 217235150000,
+        "open_interest": 123492
+      },
+      {
+        "timestamp": 1783612800000,
+        "open_price": 899.74,
+        "high_price": 905.2,
+        "low_price": 897.42,
+        "close_price": 897.94,
+        "volume": 159989,
+        "turnover": 144221780000,
+        "open_interest": 122208
+      },
+      {
+        "timestamp": 1783872000000,
+        "open_price": 895,
+        "high_price": 898.48,
+        "low_price": 884.28,
+        "close_price": 885.94,
+        "volume": 185696,
+        "turnover": 165686060000,
+        "open_interest": 118036
+      },
+      {
+        "timestamp": 1783958400000,
+        "open_price": 887.5,
+        "high_price": 887.88,
+        "low_price": 871.58,
+        "close_price": 880.26,
+        "volume": 209039,
+        "turnover": 183549790000,
+        "open_interest": 115731
+      },
+      {
+        "timestamp": 1784044800000,
+        "open_price": 890,
+        "high_price": 894.9,
+        "low_price": 877.14,
+        "close_price": 880.1,
+        "volume": 195411,
+        "turnover": 173362350000,
+        "open_interest": 112745
+      },
+      {
+        "timestamp": 1784131200000,
+        "open_price": 887.8,
+        "high_price": 888.66,
+        "low_price": 877.3,
+        "close_price": 879.18,
+        "volume": 177790,
+        "turnover": 156962350000,
+        "open_interest": 107178
+      },
+      {
+        "timestamp": 1784217600000,
+        "open_price": 870.64,
+        "high_price": 877.56,
+        "low_price": 866.72,
+        "close_price": 873.72,
+        "volume": 227207,
+        "turnover": 198100220000,
+        "open_interest": 101172
+      },
+      {
+        "timestamp": 1784476800000,
+        "open_price": 866.7,
+        "high_price": 879.5,
+        "low_price": 865.7,
+        "close_price": 874.24,
+        "volume": 192507,
+        "turnover": 168285870000,
+        "open_interest": 91219
+      },
+      {
+        "timestamp": 1784563200000,
+        "open_price": 874.84,
+        "high_price": 890.9,
+        "low_price": 872.3,
+        "close_price": 889.66,
+        "volume": 169410,
+        "turnover": 148953410000,
+        "open_interest": 86574
+      },
+      {
+        "timestamp": 1784649600000,
+        "open_price": 884.94,
+        "high_price": 904.64,
+        "low_price": 883,
+        "close_price": 899.16,
+        "volume": 162942,
+        "turnover": 145638500000,
+        "open_interest": 78714
+      },
+      {
+        "timestamp": 1784736000000,
+        "open_price": 898.48,
+        "high_price": 910.08,
+        "low_price": 897.5,
+        "close_price": 899.08,
+        "volume": 146508,
+        "turnover": 132433339000,
+        "open_interest": 71562
+      },
+      {
+        "timestamp": 1784822400000,
+        "open_price": 888,
+        "high_price": 888.38,
+        "low_price": 878.24,
+        "close_price": 881.18,
+        "volume": 155207,
+        "turnover": 137117710000,
+        "open_interest": 64308
+      },
+      {
+        "timestamp": 1785081600000,
+        "open_price": 884,
+        "high_price": 897.18,
+        "low_price": 882.68,
+        "close_price": 893.12,
+        "volume": 113544,
+        "turnover": 101035192000,
+        "open_interest": 53133
+      },
+      {
+        "timestamp": 1785168000000,
+        "open_price": 893.92,
+        "high_price": 894.54,
+        "low_price": 882.08,
+        "close_price": 885.1,
+        "volume": 175293,
+        "turnover": 155721220000,
+        "open_interest": 165227
+      },
+      {
+        "timestamp": 1785254400000,
+        "open_price": 881.12,
+        "high_price": 885.38,
+        "low_price": 877.5,
+        "close_price": 884.2,
+        "volume": 189457,
+        "turnover": 167057610000,
+        "open_interest": 167723
+      },
+      {
+        "timestamp": 1785340800000,
+        "open_price": 880.26,
+        "high_price": 894.88,
+        "low_price": 874.5,
+        "close_price": 881.4,
+        "volume": 282457,
+        "turnover": 249720660000,
+        "open_interest": 171281
+      },
+      {
+        "timestamp": 1785427200000,
+        "open_price": 888.26,
+        "high_price": 897.5,
+        "low_price": 886.58,
+        "close_price": 888.3,
+        "volume": 279829,
+        "turnover": 249589770000,
+        "open_interest": 182150
+      },
+      {
+        "timestamp": 1785686400000,
+        "open_price": 882.06,
+        "high_price": 888.06,
+        "low_price": 878.1,
+        "close_price": 886.64,
+        "volume": 206131,
+        "turnover": 182038000000,
+        "open_interest": 181634
+      },
+      {
+        "timestamp": 1785772800000,
+        "open_price": 883.16,
+        "high_price": 887.54,
+        "low_price": 877.6,
+        "close_price": 886.48,
+        "volume": 163863,
+        "turnover": 144697610000,
+        "open_interest": 182916
+      },
+      {
+        "timestamp": 1785859200000,
+        "open_price": 887.52,
+        "high_price": 910.62,
+        "low_price": 885.94,
+        "close_price": 910.4,
+        "volume": 295465,
+        "turnover": 264753350000,
+        "open_interest": 201524
+      },
+      {
+        "timestamp": 1785945600000,
+        "open_price": 913,
+        "high_price": 937.66,
+        "low_price": 912,
+        "close_price": 926.9,
+        "volume": 383203,
+        "turnover": 354545920000,
+        "open_interest": 204961
+      },
+      {
+        "timestamp": 1786032000000,
+        "open_price": 925.22,
+        "high_price": 937,
+        "low_price": 920.48,
+        "close_price": 936.76,
+        "volume": 302385,
+        "turnover": 280476060000,
+        "open_interest": 207293
+      },
+      {
+        "timestamp": 1786291200000,
+        "open_price": 951,
+        "high_price": 951.2,
+        "low_price": 938,
+        "close_price": 948.2,
+        "volume": 318936,
+        "turnover": 301115880000,
+        "open_interest": 206734
+      },
+      {
+        "timestamp": 1786377600000,
+        "open_price": 943.84,
+        "high_price": 965.1,
+        "low_price": 940.32,
+        "close_price": 949.94,
+        "volume": 317478,
+        "turnover": 302282760000,
+        "open_interest": 203559
+      },
+      {
+        "timestamp": 1786464000000,
+        "open_price": 955,
+        "high_price": 960.82,
+        "low_price": 949.36,
+        "close_price": 958.54,
+        "volume": 236520,
+        "turnover": 225982920000,
+        "open_interest": 200374
+      },
+      {
+        "timestamp": 1786550400000,
+        "open_price": 964.38,
+        "high_price": 965.78,
+        "low_price": 950.22,
+        "close_price": 952.96,
+        "volume": 307720,
+        "turnover": 295228090000,
+        "open_interest": 198909
+      },
+      {
+        "timestamp": 1786636800000,
+        "open_price": 955.82,
+        "high_price": 956.6,
+        "low_price": 937.02,
+        "close_price": 943.16,
+        "volume": 280768,
+        "turnover": 265558600000,
+        "open_interest": 194687
+      },
+      {
+        "timestamp": 1786896000000,
+        "open_price": 950.58,
+        "high_price": 959.38,
+        "low_price": 949,
+        "close_price": 955.72,
+        "volume": 227870,
+        "turnover": 217366910000,
+        "open_interest": 198083
+      },
+      {
+        "timestamp": 1786982400000,
+        "open_price": 952.4,
+        "high_price": 964,
+        "low_price": 951.66,
+        "close_price": 956.4,
+        "volume": 240020,
+        "turnover": 229858570000,
+        "open_interest": 200026
+      },
+      {
+        "timestamp": 1787068800000,
+        "open_price": 956.56,
+        "high_price": 957.88,
+        "low_price": 940.82,
+        "close_price": 945.56,
+        "volume": 285920,
+        "turnover": 271413120000,
+        "open_interest": 195748
+      },
+      {
+        "timestamp": 1787155200000,
+        "open_price": 965,
+        "high_price": 976.26,
+        "low_price": 960.1,
+        "close_price": 972.94,
+        "volume": 363693,
+        "turnover": 352649770000,
+        "open_interest": 207948
+      },
+      {
+        "timestamp": 1787241600000,
+        "open_price": 969,
+        "high_price": 988.88,
+        "low_price": 968.02,
+        "close_price": 987.44,
+        "volume": 336058,
+        "turnover": 328933830000,
+        "open_interest": 210608
+      },
+      {
+        "timestamp": 1787500800000,
+        "open_price": 990.52,
+        "high_price": 1009.36,
+        "low_price": 990.16,
+        "close_price": 1006.82,
+        "volume": 380414,
+        "turnover": 380361550000,
+        "open_interest": 208944
+      },
+      {
+        "timestamp": 1787587200000,
+        "open_price": 1010,
+        "high_price": 1015.38,
+        "low_price": 1000.2,
+        "close_price": 1004.22,
+        "volume": 431132,
+        "turnover": 434985970000,
+        "open_interest": 201084
+      },
+      {
+        "timestamp": 1787673600000,
+        "open_price": 1004,
+        "high_price": 1010.44,
+        "low_price": 995.5,
+        "close_price": 1003,
+        "volume": 318276,
+        "turnover": 319256650000,
+        "open_interest": 196886
+      },
+      {
+        "timestamp": 1787760000000,
+        "open_price": 1001,
+        "high_price": 1005.26,
+        "low_price": 992.18,
+        "close_price": 995.3,
+        "volume": 333445,
+        "turnover": 332947600000,
+        "open_interest": 188851
+      },
+      {
+        "timestamp": 1787846400000,
+        "open_price": 992.32,
+        "high_price": 999.72,
+        "low_price": 988.46,
+        "close_price": 999.28,
+        "volume": 271842,
+        "turnover": 270146960000,
+        "open_interest": 186533
+      },
+      {
+        "timestamp": 1788105600000,
+        "open_price": 997,
+        "high_price": 1003.68,
+        "low_price": 953.02,
+        "close_price": 961.92,
+        "volume": 604495,
+        "turnover": 591345390000,
+        "open_interest": 179157
+      },
+      {
+        "timestamp": 1788192000000,
+        "open_price": 961.1,
+        "high_price": 965.6,
+        "low_price": 957.32,
+        "close_price": 959.94,
+        "volume": 224038,
+        "turnover": 215311330000,
+        "open_interest": 172261
+      },
+      {
+        "timestamp": 1788278400000,
+        "open_price": 944.86,
+        "high_price": 949.5,
+        "low_price": 930.22,
+        "close_price": 938.22,
+        "volume": 361505,
+        "turnover": 339916120000,
+        "open_interest": 166961
+      },
+      {
+        "timestamp": 1788364800000,
+        "open_price": 940.14,
+        "high_price": 962.28,
+        "low_price": 939.62,
+        "close_price": 958.38,
+        "volume": 303843,
+        "turnover": 289277620000,
+        "open_interest": 163396
+      },
+      {
+        "timestamp": 1788451200000,
+        "open_price": 974,
+        "high_price": 977.26,
+        "low_price": 965.18,
+        "close_price": 965.96,
+        "volume": 274165,
+        "turnover": 266170190000,
+        "open_interest": 158384
+      },
+      {
+        "timestamp": 1788710400000,
+        "open_price": 952,
+        "high_price": 961.88,
+        "low_price": 944.1,
+        "close_price": 950.78,
+        "volume": 307857,
+        "turnover": 293856480000,
+        "open_interest": 154549
+      },
+      {
+        "timestamp": 1788796800000,
+        "open_price": 951,
+        "high_price": 961.14,
+        "low_price": 950.98,
+        "close_price": 953.12,
+        "volume": 174632,
+        "turnover": 166931740000,
+        "open_interest": 151058
+      },
+      {
+        "timestamp": 1788883200000,
+        "open_price": 953.98,
+        "high_price": 955,
+        "low_price": 942.12,
+        "close_price": 952.22,
+        "volume": 202896,
+        "turnover": 192783420000,
+        "open_interest": 149475
+      },
+      {
+        "timestamp": 1788969600000,
+        "open_price": 952.12,
+        "high_price": 959.6,
+        "low_price": 947.58,
+        "close_price": 957.18,
+        "volume": 274626,
+        "turnover": 262264500000,
+        "open_interest": 146470
+      },
+      {
+        "timestamp": 1789056000000,
+        "open_price": 940,
+        "high_price": 948.38,
+        "low_price": 931.86,
+        "close_price": 942.08,
+        "volume": 316306,
+        "turnover": 298035710000,
+        "open_interest": 136135
+      },
+      {
+        "timestamp": 1789315200000,
+        "open_price": 950.36,
+        "high_price": 952.88,
+        "low_price": 934.54,
+        "close_price": 934.92,
+        "volume": 282038,
+        "turnover": 266356920000,
+        "open_interest": 133503
+      },
+      {
+        "timestamp": 1789401600000,
+        "open_price": 924.8,
+        "high_price": 934.86,
+        "low_price": 920.68,
+        "close_price": 929.76,
+        "volume": 232580,
+        "turnover": 215936210000,
+        "open_interest": 128426
+      },
+      {
+        "timestamp": 1789488000000,
+        "open_price": 928.68,
+        "high_price": 939.86,
+        "low_price": 925.66,
+        "close_price": 937.74,
+        "volume": 214075,
+        "turnover": 199376880000,
+        "open_interest": 120956
+      },
+      {
+        "timestamp": 1789574400000,
+        "open_price": 940.26,
+        "high_price": 945,
+        "low_price": 924.66,
+        "close_price": 932.32,
+        "volume": 284950,
+        "turnover": 266520430000,
+        "open_interest": 112662
+      },
+      {
+        "timestamp": 1789660800000,
+        "open_price": 945.68,
+        "high_price": 949.88,
+        "low_price": 936.12,
+        "close_price": 948.52,
+        "volume": 248802,
+        "turnover": 234716430000,
+        "open_interest": 105043
+      },
+      {
+        "timestamp": 1789920000000,
+        "open_price": 943.4,
+        "high_price": 949,
+        "low_price": 938.62,
+        "close_price": 940.18,
+        "volume": 209589,
+        "turnover": 197640060000,
+        "open_interest": 96856
+      },
+      {
+        "timestamp": 1790006400000,
+        "open_price": 941.68,
+        "high_price": 943.22,
+        "low_price": 932,
+        "close_price": 933.02,
+        "volume": 193910,
+        "turnover": 181833250000,
+        "open_interest": 89085
+      },
+      {
+        "timestamp": 1790092800000,
+        "open_price": 936.96,
+        "high_price": 941.88,
+        "low_price": 932.9,
+        "close_price": 936.74,
+        "volume": 178474,
+        "turnover": 167285630000,
+        "open_interest": 77369
+      },
+      {
+        "timestamp": 1790179200000,
+        "open_price": 931.34,
+        "high_price": 933.22,
+        "low_price": 924.44,
+        "close_price": 924.76,
+        "volume": 168476,
+        "turnover": 156445080000,
+        "open_interest": 51654
+      },
+      {
+        "timestamp": 1790524800000,
+        "open_price": 918.94,
+        "high_price": 918.98,
+        "low_price": 903.94,
+        "close_price": 904.66,
+        "volume": 150703,
+        "turnover": 137450380000,
+        "open_interest": 226497
+      },
+      {
+        "timestamp": 1790611200000,
+        "open_price": 901.04,
+        "high_price": 903.42,
+        "low_price": 892.62,
+        "close_price": 898.78,
+        "volume": 237449,
+        "turnover": 213196720000,
+        "open_interest": 225820
+      },
+      {
+        "timestamp": 1790697600000,
+        "open_price": 901.5,
+        "high_price": 911.26,
+        "low_price": 900.26,
+        "close_price": 910.58,
+        "volume": 184362,
+        "turnover": 166857100000,
+        "open_interest": 225591
+      },
+      {
+        "timestamp": 1791388800000,
+        "open_price": 893.1,
+        "high_price": 898.54,
+        "low_price": 891.1,
+        "close_price": 893.12,
+        "volume": 106178,
+        "turnover": 95004723000,
+        "open_interest": 227018
+      },
+      {
+        "timestamp": 1791475200000,
+        "open_price": 892,
+        "high_price": 911.22,
+        "low_price": 889.82,
+        "close_price": 908.64,
+        "volume": 207214,
+        "turnover": 186309190000,
+        "open_interest": 228459
+      },
+      {
+        "timestamp": 1791734400000,
+        "open_price": 904.5,
+        "high_price": 913,
+        "low_price": 903.72,
+        "close_price": 905.52,
+        "volume": 170015,
+        "turnover": 154336990000,
+        "open_interest": 228793
+      },
+      {
+        "timestamp": 1791820800000,
+        "open_price": 901,
+        "high_price": 908.72,
+        "low_price": 897.98,
+        "close_price": 907.02,
+        "volume": 157130,
+        "turnover": 141860820000,
+        "open_interest": 228262
+      },
+      {
+        "timestamp": 1791907200000,
+        "open_price": 904.36,
+        "high_price": 906.18,
+        "low_price": 896.1,
+        "close_price": 896.64,
+        "volume": 175621,
+        "turnover": 158109270000,
+        "open_interest": 223140
+      },
+      {
+        "timestamp": 1791993600000,
+        "open_price": 886.48,
+        "high_price": 899.44,
+        "low_price": 881.82,
+        "close_price": 893.6,
+        "volume": 269557,
+        "turnover": 239837560000,
+        "open_interest": 223576
+      },
+      {
+        "timestamp": 1792080000000,
+        "open_price": 896.04,
+        "high_price": 902.8,
+        "low_price": 895.44,
+        "close_price": 901.82,
+        "volume": 194252,
+        "turnover": 174594210000,
+        "open_interest": 222956
+      },
+      {
+        "timestamp": 1792339200000,
+        "open_price": 899.52,
+        "high_price": 906.24,
+        "low_price": 897.06,
+        "close_price": 902.42,
+        "volume": 222179,
+        "turnover": 200290140000,
+        "open_interest": 222071
+      },
+      {
+        "timestamp": 1792425600000,
+        "open_price": 898.1,
+        "high_price": 899.26,
+        "low_price": 887.8,
+        "close_price": 892.06,
+        "volume": 188139,
+        "turnover": 168015170000,
+        "open_interest": 219729
+      },
+      {
+        "timestamp": 1792512000000,
+        "open_price": 888.48,
+        "high_price": 896.2,
+        "low_price": 885.62,
+        "close_price": 886.78,
+        "volume": 218396,
+        "turnover": 194386600000,
+        "open_interest": 218680
+      },
+      {
+        "timestamp": 1792598400000,
+        "open_price": 890.18,
+        "high_price": 893.08,
+        "low_price": 875.84,
+        "close_price": 881.46,
+        "volume": 249277,
+        "turnover": 220957830000,
+        "open_interest": 208201
+      },
+      {
+        "timestamp": 1792684800000,
+        "open_price": 880,
+        "high_price": 881,
+        "low_price": 858.08,
+        "close_price": 864.36,
+        "volume": 286554,
+        "turnover": 249078260000,
+        "open_interest": 198578
+      },
+      {
+        "timestamp": 1792944000000,
+        "open_price": 867,
+        "high_price": 868.86,
+        "low_price": 856.28,
+        "close_price": 862.58,
+        "volume": 249122,
+        "turnover": 214715170000,
+        "open_interest": 194392
+      },
+      {
+        "timestamp": 1793030400000,
+        "open_price": 864.9,
+        "high_price": 867.7,
+        "low_price": 858.94,
+        "close_price": 861.16,
+        "volume": 200923,
+        "turnover": 173535030000,
+        "open_interest": 191290
+      },
+      {
+        "timestamp": 1793116800000,
+        "open_price": 866.04,
+        "high_price": 875,
+        "low_price": 865.02,
+        "close_price": 867.4,
+        "volume": 197994,
+        "turnover": 172267470000,
+        "open_interest": 188406
+      },
+      {
+        "timestamp": 1793203200000,
+        "open_price": 871.72,
+        "high_price": 875.16,
+        "low_price": 864.46,
+        "close_price": 867.26,
+        "volume": 184566,
+        "turnover": 160490600000,
+        "open_interest": 185349
+      },
+      {
+        "timestamp": 1793289600000,
+        "open_price": 864.58,
+        "high_price": 867.96,
+        "low_price": 854.72,
+        "close_price": 855.18,
+        "volume": 237318,
+        "turnover": 204548380000,
+        "open_interest": 184422
+      },
+      {
+        "timestamp": 1793548800000,
+        "open_price": 849.08,
+        "high_price": 849.28,
+        "low_price": 831,
+        "close_price": 836.76,
+        "volume": 325596,
+        "turnover": 273236090000,
+        "open_interest": 170202
+      },
+      {
+        "timestamp": 1793635200000,
+        "open_price": 835.7,
+        "high_price": 851.4,
+        "low_price": 834.72,
+        "close_price": 841.8,
+        "volume": 271886,
+        "turnover": 230050930000,
+        "open_interest": 160467
+      },
+      {
+        "timestamp": 1793721600000,
+        "open_price": 846,
+        "high_price": 867.6,
+        "low_price": 843.14,
+        "close_price": 867.46,
+        "volume": 336193,
+        "turnover": 286706970000,
+        "open_interest": 158870
+      },
+      {
+        "timestamp": 1793808000000,
+        "open_price": 870.58,
+        "high_price": 890.94,
+        "low_price": 867.02,
+        "close_price": 887.54,
+        "volume": 339955,
+        "turnover": 298911950000,
+        "open_interest": 152011
+      },
+      {
+        "timestamp": 1793894400000,
+        "open_price": 886.22,
+        "high_price": 888.66,
+        "low_price": 867.1,
+        "close_price": 869.86,
+        "volume": 346570,
+        "turnover": 304717360000,
+        "open_interest": 149549
+      },
+      {
+        "timestamp": 1794153600000,
+        "open_price": 873.02,
+        "high_price": 888.9,
+        "low_price": 865,
+        "close_price": 882.76,
+        "volume": 267371,
+        "turnover": 234501150000,
+        "open_interest": 146417
+      },
+      {
+        "timestamp": 1794240000000,
+        "open_price": 886,
+        "high_price": 889.58,
+        "low_price": 881.22,
+        "close_price": 885.12,
+        "volume": 206653,
+        "turnover": 183038420000,
+        "open_interest": 139021
+      },
+      {
+        "timestamp": 1794326400000,
+        "open_price": 876.14,
+        "high_price": 876.9,
+        "low_price": 863.56,
+        "close_price": 873.3,
+        "volume": 262814,
+        "turnover": 228780250000,
+        "open_interest": 132279
+      },
+      {
+        "timestamp": 1794412800000,
+        "open_price": 869.4,
+        "high_price": 870.12,
+        "low_price": 851.48,
+        "close_price": 852.5,
+        "volume": 209762,
+        "turnover": 180494360000,
+        "open_interest": 129365
+      },
+      {
+        "timestamp": 1794499200000,
+        "open_price": 845.66,
+        "high_price": 848.86,
+        "low_price": 829.6,
+        "close_price": 839,
+        "volume": 332909,
+        "turnover": 279045140000,
+        "open_interest": 123911
+      },
+      {
+        "timestamp": 1794758400000,
+        "open_price": 837.04,
+        "high_price": 840.54,
+        "low_price": 824.2,
+        "close_price": 828.28,
+        "volume": 323357,
+        "turnover": 269622320000,
+        "open_interest": 117565
+      },
+      {
+        "timestamp": 1794844800000,
+        "open_price": 832,
+        "high_price": 836.42,
+        "low_price": 825.84,
+        "close_price": 832.28,
+        "volume": 244128,
+        "turnover": 202993860000,
+        "open_interest": 111902
+      },
+      {
+        "timestamp": 1794931200000,
+        "open_price": 830.1,
+        "high_price": 836.94,
+        "low_price": 811.7,
+        "close_price": 811.98,
+        "volume": 305320,
+        "turnover": 251631120000,
+        "open_interest": 106875
+      },
+      {
+        "timestamp": 1795017600000,
+        "open_price": 805.12,
+        "high_price": 815.56,
+        "low_price": 793.86,
+        "close_price": 802.14,
+        "volume": 324524,
+        "turnover": 261567120000,
+        "open_interest": 91524
+      },
+      {
+        "timestamp": 1795104000000,
+        "open_price": 799.22,
+        "high_price": 801.56,
+        "low_price": 755.98,
+        "close_price": 766.48,
+        "volume": 425733,
+        "turnover": 331250180000,
+        "open_interest": 80490
+      },
+      {
+        "timestamp": 1795363200000,
+        "open_price": 769.32,
+        "high_price": 781.52,
+        "low_price": 755.28,
+        "close_price": 778.84,
+        "volume": 374026,
+        "turnover": 287739320000,
+        "open_interest": 72045
+      },
+      {
+        "timestamp": 1795449600000,
+        "open_price": 777.94,
+        "high_price": 793.52,
+        "low_price": 776.26,
+        "close_price": 778.38,
+        "volume": 322493,
+        "turnover": 253282080000,
+        "open_interest": 67383
+      },
+      {
+        "timestamp": 1795536000000,
+        "open_price": 781.62,
+        "high_price": 782.96,
+        "low_price": 754.58,
+        "close_price": 755.4,
+        "volume": 224894,
+        "turnover": 172817480000,
+        "open_interest": 53170
+      },
+      {
+        "timestamp": 1795622400000,
+        "open_price": 758.32,
+        "high_price": 776.28,
+        "low_price": 737.92,
+        "close_price": 767.62,
+        "volume": 584369,
+        "turnover": 441971140000,
+        "open_interest": 157732
+      },
+      {
+        "timestamp": 1795708800000,
+        "open_price": 766.94,
+        "high_price": 788.5,
+        "low_price": 764.1,
+        "close_price": 785.84,
+        "volume": 341976,
+        "turnover": 265093160000,
+        "open_interest": 167758
+      },
+      {
+        "timestamp": 1795968000000,
+        "open_price": 788,
+        "high_price": 795.6,
+        "low_price": 775.96,
+        "close_price": 785.7,
+        "volume": 386818,
+        "turnover": 303414540000,
+        "open_interest": 169285
+      },
+      {
+        "timestamp": 1796054400000,
+        "open_price": 783.52,
+        "high_price": 785.84,
+        "low_price": 770.1,
+        "close_price": 782.68,
+        "volume": 357150,
+        "turnover": 277986200000,
+        "open_interest": 166112
+      },
+      {
+        "timestamp": 1796140800000,
+        "open_price": 787.36,
+        "high_price": 789.24,
+        "low_price": 768.2,
+        "close_price": 775.36,
+        "volume": 338067,
+        "turnover": 262617880000,
+        "open_interest": 158554
+      },
+      {
+        "timestamp": 1796227200000,
+        "open_price": 782,
+        "high_price": 793.22,
+        "low_price": 779.48,
+        "close_price": 791.62,
+        "volume": 370587,
+        "turnover": 291101880000,
+        "open_interest": 166287
+      },
+      {
+        "timestamp": 1796313600000,
+        "open_price": 806.5,
+        "high_price": 812.32,
+        "low_price": 782.88,
+        "close_price": 784.26,
+        "volume": 455701,
+        "turnover": 365627590000,
+        "open_interest": 158853
+      },
+      {
+        "timestamp": 1796572800000,
+        "open_price": 784.8,
+        "high_price": 816.86,
+        "low_price": 780.66,
+        "close_price": 809.12,
+        "volume": 436846,
+        "turnover": 350837350000,
+        "open_interest": 160566
+      },
+      {
+        "timestamp": 1796659200000,
+        "open_price": 807.88,
+        "high_price": 815.98,
+        "low_price": 805.3,
+        "close_price": 814.68,
+        "volume": 289861,
+        "turnover": 234999560000,
+        "open_interest": 163568
+      },
+      {
+        "timestamp": 1796745600000,
+        "open_price": 811.6,
+        "high_price": 817.94,
+        "low_price": 804.4,
+        "close_price": 808.2,
+        "volume": 294315,
+        "turnover": 238569560000,
+        "open_interest": 163818
+      },
+      {
+        "timestamp": 1796832000000,
+        "open_price": 813,
+        "high_price": 821.64,
+        "low_price": 807.96,
+        "close_price": 814.5,
+        "volume": 336240,
+        "turnover": 273841700000,
+        "open_interest": 172294
+      },
+      {
+        "timestamp": 1796918400000,
+        "open_price": 813.52,
+        "high_price": 826,
+        "low_price": 784.8,
+        "close_price": 789.66,
+        "volume": 455916,
+        "turnover": 366665110000,
+        "open_interest": 170786
+      },
+      {
+        "timestamp": 1797177600000,
+        "open_price": 801.06,
+        "high_price": 807.32,
+        "low_price": 793.6,
+        "close_price": 799.68,
+        "volume": 327847,
+        "turnover": 262338090000,
+        "open_interest": 172536
+      },
+      {
+        "timestamp": 1797264000000,
+        "open_price": 801.34,
+        "high_price": 801.5,
+        "low_price": 788.92,
+        "close_price": 798.66,
+        "volume": 267474,
+        "turnover": 212866390000,
+        "open_interest": 171442
+      }
+    ]
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "0ac287bd772e4eb180641aaea40510d9",
+    "count": 715,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}

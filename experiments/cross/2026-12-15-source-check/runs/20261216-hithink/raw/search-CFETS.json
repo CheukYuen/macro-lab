@@ -1,0 +1,136 @@
+{
+  "ok": true,
+  "command": "symbol.search",
+  "data": {
+    "item": [
+      {
+        "thscode": "017818.OF",
+        "ticker": "017818",
+        "name": "CFETSA",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "017819.OF",
+        "ticker": "017819",
+        "name": "CFETSC",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "020844.OF",
+        "ticker": "020844",
+        "name": "CFETS03A",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "020845.OF",
+        "ticker": "020845",
+        "name": "CFETS03C",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "023016.OF",
+        "ticker": "023016",
+        "name": "CFETS0-5",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "026415.OF",
+        "ticker": "026415",
+        "name": "CFETS0-5",
+        "exchange": null,
+        "asset_type": "fund-otc",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "AUDCNY",
+        "ticker": "AUDCNY",
+        "name": "澳元人民币(CFETS)",
+        "exchange": null,
+        "asset_type": "forex",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "AUDUSC",
+        "ticker": "AUDUSC",
+        "name": "澳元/美元(CFETS)",
+        "exchange": null,
+        "asset_type": "forex",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "CADCNY",
+        "ticker": "CADCNY",
+        "name": "加元人民币(CFETS)",
+        "exchange": null,
+        "asset_type": "forex",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      },
+      {
+        "thscode": "CNYKRW",
+        "ticker": "CNYKRW",
+        "name": "人民币韩元(CFETS)",
+        "exchange": null,
+        "asset_type": "forex",
+        "currency": "CNY",
+        "list_date": null,
+        "end_date": null,
+        "last_trade_date": null,
+        "last_delivery_date": null
+      }
+    ],
+    "timestamp": 1797404427588
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "9f0479f164d94b3ca20cdccb5c55e6fa",
+    "count": 10,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}
