@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国宏观分析试写 · 第 1 期</title>
+<style>
+:root{
+  color-scheme:light;
+  --page:#f9f9f9;--surface:#ffffff;--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;
+  --border:rgba(11,11,11,.10);--wash:rgba(37,125,224,.08);
+  --s1:#257de0;--s2:#f47230;--s3:#00b894;
+  --chip-solid:#2370cd;--chip-soft:#cce3fd;--chip-soft-ink:#0e3d7e;
+}
+@media (prefers-color-scheme:dark){
+  :root{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;
+    --border:rgba(255,255,255,.10);--wash:rgba(51,140,237,.12);
+    --s1:#338ced;--s2:#e76624;--s3:#00a888;--chip-solid:#338ced;--chip-soft:#0f4a96;--chip-soft-ink:#cce3fd;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:32px 24px 64px}
+header h1{font-size:28px;margin:0 0 6px;font-weight:650;letter-spacing:.01em}
+.meta{color:var(--ink2);font-size:13px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.meta b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:44px 0 6px;font-weight:650}
+h2 + .lead{color:var(--ink2);margin:0 0 16px;font-size:14px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 20px}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:900px){.g3,.g2,.g4{grid-template-columns:1fr}}
+.summary .card{border-top:3px solid var(--chip-solid)}
+.summary .n{font-size:12px;color:var(--ink2);font-weight:600;letter-spacing:.08em}
+.summary h3{font-size:17px;margin:4px 0 8px;line-height:1.4}
+.summary p{margin:0;color:var(--ink2);font-size:14px}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;line-height:1;padding:5px 9px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+.chip i{font-style:normal;font-size:11px}
+.st-solid{background:var(--chip-solid);color:#fff}
+.st-soft{background:var(--chip-soft);color:var(--chip-soft-ink)}
+.st-open{border:1px dashed var(--ink2);color:var(--ink2)}
+.st-none{border:1px solid var(--axis);color:var(--ink2)}
+.axisrow{display:grid;grid-template-columns:90px 1fr 1fr 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--grid)}
+.axisrow:first-child{border-top:0;padding-top:0}
+.axisrow .k{font-size:12px;color:var(--ink2);margin-bottom:2px}
+.axisrow .name{font-size:18px;font-weight:650}
+@media (max-width:900px){.axisrow{grid-template-columns:1fr}}
+.mod{display:flex;flex-direction:column;gap:8px}
+.mod .t{font-weight:600}
+.mod p{margin:0;font-size:13px;color:var(--ink2)}
+.legendkey{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12px;color:var(--ink2);margin:0 0 14px}
+.chart{position:relative}
+.chart h4{margin:0;font-size:14px;font-weight:600}
+.chart .unit{font-size:12px;color:var(--ink2)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--ink2);margin:6px 0 2px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend .sw{width:14px;height:3px;border-radius:2px;display:inline-block}
+.legend .sw.bar{height:10px;width:10px;border-radius:2px}
+.chart svg{display:block;width:100%;overflow:visible}
+.chart .note{font-size:12px;color:var(--ink2);margin:4px 0 0}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--border);box-shadow:0 4px 16px rgba(0,0,0,.12);border-radius:8px;padding:8px 10px;font-size:12px;min-width:150px;opacity:0;transition:opacity .08s;z-index:5}
+.tip .p{color:var(--ink2);margin-bottom:4px}
+.tip .r{display:flex;align-items:center;gap:6px;justify-content:space-between}
+.tip .r span:first-child{display:inline-flex;align-items:center;gap:6px}
+.tip .v{font-variant-numeric:tabular-nums;font-weight:600}
+details{margin-top:6px}
+summary{font-size:12px;color:var(--ink2);cursor:pointer}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{font-weight:600;color:var(--ink2);font-size:12px}
+#scen td:first-child{white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.datatable{font-size:12px;margin-top:6px;max-height:240px;overflow:auto;display:block}
+.split h3{margin:0 0 6px;font-size:16px}
+.split p{margin:0 0 10px;font-size:14px}
+.split .next{font-size:13px;color:var(--ink2);border-left:3px solid var(--chip-soft);padding-left:10px;margin:10px 0 14px}
+.split .charts{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.chan{display:grid;grid-template-columns:110px 130px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--grid);font-size:14px;align-items:start}
+.chan:first-child{border-top:0}
+@media (max-width:700px){.chan{grid-template-columns:1fr}}
+.conf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+.conf .c{display:flex;align-items:center;gap:8px;font-size:13px}
+.bars{display:inline-flex;gap:2px}.bars b{width:6px;height:14px;border-radius:2px;background:var(--grid)}.bars b.on{background:var(--chip-solid)}
+ul.lim{margin:0;padding-left:18px;color:var(--ink2);font-size:14px}
+footer{margin-top:40px;font-size:12px;color:var(--ink2)}
+a{color:var(--chip-solid)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>中国宏观分析试写 · 第 1 期</h1>
+  <div class="meta">
+    <span><b>信息截止</b> 2026-12-16</span>
+    <span><b>最晚可见</b> 月度 2026-11（财政、利润至 10 月）· 季度 2026Q3 · 日度 12-15</span>
+    <span><b>数据</b> 台账存档 <code>092b9d6</code>，未新取数</span>
+    <span><b>状态</b> DONE_WITH_LIMITS · 不含资产评级</span>
+  </div>
+</header>
+
+<h2>三句话结论</h2>
+<div class="grid g3 summary" id="summary"></div>
+
+<h2>两条轴</h2>
+<p class="lead">按方案第 6.1 节，本期最接近“增长减弱、价格上行”，候选解释为成本冲击；11 月起价格动能开始回落。</p>
+<div class="card" id="axes"></div>
+<div class="grid g2" style="margin-top:16px">
+  <div class="card chart" data-chart="g_prod"></div>
+  <div class="card chart" data-chart="g_pmi"></div>
+  <div class="card chart" data-chart="p_yoy"></div>
+  <div class="card chart" data-chart="p_mom"></div>
+</div>
+
+<h2>十一个模块</h2>
+<p class="lead">证据状态只用方案规定的写法，不按指标数量投票、不加权打分。</p>
+<div class="legendkey" id="statekey"></div>
+<div class="grid g4" id="modules"></div>
+
+<h2>四项必须保留的分歧</h2>
+<p class="lead">表面冲突不平均成“中性”，分别写出已确认的部分和最有区分力的下一条证据。</p>
+<div class="grid" id="splits"></div>
+
+<h2>外部环境与传导</h2>
+<p class="lead">外部金融、需求与成本分开评估；只有海外证据时记“外部风险情景”。</p>
+<div class="grid g2">
+  <div class="card chart" data-chart="x_brent"></div>
+  <div class="card chart" data-chart="x_nanhua"></div>
+  <div class="card chart" data-chart="x_us"></div>
+  <div class="card chart" data-chart="x_fx"></div>
+</div>
+<div class="card" id="channels" style="margin-top:16px"></div>
+
+<h2>情景与改判条件（6–12 个月）</h2>
+<div class="card" style="overflow-x:auto"><table id="scen"></table></div>
+
+<div class="grid g2" style="margin-top:16px">
+  <div class="card"><h3 style="margin:0 0 10px;font-size:16px">判断置信度</h3><div class="conf" id="conf"></div></div>
+  <div class="card"><h3 style="margin:0 0 10px;font-size:16px">数据局限</h3><ul class="lim" id="limits"></ul></div>
+</div>
+
+<h2>市场定价观察（不评级）</h2>
+<p class="lead">只记录起始定价，供以后检验宏观判断与资产表现时对照。截至 2026-12-15。</p>
+<div class="card" style="overflow-x:auto"><table id="pricing"></table></div>
+
+<footer>
+  完整报告与逐条证据见 <a href="中国宏观分析试写-202612-台账.md">中国宏观分析试写-202612-台账.md</a>。图表数据来自 <code>runs/20261219-ledger/</code> 下的面板 CSV，由 <code>build_html.py</code> 生成。
+  分工：Codex Astra 与 Gemini agy 分别抽取国内与市场面板并起草分项，互相交叉复核；Claude 负责综合判断与合稿。
+</footer>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const T = DATA.text;
+const COLORS = ['var(--s1)','var(--s2)','var(--s3)'];
+const STATE = {
+  '广泛印证':['st-solid','●'], '局部确认':['st-soft','◑'], '变化待核':['st-open','◌'], '传导待核':['st-open','◌'],
+  '证据不足':['st-none','○'], '外部风险情景':['st-none','○'], '未登记':['st-none','–']
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const chip = s => { const [c,i] = STATE[s] || ['st-none','○']; return `<span class="chip ${c}"><i>${i}</i>${esc(s)}</span>`; };
+
+document.getElementById('summary').innerHTML = T.summary.map((s,i) =>
+  `<div class="card"><div class="n">0${i+1}</div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('');
+document.getElementById('axes').innerHTML = T.axes.map(a => `<div class="axisrow">
+  <div><div class="name">${esc(a.axis)}</div><div style="margin-top:6px">${chip(a.state)}</div><div class="k" style="margin-top:6px">${esc(a.level)}</div></div>
+  <div><div class="k">当前水平</div>${esc(a.now)}</div><div><div class="k">近期方向</div>${esc(a.dirn)}</div><div><div class="k">最强反证</div>${esc(a.counter)}</div></div>`).join('');
+document.getElementById('statekey').innerHTML = ['局部确认','变化待核','证据不足','外部风险情景'].map(chip).join('') +
+  '<span style="align-self:center">本期没有模块达到“广泛印证”。</span>';
+document.getElementById('modules').innerHTML = T.modules.map(m =>
+  `<div class="card mod"><div class="t">${esc(m[0])}</div><div>${chip(m[1])}</div><p>${esc(m[2])}</p></div>`).join('');
+document.getElementById('splits').innerHTML = T.splits.map((s,i) => `<div class="card split">
+  <h3>${i+1}. ${esc(s.title)}</h3><p>${esc(s.text)}</p><div class="next">下一步看：${esc(s.next)}</div>
+  <div class="charts">${s.charts.map(c => `<div class="chart" data-chart="${c}"></div>`).join('')}</div></div>`).join('');
+document.getElementById('channels').innerHTML = '<h3 style="margin:0 0 6px;font-size:16px">四条跨境渠道</h3>' +
+  T.channels.map(c => `<div class="chan"><b>${esc(c[0])}</b><div>${chip(c[1])}</div><div style="color:var(--ink2)">${esc(c[2])}</div></div>`).join('');
+document.getElementById('scen').innerHTML = '<thead><tr><th>情景</th><th>内容</th><th>需要看到的证据</th><th>出现以下情况则撤回</th></tr></thead><tbody>' +
+  T.scen.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('') + '</tbody>';
+const LV = {'高':4,'中':3,'中低':2,'低':1};
+document.getElementById('conf').innerHTML = T.confidence.map(c =>
+  `<div class="c"><span class="bars">${[1,2,3,4].map(k => `<b class="${k<=LV[c[1]]?'on':''}"></b>`).join('')}</span>${esc(c[0])} <span style="color:var(--ink2)">${esc(c[1])}</span></div>`).join('');
+document.getElementById('limits').innerHTML = T.limits.map(l => `<li>${esc(l)}</li>`).join('');
+document.getElementById('pricing').innerHTML = '<thead><tr><th>对象</th><th class="num">最新</th><th>变化</th><th>与本期判断的关系（待检验）</th></tr></thead><tbody>' +
+  T.pricing.map(r => `<tr><td>${esc(r[0])}</td><td class="num">${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('') + '</tbody>';
+
+// ---------- charts ----------
+const NS = 'http://www.w3.org/2000/svg';
+function niceTicks(lo, hi, n=4){
+  if (lo === hi){ lo -= 1; hi += 1; }
+  const raw = (hi-lo)/n, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1,2,2.5,5,10].map(k=>k*mag).find(s => s >= raw);
+  const a = Math.floor(lo/step)*step, b = Math.ceil(hi/step)*step, out = [];
+  for (let v=a; v<=b+step/2; v+=step) out.push(+v.toFixed(10));
+  return out;
+}
+function fmt(v, d){ if (v==null) return '—'; return v.toLocaleString('zh-CN',{minimumFractionDigits:d,maximumFractionDigits:d}); }
+function tickFmt(v){ const a=Math.abs(v); return a>=10000 ? (v/10000).toLocaleString('zh-CN')+'万' : v.toLocaleString('zh-CN'); }
+
+function draw(el){
+  const id = el.dataset.chart, c = DATA.charts[id]; if (!c) return;
+  const d = c.fmt ?? (c.unit==='亿元'?0:2), xl = c.xlabel || {};
+  if (!el.dataset.built){
+    el.innerHTML = `<h4>${esc(c.title)} <span class="unit">· ${esc(c.unit)}</span></h4>` +
+      (c.series.length>1 ? `<div class="legend">${c.series.map((s,i)=>`<span><i class="sw ${c.kind==='bar'?'bar':''}" style="background:${COLORS[i]}"></i>${esc(s.name)}</span>`).join('')}</div>` : '<div class="legend"></div>') +
+      `<div class="plot"></div><p class="note">${esc(c.note||'')}</p>
+      <details><summary>查看数据表</summary><table class="datatable"><thead><tr><th>所属期</th>${c.series.map(s=>`<th class="num">${esc(s.name)}</th>`).join('')}</tr></thead><tbody>${
+        c.x.map((p,j)=>`<tr><td>${esc(xl[p]||p)}</td>${c.series.map(s=>`<td class="num">${fmt(s.values[j],d)}</td>`).join('')}</tr>`).join('')}</tbody></table></details>
+      <div class="tip"></div>`;
+    el.dataset.built = 1;
+  }
+  const plot = el.querySelector('.plot'), tip = el.querySelector('.tip');
+  const W = Math.max(260, plot.clientWidth), H = 210, m = {l:46, r:56, t:12, b:26};
+  const iw = W-m.l-m.r, ih = H-m.t-m.b, n = c.x.length;
+  const vals = c.series.flatMap(s=>s.values).filter(v=>v!=null);
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  if (c.ref){ lo = Math.min(lo, c.ref[0]); hi = Math.max(hi, c.ref[0]); }
+  if (c.kind==='bar'){ lo = Math.min(lo,0); hi = Math.max(hi,0); }
+  const pad = (hi-lo)*0.06; const ticks = niceTicks(lo - (c.kind==='bar'?0:pad), hi + pad);
+  const y0 = ticks[0], y1 = ticks[ticks.length-1];
+  const Y = v => m.t + ih - (v-y0)/(y1-y0)*ih;
+  const band = iw/n, X = j => m.l + band*(j+.5);
+  const svg = document.createElementNS(NS,'svg');
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.setAttribute('height',H);
+  svg.setAttribute('role','img'); svg.setAttribute('aria-label', c.title);
+  let h = '';
+  ticks.forEach(t => { h += `<line x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}" style="stroke:var(--grid)" stroke-width="1"/>
+    <text x="${m.l-8}" y="${Y(t)+4}" text-anchor="end" font-size="11" style="fill:var(--ink2);font-variant-numeric:tabular-nums">${tickFmt(t)}</text>`; });
+  const every = Math.ceil(n / Math.max(2, Math.floor(iw/62)));
+  c.x.forEach((p,j) => { if (j%every===0 || j===n-1 && (n-1)%every>every/2) h += `<text x="${X(j)}" y="${H-6}" text-anchor="middle" font-size="11" style="fill:var(--ink2)">${p.slice(2).replace('-','.')}</text>`; });
+  if (c.kind==='bar' || y0<0) h += `<line x1="${m.l}" x2="${W-m.r}" y1="${Y(Math.max(y0,Math.min(0,y1)))}" y2="${Y(Math.max(y0,Math.min(0,y1)))}" style="stroke:var(--axis)" stroke-width="1"/>`;
+  if (c.ref && c.ref[0]!==0) h += `<line x1="${m.l}" x2="${W-m.r}" y1="${Y(c.ref[0])}" y2="${Y(c.ref[0])}" style="stroke:var(--ink2)" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="${m.l+4}" y="${Y(c.ref[0])-5}" font-size="11" style="fill:var(--ink2);paint-order:stroke;stroke:var(--surface);stroke-width:3px">${esc(c.ref[1])}</text>`;
+  if (c.kind==='bar'){
+    const k = c.series.length, bw = Math.min(24, band*0.72/k), gap = 2, zero = Y(0);
+    c.series.forEach((s,i) => s.values.forEach((v,j) => { if (v==null) return;
+      const x = X(j) - (k*bw+(k-1)*gap)/2 + i*(bw+gap), yv = Y(v), top = Math.min(yv,zero), hh = Math.max(1,Math.abs(zero-yv)), r = Math.min(4,hh,bw/2);
+      const path = v>=0
+        ? `M${x},${zero}V${top+r}Q${x},${top} ${x+r},${top}H${x+bw-r}Q${x+bw},${top} ${x+bw},${top+r}V${zero}Z`
+        : `M${x},${zero}V${zero+hh-r}Q${x},${zero+hh} ${x+r},${zero+hh}H${x+bw-r}Q${x+bw},${zero+hh} ${x+bw},${zero+hh-r}V${zero}Z`;
+      h += `<path d="${path}" style="fill:${COLORS[i]}"/>`; }));
+  } else {
+    c.series.forEach((s,i) => {
+      let dstr = '', pen = false, last = -1;
+      s.values.forEach((v,j) => { if (v==null){ pen=false; return; } dstr += (pen?'L':'M') + X(j).toFixed(1) + ',' + Y(v).toFixed(1); pen = true; last = j; });
+      h += `<path d="${dstr}" fill="none" style="stroke:${COLORS[i]}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+      s.values.forEach((v,j) => { if (v==null) return; const prev=s.values[j-1], next=s.values[j+1];
+        if (prev==null && next==null) h += `<circle cx="${X(j)}" cy="${Y(v)}" r="3" style="fill:${COLORS[i]}"/>`; });
+      if (last>=0) h += `<circle cx="${X(last)}" cy="${Y(s.values[last])}" r="4" style="fill:${COLORS[i]};stroke:var(--surface)" stroke-width="2"/>`;
+    });
+    // end labels for the latest value, nudged only when far enough apart
+    const ends = c.series.map((s,i) => { const j = s.values.map((v,k)=>v==null?-1:k).reduce((a,b)=>Math.max(a,b),-1); return {i, j, v:s.values[j], y:Y(s.values[j])}; }).filter(e=>e.j>=0).sort((a,b)=>a.y-b.y);
+    for (let q=1;q<ends.length;q++) if (ends[q].y-ends[q-1].y < 13) ends[q].skip = true;
+    ends.forEach(e => { if (!e.skip) h += `<text x="${X(e.j)+8}" y="${e.y+4}" font-size="11" font-weight="600" style="fill:var(--ink);font-variant-numeric:tabular-nums">${fmt(e.v,d)}</text>`; });
+  }
+  h += `<line class="xh" x1="0" x2="0" y1="${m.t}" y2="${m.t+ih}" style="stroke:var(--axis);opacity:0" stroke-width="1"/><g class="hd"></g>
+    <rect x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent" class="hit"/>`;
+  svg.innerHTML = h; plot.innerHTML = ''; plot.appendChild(svg);
+  const hit = svg.querySelector('.hit'), xh = svg.querySelector('.xh'), hd = svg.querySelector('.hd');
+  function show(ev){
+    const r = svg.getBoundingClientRect(), sx = (ev.clientX - r.left) * W / r.width;
+    const j = Math.max(0, Math.min(n-1, Math.floor((sx - m.l)/band)));
+    if (c.kind==='bar'){ xh.style.opacity=0; hd.innerHTML = `<rect x="${m.l+band*j}" y="${m.t}" width="${band}" height="${ih}" style="fill:var(--wash)"/>`; }
+    else { xh.setAttribute('x1',X(j)); xh.setAttribute('x2',X(j)); xh.style.opacity=1;
+      hd.innerHTML = c.series.map((s,i)=> s.values[j]==null?'':`<circle cx="${X(j)}" cy="${Y(s.values[j])}" r="4.5" style="fill:${COLORS[i]};stroke:var(--surface)" stroke-width="2"/>`).join(''); }
+    tip.innerHTML = `<div class="p">${esc(xl[c.x[j]]||c.x[j])}</div>` + c.series.map((s,i)=>`<div class="r"><span><i class="sw" style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${COLORS[i]}"></i>${esc(s.name)}</span><span class="v">${s.values[j]==null?'无数据':fmt(s.values[j],d)+' '+esc(c.unit)}</span></div>`).join('');
+    const er = el.getBoundingClientRect(); let tx = ev.clientX - er.left + 14; const tw = tip.offsetWidth || 170;
+    if (tx + tw > er.width) tx = ev.clientX - er.left - tw - 14;
+    tip.style.left = Math.max(0,tx) + 'px'; tip.style.top = (plot.offsetTop + 8) + 'px'; tip.style.opacity = 1;
+  }
+  hit.addEventListener('mousemove', show);
+  hit.addEventListener('mouseleave', () => { tip.style.opacity = 0; xh.style.opacity = 0; hd.innerHTML = ''; });
+}
+const all = () => document.querySelectorAll('[data-chart]').forEach(draw);
+all(); let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(all, 120); });
+</script>
+</body>
+</html>

@@ -1,0 +1,1244 @@
+row,indicator,freq,source,unit,period,value,evidence_file,raw_field
+2,实际GDP同比,季,统计局,%,2024Q1,5.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值指数 (上年同期=100) 当季值
+2,实际GDP同比,季,统计局,%,2024Q2,4.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值指数 (上年同期=100) 当季值
+2,实际GDP同比,季,统计局,%,2024Q3,4.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值指数 (上年同期=100) 当季值
+2,实际GDP同比,季,统计局,%,2024Q4,5.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值指数 (上年同期=100) 当季值
+2,实际GDP同比,季,统计局,%,2025Q1,5.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值指数 (上年同期=100) 当季值
+2,实际GDP同比,季,统计局,%,2025Q2,5.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值指数 (上年同期=100) 当季值
+2,实际GDP同比,季,统计局,%,2025Q3,4.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值指数 (上年同期=100) 当季值
+2,实际GDP同比,季,统计局,%,2025Q4,4.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值指数 (上年同期=100) 当季值
+2,实际GDP同比,季,统计局,%,2026Q1,5.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值指数 (上年同期=100) 当季值
+2,实际GDP同比,季,统计局,%,2026Q2,4.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值指数 (上年同期=100) 当季值
+2,实际GDP同比,季,统计局,%,2026Q3,4.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值指数 (上年同期=100) 当季值
+4,工业增加值同比,月,Choice,%,2024-09,5.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2024-10,5.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2024-11,5.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2024-12,6.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2025-03,7.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2025-04,6.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2025-05,5.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2025-06,6.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2025-07,5.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2025-08,5.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2025-09,6.5,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2025-10,4.9,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2025-11,4.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2025-12,5.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2026-03,5.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2026-04,4.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2026-05,4.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2026-06,5.3,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2026-07,4.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2026-08,5.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2026-09,5.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2026-10,4.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json,工业增加值:同比
+4,工业增加值同比,月,Choice,%,2026-11,4.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json,工业增加值:同比
+5,社会消费品零售总额同比,月,Choice,%,2024-09,3.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2024-10,4.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2024-11,3.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2024-12,3.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2025-03,5.9,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2025-04,5.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2025-05,6.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2025-06,4.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2025-07,3.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2025-08,3.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2025-09,3.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2025-10,2.9,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2025-11,1.3,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2025-12,0.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2026-03,1.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2026-04,0.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2026-05,-0.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2026-06,1.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2026-07,0.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2026-08,0.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2026-09,1.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2026-10,0.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json,社会消费品零售总额:同比
+5,社会消费品零售总额同比,月,Choice,%,2026-11,0.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json,社会消费品零售总额:同比
+7,出口同比（人民币）,月,Choice,%,2024-09,1.5,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2024-10,11.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2024-11,5.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2024-12,10.9,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-01,7.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-02,-2.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-03,13.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-04,9.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-05,6.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-06,7.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-07,7.9,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-08,4.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-09,8.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-10,-0.9,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-11,5.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2025-12,5.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2026-01,7.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2026-02,36.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2026-03,-0.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2026-04,9.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2026-05,13.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2026-06,20.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2026-07,17.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2026-08,18.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2026-09,29.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2026-10,28.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+7,出口同比（人民币）,月,Choice,%,2026-11,23.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json,出口金额:同比
+8,进口同比（人民币）,月,Choice,%,2024-09,-0.6,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2024-10,-3.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2024-11,-4.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2024-12,1.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-01,-15.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-02,2.6,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-03,-3.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-04,0.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-05,-2.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-06,2.5,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-07,5.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-08,1.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-09,7.5,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-10,1.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-11,1.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2025-12,4.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2026-01,24.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2026-02,11.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2026-03,24.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2026-04,20.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2026-05,21.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2026-06,29.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2026-07,21.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2026-08,21.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2026-09,24.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2026-10,34.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+8,进口同比（人民币）,月,Choice,%,2026-11,34.3,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json,进口金额:同比
+9,城镇调查失业率,月,Choice,%,2024-09,5.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2024-10,5.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2024-11,5.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2024-12,5.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-01,5.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-02,5.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-03,5.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-04,5.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-05,5.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-06,5.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-07,5.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-08,5.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-09,5.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-10,5.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-11,5.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2025-12,5.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2026-01,5.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2026-02,5.3,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2026-03,5.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2026-04,5.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2026-05,5.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2026-06,5.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2026-07,5.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2026-08,5.3,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2026-09,5.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2026-10,5.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+9,城镇调查失业率,月,Choice,%,2026-11,5.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json,城镇调查失业率
+10,城镇居民人均可支配收入实际累计同比,季,Choice,%,2025Q1,5.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00597048.json,城镇居民人均可支配收入:实际累计同比
+10,城镇居民人均可支配收入实际累计同比,季,Choice,%,2025Q2,4.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00597048.json,城镇居民人均可支配收入:实际累计同比
+10,城镇居民人均可支配收入实际累计同比,季,Choice,%,2025Q3,4.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00597048.json,城镇居民人均可支配收入:实际累计同比
+10,城镇居民人均可支配收入实际累计同比,季,Choice,%,2025Q4,4.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00597048.json,城镇居民人均可支配收入:实际累计同比
+10,城镇居民人均可支配收入实际累计同比,季,Choice,%,2026Q1,3.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00597048.json,城镇居民人均可支配收入:实际累计同比
+10,城镇居民人均可支配收入实际累计同比,季,Choice,%,2026Q2,3.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00597048.json,城镇居民人均可支配收入:实际累计同比
+10,城镇居民人均可支配收入实际累计同比,季,Choice,%,2026Q3,3.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00597048.json,城镇居民人均可支配收入:实际累计同比
+12,GDP环比,季,统计局,%,2024Q1,1.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值环比增长速度 (%)
+12,GDP环比,季,统计局,%,2024Q2,1.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值环比增长速度 (%)
+12,GDP环比,季,统计局,%,2024Q3,1.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值环比增长速度 (%)
+12,GDP环比,季,统计局,%,2024Q4,1.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值环比增长速度 (%)
+12,GDP环比,季,统计局,%,2025Q1,1.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值环比增长速度 (%)
+12,GDP环比,季,统计局,%,2025Q2,1.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值环比增长速度 (%)
+12,GDP环比,季,统计局,%,2025Q3,1.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值环比增长速度 (%)
+12,GDP环比,季,统计局,%,2025Q4,1.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值环比增长速度 (%)
+12,GDP环比,季,统计局,%,2026Q1,1.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值环比增长速度 (%)
+12,GDP环比,季,统计局,%,2026Q2,0.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值环比增长速度 (%)
+12,GDP环比,季,统计局,%,2026Q3,1.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,国内生产总值环比增长速度 (%)
+14,居民人均可支配收入累计增长,季,统计局,%,2024Q1,6.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,居民人均可支配收入累计增长 (%)
+14,居民人均可支配收入累计增长,季,统计局,%,2024Q2,5.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,居民人均可支配收入累计增长 (%)
+14,居民人均可支配收入累计增长,季,统计局,%,2024Q3,4.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,居民人均可支配收入累计增长 (%)
+14,居民人均可支配收入累计增长,季,统计局,%,2024Q4,5.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,居民人均可支配收入累计增长 (%)
+14,居民人均可支配收入累计增长,季,统计局,%,2025Q1,5.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,居民人均可支配收入累计增长 (%)
+14,居民人均可支配收入累计增长,季,统计局,%,2025Q2,5.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,居民人均可支配收入累计增长 (%)
+14,居民人均可支配收入累计增长,季,统计局,%,2025Q3,5.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,居民人均可支配收入累计增长 (%)
+14,居民人均可支配收入累计增长,季,统计局,%,2025Q4,5.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,居民人均可支配收入累计增长 (%)
+14,居民人均可支配收入累计增长,季,统计局,%,2026Q1,4.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,居民人均可支配收入累计增长 (%)
+14,居民人均可支配收入累计增长,季,统计局,%,2026Q2,4.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,居民人均可支配收入累计增长 (%)
+14,居民人均可支配收入累计增长,季,统计局,%,2026Q3,4.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,居民人均可支配收入累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2024-09,-3.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2024-10,-4.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2024-11,-4.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2024-12,-3.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2025-02,-0.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2025-03,0.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2025-04,1.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2025-05,-1.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2025-06,-1.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2025-07,-1.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2025-08,0.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2025-09,3.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2025-10,1.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2025-11,0.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2025-12,0.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2026-02,15.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2026-03,15.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2026-04,18.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2026-05,18.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2026-06,18.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2026-07,17.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2026-08,15.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2026-09,15.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+17,规上工业企业利润总额累计增长,月,统计局,%,2026-10,16.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,利润总额累计增长 (%)
+19,GDP隐含平减指数同比,季,统计局,%,2024Q1,-1.0846,experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv,隐含平减指数同比%
+19,GDP隐含平减指数同比,季,统计局,%,2024Q2,-0.7597,experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv,隐含平减指数同比%
+19,GDP隐含平减指数同比,季,统计局,%,2024Q3,-0.6129,experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv,隐含平减指数同比%
+19,GDP隐含平减指数同比,季,统计局,%,2024Q4,-0.7975,experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv,隐含平减指数同比%
+19,GDP隐含平减指数同比,季,统计局,%,2025Q1,-0.7799,experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv,隐含平减指数同比%
+19,GDP隐含平减指数同比,季,统计局,%,2025Q2,-1.2372,experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv,隐含平减指数同比%
+19,GDP隐含平减指数同比,季,统计局,%,2025Q3,-1.0413,experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv,隐含平减指数同比%
+19,GDP隐含平减指数同比,季,统计局,%,2025Q4,-0.6172,experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv,隐含平减指数同比%
+19,GDP隐含平减指数同比,季,统计局,%,2026Q1,-0.0589,experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv,隐含平减指数同比%
+19,GDP隐含平减指数同比,季,统计局,%,2026Q2,1.5266,experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv,隐含平减指数同比%
+19,GDP隐含平减指数同比,季,统计局,%,2026Q3,1.4394,experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv,隐含平减指数同比%
+20,出口同比（美元）,月,东方财富,%,2025-01,5.9,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2025-02,-3.1,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2025-03,12.2,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2025-04,8.0,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2025-05,4.6,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2025-06,5.8,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2025-07,7.1,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2025-08,4.3,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2025-09,8.2,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2025-10,-1.2,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2025-11,5.9,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2025-12,6.6,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2026-01,9.9,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2026-02,39.6,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2026-03,2.5,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2026-04,13.9,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2026-05,19.2,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2026-06,26.8,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2026-07,23.8,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2026-08,24.9,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2026-09,36.3,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2026-10,35.2,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+20,出口同比（美元）,月,东方财富,%,2026-11,30.2,experiments/cross/2026-12-15-source-check/reports/补充-update.美元进出口.csv,东方财富当月同比%
+24,服务业生产指数当月同比增速,月,统计局,%,2025-02,5.6,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2025-03,6.3,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2025-04,6.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2025-05,6.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2025-06,6.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2025-07,5.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2025-08,5.6,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2025-09,5.6,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2025-10,4.6,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2025-11,4.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2025-12,5.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2026-03,5.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2026-04,4.3,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2026-05,4.4,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2026-06,4.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2026-07,4.3,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2026-08,4.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2026-09,4.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2026-10,4.6,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+24,服务业生产指数当月同比增速,月,统计局,%,2026-11,4.3,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,服务业生产指数当月同比增速 (%)
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2024-09,17.6,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2024-10,17.1,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2024-11,16.1,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2024-12,15.7,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-01,16.1,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-02,16.9,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-03,16.5,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-04,15.8,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-05,14.9,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-06,14.5,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-07,17.8,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-08,18.9,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-09,17.7,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-10,17.3,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-11,16.9,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2025-12,16.5,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2026-01,16.3,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2026-02,16.1,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2026-03,16.9,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2026-04,16.3,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2026-05,15.6,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2026-06,14.9,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2026-07,17.9,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2026-08,18.9,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2026-09,18.0,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+26,全国城镇青年失业率（16—24岁，不含在校生）,月,统计局,%,2026-10,17.2,experiments/cross/2026-12-15-source-check/reports/补充-update.就业.csv,全国城镇青年失业率（16—24岁，不含在校生）%
+27,制造业PMI,月,统计局,%,2024-09,49.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2024-10,50.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2024-11,50.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2024-12,50.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-01,49.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-02,50.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-03,50.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-04,49.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-05,49.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-06,49.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-07,49.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-08,49.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-09,49.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-10,49.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-11,49.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2025-12,50.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2026-01,49.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2026-02,49.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2026-03,50.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2026-04,50.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2026-05,50.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2026-06,50.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2026-07,49.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2026-08,49.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2026-09,50.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2026-10,49.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+27,制造业PMI,月,统计局,%,2026-11,49.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,制造业采购经理指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2024-09,47.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2024-10,47.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2024-11,48.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2024-12,48.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-01,46.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-02,48.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-03,49.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-04,44.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-05,47.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-06,47.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-07,47.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-08,47.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-09,47.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-10,45.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-11,47.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2025-12,49.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2026-01,47.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2026-02,45.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2026-03,49.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2026-04,50.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2026-05,48.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2026-06,50.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2026-07,49.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2026-08,50.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2026-09,50.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2026-10,48.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+29,制造业PMI新出口订单,月,统计局,%,2026-11,48.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新出口订单指数 (%)
+33,消费者信心指数,月,Choice,%,2025-11,90.3,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+33,消费者信心指数,月,Choice,%,2025-12,89.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+33,消费者信心指数,月,Choice,%,2026-01,90.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+33,消费者信心指数,月,Choice,%,2026-02,91.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+33,消费者信心指数,月,Choice,%,2026-03,90.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+33,消费者信心指数,月,Choice,%,2026-04,89.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+33,消费者信心指数,月,Choice,%,2026-05,89.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+33,消费者信心指数,月,Choice,%,2026-06,89.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+33,消费者信心指数,月,Choice,%,2026-07,89.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+33,消费者信心指数,月,Choice,%,2026-08,89.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+33,消费者信心指数,月,Choice,%,2026-09,89.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+33,消费者信心指数,月,Choice,%,2026-10,89.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json,消费者信心指数
+34,CPI同比,月,Choice,%,2024-09,0.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2024-10,0.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2024-11,0.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2024-12,0.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-01,0.5,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-02,-0.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-03,-0.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-04,-0.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-05,-0.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-06,0.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-07,0.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-08,-0.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-09,-0.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-10,0.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-11,0.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2025-12,0.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2026-01,0.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2026-02,1.3,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2026-03,1.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2026-04,1.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2026-05,1.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2026-06,1.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2026-07,0.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2026-08,0.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2026-09,0.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2026-10,0.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+34,CPI同比,月,Choice,%,2026-11,0.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json,CPI:同比
+36,PPI同比,月,Choice,%,2024-09,-2.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2024-10,-2.9,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2024-11,-2.5,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2024-12,-2.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-01,-2.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-02,-2.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-03,-2.5,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-04,-2.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-05,-3.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-06,-3.6,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-07,-3.6,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-08,-2.9,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-09,-2.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-10,-2.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-11,-2.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2025-12,-1.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2026-01,-1.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2026-02,-0.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2026-03,0.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2026-04,2.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2026-05,3.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2026-06,4.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2026-07,3.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2026-08,3.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2026-09,5.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2026-10,5.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+36,PPI同比,月,Choice,%,2026-11,5.3,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json,PPI:全部工业品:同比
+37,制造业PMI产成品库存,月,统计局,%,2024-09,48.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2024-10,46.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2024-11,47.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2024-12,47.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-01,46.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-02,48.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-03,48.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-04,47.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-05,46.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-06,48.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-07,47.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-08,46.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-09,48.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-10,48.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-11,47.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2025-12,48.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2026-01,48.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2026-02,45.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2026-03,46.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2026-04,47.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2026-05,49.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2026-06,47.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2026-07,48.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2026-08,48.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2026-09,47.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2026-10,47.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+37,制造业PMI产成品库存,月,统计局,%,2026-11,48.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,产成品库存指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2024-09,50.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2024-10,50.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2024-11,49.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2024-12,53.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-01,49.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-02,52.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-03,53.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-04,51.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-05,51.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-06,52.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-07,50.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-08,49.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-09,49.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-10,49.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-11,49.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2025-12,52.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2026-01,48.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2026-02,48.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2026-03,49.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2026-04,48.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2026-05,48.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2026-06,49.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2026-07,47.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2026-08,46.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2026-09,50.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2026-10,48.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+38,建筑业商务活动指数,月,统计局,%,2026-11,49.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,建筑业商务活动指数 (%)
+39,制造业PMI新订单,月,统计局,%,2024-09,49.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2024-10,50.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2024-11,50.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2024-12,51.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-01,49.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-02,51.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-03,51.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-04,49.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-05,49.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-06,50.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-07,49.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-08,49.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-09,49.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-10,48.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-11,49.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2025-12,50.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2026-01,49.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2026-02,48.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2026-03,51.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2026-04,50.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2026-05,49.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2026-06,51.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2026-07,48.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2026-08,50.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2026-09,50.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2026-10,49.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+39,制造业PMI新订单,月,统计局,%,2026-11,49.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,新订单指数 (%)
+40,服务业商务活动指数,月,统计局,%,2024-09,49.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2024-10,50.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2024-11,50.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2024-12,52.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-01,50.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-02,50.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-03,50.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-04,50.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-05,50.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-06,50.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-07,50.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-08,50.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-09,50.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-10,50.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-11,49.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2025-12,49.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2026-01,49.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2026-02,49.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2026-03,50.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2026-04,49.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2026-05,50.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2026-06,50.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2026-07,49.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2026-08,49.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2026-09,50.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2026-10,50.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+40,服务业商务活动指数,月,统计局,%,2026-11,49.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,服务业商务活动指数 (%)
+41,制造业PMI生产,月,统计局,%,2024-09,51.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2024-10,52.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2024-11,52.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2024-12,52.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-01,49.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-02,52.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-03,52.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-04,49.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-05,50.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-06,51.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-07,50.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-08,50.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-09,51.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-10,49.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-11,50.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2025-12,51.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2026-01,50.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2026-02,49.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2026-03,51.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2026-04,51.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2026-05,51.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2026-06,51.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2026-07,49.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2026-08,50.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2026-09,51.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2026-10,49.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+41,制造业PMI生产,月,统计局,%,2026-11,50.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,生产指数 (%)
+42,制造业产能利用率,季,统计局,%,2024Q1,73.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率制造业当季值 (%)
+42,制造业产能利用率,季,统计局,%,2024Q2,75.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率制造业当季值 (%)
+42,制造业产能利用率,季,统计局,%,2024Q3,75.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率制造业当季值 (%)
+42,制造业产能利用率,季,统计局,%,2024Q4,76.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率制造业当季值 (%)
+42,制造业产能利用率,季,统计局,%,2025Q1,74.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率制造业当季值 (%)
+42,制造业产能利用率,季,统计局,%,2025Q2,74.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率制造业当季值 (%)
+42,制造业产能利用率,季,统计局,%,2025Q3,74.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率制造业当季值 (%)
+42,制造业产能利用率,季,统计局,%,2025Q4,75.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率制造业当季值 (%)
+42,制造业产能利用率,季,统计局,%,2026Q1,73.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率制造业当季值 (%)
+42,制造业产能利用率,季,统计局,%,2026Q2,73.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率制造业当季值 (%)
+42,制造业产能利用率,季,统计局,%,2026Q3,73.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率制造业当季值 (%)
+43,工业产能利用率,季,统计局,%,2024Q1,73.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率当季值 (%)
+43,工业产能利用率,季,统计局,%,2024Q2,74.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率当季值 (%)
+43,工业产能利用率,季,统计局,%,2024Q3,75.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率当季值 (%)
+43,工业产能利用率,季,统计局,%,2024Q4,76.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率当季值 (%)
+43,工业产能利用率,季,统计局,%,2025Q1,74.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率当季值 (%)
+43,工业产能利用率,季,统计局,%,2025Q2,74.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率当季值 (%)
+43,工业产能利用率,季,统计局,%,2025Q3,74.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率当季值 (%)
+43,工业产能利用率,季,统计局,%,2025Q4,74.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率当季值 (%)
+43,工业产能利用率,季,统计局,%,2026Q1,73.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率当季值 (%)
+43,工业产能利用率,季,统计局,%,2026Q2,73.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率当季值 (%)
+43,工业产能利用率,季,统计局,%,2026Q3,73.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,工业产能利用率当季值 (%)
+45,制造业PMI新订单减库存,月,统计局,点,2024-09,1.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2024-10,3.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2024-11,3.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2024-12,3.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-01,2.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-02,2.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-03,3.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-04,1.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-05,3.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-06,2.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-07,2.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-08,2.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-09,1.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-10,0.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-11,1.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2025-12,2.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2026-01,0.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2026-02,2.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2026-03,4.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2026-04,3.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2026-05,0.6,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2026-06,3.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2026-07,-0.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2026-08,2.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2026-09,2.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2026-10,1.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+45,制造业PMI新订单减库存,月,统计局,点,2026-11,0.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv,新订单减库存点数
+46,PPI环比,月,统计局,%,2025-01,-0.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2025-02,-0.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2025-03,-0.4,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2025-04,-0.4,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2025-05,-0.4,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2025-06,-0.4,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2025-07,-0.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2025-08,0.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2025-09,0.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2025-10,0.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2025-11,0.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2025-12,0.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2026-01,0.4,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2026-02,0.4,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2026-03,1.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2026-04,1.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2026-05,0.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2026-06,-0.3,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2026-07,-0.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2026-08,0.4,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2026-09,1.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2026-10,0.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+46,PPI环比,月,统计局,%,2026-11,-0.3,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,工业生产者出厂价格指数 (上月=100)
+47,核心CPI同比,月,统计局,%,2026-01,0.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上年同月=100)
+47,核心CPI同比,月,统计局,%,2026-02,1.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上年同月=100)
+47,核心CPI同比,月,统计局,%,2026-03,1.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上年同月=100)
+47,核心CPI同比,月,统计局,%,2026-04,1.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上年同月=100)
+47,核心CPI同比,月,统计局,%,2026-05,1.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上年同月=100)
+47,核心CPI同比,月,统计局,%,2026-06,1.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上年同月=100)
+47,核心CPI同比,月,统计局,%,2026-07,0.9,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上年同月=100)
+47,核心CPI同比,月,统计局,%,2026-08,1.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上年同月=100)
+47,核心CPI同比,月,统计局,%,2026-09,1.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上年同月=100)
+47,核心CPI同比,月,统计局,%,2026-10,0.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上年同月=100)
+47,核心CPI同比,月,统计局,%,2026-11,0.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上年同月=100)
+48,核心CPI环比,月,统计局,%,2026-01,0.3,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上月=100)
+48,核心CPI环比,月,统计局,%,2026-02,0.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上月=100)
+48,核心CPI环比,月,统计局,%,2026-03,-0.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上月=100)
+48,核心CPI环比,月,统计局,%,2026-04,0.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上月=100)
+48,核心CPI环比,月,统计局,%,2026-05,-0.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上月=100)
+48,核心CPI环比,月,统计局,%,2026-06,-0.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上月=100)
+48,核心CPI环比,月,统计局,%,2026-07,0.3,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上月=100)
+48,核心CPI环比,月,统计局,%,2026-08,0.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上月=100)
+48,核心CPI环比,月,统计局,%,2026-09,0.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上月=100)
+48,核心CPI环比,月,统计局,%,2026-10,0.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上月=100)
+48,核心CPI环比,月,统计局,%,2026-11,-0.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,不包括食品和能源居民消费价格指数 (上月=100)
+52,制造业投资累计同比,月,统计局,%,2024-09,9.2,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,制造业投资累计同比%
+52,制造业投资累计同比,月,统计局,%,2024-10,9.3,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,制造业投资累计同比%
+52,制造业投资累计同比,月,统计局,%,2024-11,9.3,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,制造业投资累计同比%
+52,制造业投资累计同比,月,统计局,%,2024-12,9.2,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,制造业投资累计同比%
+52,制造业投资累计同比,月,统计局,%,2025-02,9.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2025-03,9.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2025-04,8.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2025-05,8.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2025-06,7.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2025-07,6.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2025-08,5.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2025-09,4.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2025-10,2.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2025-11,1.9,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2025-12,0.6,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2026-02,3.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2026-03,4.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2026-04,1.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2026-05,-0.4,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2026-06,-1.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2026-07,-1.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2026-08,-2.3,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2026-09,-2.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2026-10,-2.9,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+52,制造业投资累计同比,月,统计局,%,2026-11,-3.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,制造业固定资产投资额累计增长 (%)
+55,商品房销售额住宅累计同比,月,Choice,%,2024-09,-24.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2024-10,-22.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2024-11,-20.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2024-12,-17.6,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2025-02,-0.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2025-03,-0.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2025-04,-1.9,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2025-05,-2.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2025-06,-5.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2025-07,-6.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2025-08,-7.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2025-09,-7.6,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2025-10,-9.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2025-11,-11.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2025-12,-13.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2026-02,-21.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2026-03,-18.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2026-04,-15.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2026-05,-14.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2026-06,-13.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2026-07,-13.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2026-08,-13.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2026-09,-13.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2026-10,-14.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+55,商品房销售额住宅累计同比,月,Choice,%,2026-11,-14.3,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json,商品房销售额:住宅:累计同比
+56,设备工器具购置投资累计同比,月,统计局,%,2024-09,16.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2024-10,16.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2024-11,15.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2024-12,15.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2025-02,18.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2025-03,19.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2025-04,18.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2025-05,17.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2025-06,17.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2025-07,15.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2025-08,14.4,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2025-09,14.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2025-10,13.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2025-11,12.2,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2025-12,11.8,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2026-02,11.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2026-03,13.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2026-04,11.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2026-05,9.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2026-06,8.1,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2026-07,9.0,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2026-08,9.3,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2026-09,9.7,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2026-10,8.9,experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv,设备工器具购置固定资产投资额累计增长 (%)
+56,设备工器具购置投资累计同比,月,统计局,%,2026-11,8.5,experiments/cross/2026-12-15-source-check/reports/补充-nbs.发布补录.csv,累计同比%
+57,基建投资累计同比（含电力）,月,统计局,%,2026-02,11.4,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,现行基建累计同比%
+57,基建投资累计同比（含电力）,月,统计局,%,2026-03,8.9,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,现行基建累计同比%
+57,基建投资累计同比（含电力）,月,统计局,%,2026-04,4.3,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,现行基建累计同比%
+57,基建投资累计同比（含电力）,月,统计局,%,2026-05,0.6,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,现行基建累计同比%
+57,基建投资累计同比（含电力）,月,统计局,%,2026-06,-2.4,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,现行基建累计同比%
+57,基建投资累计同比（含电力）,月,统计局,%,2026-07,-3.6,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,现行基建累计同比%
+57,基建投资累计同比（含电力）,月,统计局,%,2026-08,-4.0,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,现行基建累计同比%
+57,基建投资累计同比（含电力）,月,统计局,%,2026-09,-4.2,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,现行基建累计同比%
+57,基建投资累计同比（含电力）,月,统计局,%,2026-10,-5.1,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,现行基建累计同比%
+57,基建投资累计同比（含电力）,月,统计局,%,2026-11,-6.0,experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv,现行基建累计同比%
+58,房地产开发投资累计同比,月,统计局,%,2025-02,-9.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2025-03,-9.9,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2025-04,-10.3,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2025-05,-10.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2025-06,-11.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2025-07,-12.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2025-08,-12.9,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2025-09,-13.9,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2025-10,-14.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2025-11,-15.9,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2025-12,-17.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2026-02,-11.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2026-03,-11.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2026-04,-13.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2026-05,-16.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2026-06,-18.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2026-07,-19.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2026-08,-19.9,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2026-09,-20.6,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2026-10,-21.6,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+58,房地产开发投资累计同比,月,统计局,%,2026-11,-22.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,房地产投资_累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2025-02,-5.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2025-03,-3.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2025-04,-2.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2025-05,-2.9,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2025-06,-3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2025-07,-4.0,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2025-08,-4.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2025-09,-5.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2025-10,-6.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2025-11,-7.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2025-12,-8.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2026-02,-13.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2026-03,-10.4,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2026-04,-10.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2026-05,-10.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2026-06,-11.6,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2026-07,-11.8,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2026-08,-12.1,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2026-09,-13.2,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2026-10,-13.7,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+59,新建商品房销售面积累计同比,月,统计局,%,2026-11,-14.6,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,新建商品房销售面积累计增长 (%)
+62,70城二手住宅价格上涨城市数,月,统计局,城,2024-09,0.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2024-10,8.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2024-11,10.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2024-12,9.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-01,7.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-02,3.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-03,10.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-04,5.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-05,3.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-06,1.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-07,1.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-08,1.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-09,0.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-10,0.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-11,0.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2025-12,0.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2026-01,2.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2026-02,2.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2026-03,13.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2026-04,12.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2026-05,10.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2026-06,9.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2026-07,5.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2026-08,3.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2026-09,9.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2026-10,7.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+62,70城二手住宅价格上涨城市数,月,统计局,城,2026-11,4.0,experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv,上涨城市
+66,70城二手住宅价格环比中位数,月,统计局,%,2024-09,-0.9,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2024-10,-0.5,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2024-11,-0.4,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2024-12,-0.4,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-01,-0.3,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-02,-0.3,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-03,-0.2,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-04,-0.4,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-05,-0.5,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-06,-0.6,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-07,-0.6,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-08,-0.6,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-09,-0.6,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-10,-0.7,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-11,-0.6,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2025-12,-0.7,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2026-01,-0.6,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2026-02,-0.5,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2026-03,-0.3,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2026-04,-0.3,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2026-05,-0.3,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2026-06,-0.35,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2026-07,-0.3,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2026-08,-0.3,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2026-09,-0.3,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2026-10,-0.3,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+66,70城二手住宅价格环比中位数,月,统计局,%,2026-11,-0.3,experiments/cross/2026-12-15-source-check/reports/补充-update.房价.csv,70城二手住宅价格环比中位数（%）
+71,一般公共预算支出累计同比,月,财政部,%,2024-09,2.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2024-10,2.7,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2024-11,2.8,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2024-12,3.6,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2025-02,3.4,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2025-03,4.2,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2025-04,4.6,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2025-05,4.2,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2025-06,3.4,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2025-07,3.4,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2025-08,3.1,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2025-09,3.1,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2025-10,2.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2025-11,1.4,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2025-12,1.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2026-02,3.6,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2026-03,2.6,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2026-04,1.3,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2026-05,0.8,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2026-06,1.5,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2026-07,1.3,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2026-08,1.2,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2026-09,1.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+71,一般公共预算支出累计同比,月,财政部,%,2026-10,1.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国一般公共预算支出同比%
+73,新增专项债券累计,月,财政部,亿元,2024-09,36129.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2024-10,39121.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2024-11,39977.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2024-12,40188.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-01,2048.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-02,5968.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-03,9603.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-04,11904.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-05,16336.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-06,21607.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-07,27776.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-08,32666.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-09,36857.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-10,39806.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-11,44728.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2025-12,46077.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2026-01,3677.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2026-02,8242.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2026-03,11599.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2026-04,13343.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2026-05,14951.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2026-06,20667.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2026-07,24080.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2026-08,29293.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2026-09,35632.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+73,新增专项债券累计,月,财政部,亿元,2026-10,38911.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,新增专项债券
+75,政府预期目标地方专项债,年,Choice,万亿元,2024,3.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM01430555.json,政府预期目标:地方专项债
+75,政府预期目标地方专项债,年,Choice,万亿元,2025,4.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM01430555.json,政府预期目标:地方专项债
+75,政府预期目标地方专项债,年,Choice,万亿元,2026,4.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM01430555.json,政府预期目标:地方专项债
+78,地方再融资债券累计,月,财政部,亿元,2024-09,24718.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2024-10,28193.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2024-11,40283.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2024-12,50743.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-01,2522.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-02,10614.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-03,16027.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-04,20427.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-05,23302.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-06,28775.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-07,33877.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-08,37964.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-09,41842.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-10,44391.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-11,48179.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2025-12,49284.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2026-01,4349.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2026-02,9870.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2026-03,16860.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2026-04,22687.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2026-05,28872.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2026-06,34231.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2026-07,37572.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2026-08,43077.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2026-09,45789.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+78,地方再融资债券累计,月,财政部,亿元,2026-10,48943.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,地方再融资债券
+85,政府性基金预算支出累计同比,月,财政部,%,2024-09,-8.9,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2024-10,-3.8,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2024-11,-2.6,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2024-12,0.2,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2025-02,1.2,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2025-03,11.1,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2025-04,17.7,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2025-05,16.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2025-06,30.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2025-07,31.7,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2025-08,30.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2025-09,23.9,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2025-10,15.4,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2025-11,13.7,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2025-12,11.3,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2026-02,16.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2026-03,3.1,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2026-04,-2.7,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2026-05,-4.3,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2026-06,-16.4,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2026-07,-16.4,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2026-08,-17.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2026-09,-16.2,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+85,政府性基金预算支出累计同比,月,财政部,%,2026-10,-13.8,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,全国政府性基金预算支出同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2024-09,-24.6,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2024-10,-22.9,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2024-11,-22.4,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2024-12,-16.0,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2025-02,-15.7,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2025-03,-15.9,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2025-04,-11.4,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2025-05,-11.9,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2025-06,-6.5,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2025-07,-4.6,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2025-08,-4.7,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2025-09,-4.2,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2025-10,-7.4,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2025-11,-10.7,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2025-12,-14.7,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2026-02,-25.2,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2026-03,-24.4,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2026-04,-27.2,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2026-05,-28.7,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2026-06,-31.5,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2026-07,-30.8,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2026-08,-28.6,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2026-09,-27.9,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+87,国有土地使用权出让收入累计同比,月,财政部,%,2026-10,-25.8,experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv,国有土地使用权出让收入同比%
+104,M2同比,月,Choice,%,2024-09,6.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2024-10,7.5,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2024-11,7.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2024-12,7.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2025-01,7.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2025-02,7.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2025-03,7.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2025-04,8.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2025-05,7.9,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2025-06,8.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2025-07,8.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2025-08,8.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2025-09,8.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2025-10,8.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M2:同比
+104,M2同比,月,Choice,%,2025-11,8.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2025-12,8.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2026-01,9.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2026-02,9.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2026-03,8.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2026-04,8.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2026-05,8.6,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2026-06,8.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2026-07,7.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2026-08,7.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2026-09,7.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2026-10,7.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+104,M2同比,月,Choice,%,2026-11,7.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json,M2:同比
+106,M1同比,月,Choice,%,2024-09,-7.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2024-10,-6.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2024-11,-3.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2024-12,-1.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2025-01,0.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2025-02,0.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2025-03,1.6,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2025-04,1.5,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2025-05,2.3,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2025-06,4.6,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2025-07,5.6,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2025-08,6.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2025-09,7.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2025-10,6.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,M1:同比
+106,M1同比,月,Choice,%,2025-11,4.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2025-12,3.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2026-01,4.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2026-02,5.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2026-03,5.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2026-04,5.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2026-05,5.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2026-06,4.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2026-07,4.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2026-08,4.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2026-09,3.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2026-10,4.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+106,M1同比,月,Choice,%,2026-11,4.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json,M1:同比
+107,社会融资规模存量同比,月,Choice,%,2024-09,8.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2024-10,7.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2024-11,7.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2024-12,8.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-01,8.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-02,8.2,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-03,8.4,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-04,8.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-05,8.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-06,8.9,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-07,9.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-08,8.8,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-09,8.7,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-10,8.5,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-11,8.5,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2025-12,8.3,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2026-01,8.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2026-02,8.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2026-03,7.9,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2026-04,7.8,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2026-05,7.7,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2026-06,7.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2026-07,7.4,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2026-08,7.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2026-09,7.1,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2026-10,7.2,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+107,社会融资规模存量同比,月,Choice,%,2026-11,7.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json,社会融资规模存量:同比
+108,社会融资规模增量,月,人民银行,亿元,2024-09,37635.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2024-10,14120.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2024-11,23288.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2024-12,28537.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-01,70546.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-02,22331.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-03,58961.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-04,11599.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-05,22900.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-06,42251.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-07,11307.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-08,25660.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-09,35299.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-10,8178.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-11,24926.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2025-12,22132.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2026-01,72185.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2026-02,23837.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2026-03,52240.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2026-04,6238.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2026-05,20293.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2026-06,33671.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2026-07,14068.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2026-08,16581.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2026-09,35547.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2026-10,11487.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+108,社会融资规模增量,月,人民银行,亿元,2026-11,15998.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,社会融资规模增量
+115,社融 · 政府债券净融资,月,人民银行,亿元,2024-09,15357.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2024-10,10495.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2024-11,13089.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2024-12,17566.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-01,6933.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-02,16939.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-03,14866.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-04,9729.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-05,14585.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-06,13508.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-07,12482.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-08,13672.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-09,11893.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-10,4852.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-11,12077.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2025-12,6833.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2026-01,9764.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2026-02,14014.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2026-03,11658.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2026-04,9041.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2026-05,12236.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2026-06,7683.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2026-07,13176.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2026-08,10097.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2026-09,15362.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2026-10,11835.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+115,社融 · 政府债券净融资,月,人民银行,亿元,2026-11,12977.0,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,政府债券
+119,住户中长期贷款余额,月,人民银行,亿元,2024-09,609308.96,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2024-10,610416.7,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2024-11,613481.98,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2024-12,616471.63,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-01,620918.39,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-02,619767.96,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-03,624815.02,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-04,623583.59,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-05,624330.43,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-06,627686.1,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-07,626620.33,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-08,626818.63,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-09,629317.25,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-10,628549.15,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-11,628644.18,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2025-12,628750.28,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2026-01,632218.42,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2026-02,630404.2,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2026-03,633357.25,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2026-04,629948.95,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2026-05,629377.74,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2026-06,630962.1,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2026-07,629759.95,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2026-08,628937.71,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2026-09,629811.86,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2026-10,628249.13,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+119,住户中长期贷款余额,月,人民银行,亿元,2026-11,627091.85,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,住户中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2024-09,1088384.69,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2024-10,1090088.95,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2024-11,1092200.31,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2024-12,1092606.13,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-01,1127053.37,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-02,1132495.14,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-03,1148258.18,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-04,1150769.36,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-05,1154094.62,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-06,1164151.11,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-07,1161587.78,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-08,1166313.35,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-09,1175345.98,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-10,1175695.34,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-11,1177336.75,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2025-12,1180722.19,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2026-01,1212479.51,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2026-02,1221437.1,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2026-03,1234939.81,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2026-04,1230851.93,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2026-05,1230657.81,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2026-06,1236180.78,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2026-07,1233957.58,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2026-08,1237114.16,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2026-09,1246014.12,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2026-10,1247640.13,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+120,企事业单位中长期贷款余额,月,人民银行,亿元,2026-11,1252242.74,experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv,企事业单位中长期贷款余额
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2024-09,2300.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2024-10,1100.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2024-11,3000.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2024-12,3000.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-01,4935.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-02,-1150.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-03,5047.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-04,-1231.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-05,746.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-06,3353.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-07,-1100.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-08,200.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-09,2500.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-10,-700.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-11,100.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2025-12,100.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2026-01,3469.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2026-02,-1815.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2026-03,2953.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2026-04,-3408.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2026-05,-571.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2026-06,1584.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2026-07,-1202.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2026-08,-822.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2026-09,874.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2026-10,-1563.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+122,新增人民币贷款 · 居民户中长期,月,Wind,亿元,2026-11,-1157.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:居民户:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2024-09,9600.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2024-10,1700.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2024-11,2100.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2024-12,400.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-01,34600.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-02,5400.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-03,15800.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-04,2500.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-05,3300.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-06,10100.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-07,-2600.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-08,4700.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-09,9100.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-10,300.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-11,1700.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2025-12,3300.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2026-01,31800.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2026-02,8900.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2026-03,13500.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2026-04,-4100.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2026-05,-200.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2026-06,5600.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2026-07,-2300.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2026-08,3200.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2026-09,8900.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2026-10,1600.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+123,新增人民币贷款 · 企(事)业单位中长期,月,Wind,亿元,2026-11,4600.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:中长期:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2024-09,686.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2024-10,1694.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2024-11,1223.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2024-12,4500.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-01,-5149.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-02,1693.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-03,-1986.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-04,8341.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-05,746.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-06,-4109.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-07,8711.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-08,531.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-09,-4026.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-10,5006.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-11,3342.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2025-12,3500.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2026-01,-8739.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2026-02,-350.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2026-03,-1911.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2026-04,12429.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2026-05,5570.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2026-06,1144.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2026-07,3757.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2026-08,1000.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2026-09,-500.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2026-10,-3117.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+124,新增人民币贷款 · 企(事)业单位票据融资,月,Wind,亿元,2026-11,83.0,experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv,中国:金融机构:新增人民币贷款:企(事)业单位:票据融资:当月值
+125,1年LPR,月,Choice,%,2024-09,3.35,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2024-10,3.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2024-11,3.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2024-12,3.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-01,3.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-02,3.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-03,3.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-04,3.1,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-05,3.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-06,3.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-07,3.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-08,3.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-09,3.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-10,3.0,experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-11,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2025-12,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2026-01,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2026-02,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2026-03,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2026-04,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2026-05,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2026-06,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2026-07,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2026-08,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2026-09,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2026-10,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+125,1年LPR,月,Choice,%,2026-11,3.0,experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json,贷款市场报价利率(LPR):1年
+128,5年以上LPR,月,东方财富,%,2025-06,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2025-07,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2025-08,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2025-09,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2025-10,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2025-11,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2025-12,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2026-01,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2026-02,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2026-03,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2026-04,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2026-05,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2026-06,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2026-07,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2026-08,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2026-09,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2026-10,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR
+128,5年以上LPR,月,东方财富,%,2026-11,3.5,experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv,5年以上LPR

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国宏观分析试写 · 第 1 期</title>
+<style>
+:root{
+  color-scheme:light;
+  --page:#f9f9f9;--surface:#ffffff;--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;
+  --border:rgba(11,11,11,.10);--wash:rgba(37,125,224,.08);
+  --s1:#257de0;--s2:#f47230;--s3:#00b894;
+  --chip-solid:#2370cd;--chip-soft:#cce3fd;--chip-soft-ink:#0e3d7e;
+}
+@media (prefers-color-scheme:dark){
+  :root{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;
+    --border:rgba(255,255,255,.10);--wash:rgba(51,140,237,.12);
+    --s1:#338ced;--s2:#e76624;--s3:#00a888;--chip-solid:#338ced;--chip-soft:#0f4a96;--chip-soft-ink:#cce3fd;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:32px 24px 64px}
+header h1{font-size:28px;margin:0 0 6px;font-weight:650;letter-spacing:.01em}
+.meta{color:var(--ink2);font-size:13px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.meta b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:44px 0 6px;font-weight:650}
+h2 + .lead{color:var(--ink2);margin:0 0 16px;font-size:14px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 20px}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:900px){.g3,.g2,.g4{grid-template-columns:1fr}}
+.summary .card{border-top:3px solid var(--chip-solid)}
+.summary .n{font-size:12px;color:var(--ink2);font-weight:600;letter-spacing:.08em}
+.summary h3{font-size:17px;margin:4px 0 8px;line-height:1.4}
+.summary p{margin:0;color:var(--ink2);font-size:14px}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;line-height:1;padding:5px 9px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+.chip i{font-style:normal;font-size:11px}
+.st-solid{background:var(--chip-solid);color:#fff}
+.st-soft{background:var(--chip-soft);color:var(--chip-soft-ink)}
+.st-open{border:1px dashed var(--ink2);color:var(--ink2)}
+.st-none{border:1px solid var(--axis);color:var(--ink2)}
+.axisrow{display:grid;grid-template-columns:90px 1fr 1fr 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--grid)}
+.axisrow:first-child{border-top:0;padding-top:0}
+.axisrow .k{font-size:12px;color:var(--ink2);margin-bottom:2px}
+.axisrow .name{font-size:18px;font-weight:650}
+@media (max-width:900px){.axisrow{grid-template-columns:1fr}}
+.mod{display:flex;flex-direction:column;gap:8px}
+.mod .t{font-weight:600}
+.mod p{margin:0;font-size:13px;color:var(--ink2)}
+.legendkey{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12px;color:var(--ink2);margin:0 0 14px}
+.chart{position:relative}
+.chart h4{margin:0;font-size:14px;font-weight:600}
+.chart .unit{font-size:12px;color:var(--ink2)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--ink2);margin:6px 0 2px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend .sw{width:14px;height:3px;border-radius:2px;display:inline-block}
+.legend .sw.bar{height:10px;width:10px;border-radius:2px}
+.chart svg{display:block;width:100%;overflow:visible}
+.chart .note{font-size:12px;color:var(--ink2);margin:4px 0 0}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--border);box-shadow:0 4px 16px rgba(0,0,0,.12);border-radius:8px;padding:8px 10px;font-size:12px;min-width:150px;opacity:0;transition:opacity .08s;z-index:5}
+.tip .p{color:var(--ink2);margin-bottom:4px}
+.tip .r{display:flex;align-items:center;gap:6px;justify-content:space-between}
+.tip .r span:first-child{display:inline-flex;align-items:center;gap:6px}
+.tip .v{font-variant-numeric:tabular-nums;font-weight:600}
+details{margin-top:6px}
+summary{font-size:12px;color:var(--ink2);cursor:pointer}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{font-weight:600;color:var(--ink2);font-size:12px}
+#scen td:first-child{white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.datatable{font-size:12px;margin-top:6px;max-height:240px;overflow:auto;display:block}
+.split h3{margin:0 0 6px;font-size:16px}
+.split p{margin:0 0 10px;font-size:14px}
+.split .next{font-size:13px;color:var(--ink2);border-left:3px solid var(--chip-soft);padding-left:10px;margin:10px 0 14px}
+.split .charts{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.chan{display:grid;grid-template-columns:110px 130px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--grid);font-size:14px;align-items:start}
+.chan:first-child{border-top:0}
+@media (max-width:700px){.chan{grid-template-columns:1fr}}
+.conf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+.conf .c{display:flex;align-items:center;gap:8px;font-size:13px}
+.bars{display:inline-flex;gap:2px}.bars b{width:6px;height:14px;border-radius:2px;background:var(--grid)}.bars b.on{background:var(--chip-solid)}
+ul.lim{margin:0;padding-left:18px;color:var(--ink2);font-size:14px}
+footer{margin-top:40px;font-size:12px;color:var(--ink2)}
+a{color:var(--chip-solid)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>中国宏观分析试写 · 第 1 期</h1>
+  <div class="meta">
+    <span><b>信息截止</b> 2026-12-16</span>
+    <span><b>最晚可见</b> 月度 2026-11（财政、利润至 10 月）· 季度 2026Q3 · 日度 12-15</span>
+    <span><b>数据</b> 台账存档 <code>092b9d6</code>，未新取数</span>
+    <span><b>状态</b> DONE_WITH_LIMITS · 不含资产评级</span>
+  </div>
+</header>
+
+<h2>三句话结论</h2>
+<div class="grid g3 summary" id="summary"></div>
+
+<h2>两条轴</h2>
+<p class="lead">按方案第 6.1 节，本期最接近“增长减弱、价格上行”，候选解释为成本冲击；11 月起价格动能开始回落。</p>
+<div class="card" id="axes"></div>
+<div class="grid g2" style="margin-top:16px">
+  <div class="card chart" data-chart="g_prod"></div>
+  <div class="card chart" data-chart="g_pmi"></div>
+  <div class="card chart" data-chart="p_yoy"></div>
+  <div class="card chart" data-chart="p_mom"></div>
+</div>
+
+<h2>十一个模块</h2>
+<p class="lead">证据状态只用方案规定的写法，不按指标数量投票、不加权打分。</p>
+<div class="legendkey" id="statekey"></div>
+<div class="grid g4" id="modules"></div>
+
+<h2>四项必须保留的分歧</h2>
+<p class="lead">表面冲突不平均成“中性”，分别写出已确认的部分和最有区分力的下一条证据。</p>
+<div class="grid" id="splits"></div>
+
+<h2>外部环境与传导</h2>
+<p class="lead">外部金融、需求与成本分开评估；只有海外证据时记“外部风险情景”。</p>
+<div class="grid g2">
+  <div class="card chart" data-chart="x_brent"></div>
+  <div class="card chart" data-chart="x_nanhua"></div>
+  <div class="card chart" data-chart="x_us"></div>
+  <div class="card chart" data-chart="x_fx"></div>
+</div>
+<div class="card" id="channels" style="margin-top:16px"></div>
+
+<h2>情景与改判条件（6–12 个月）</h2>
+<div class="card" style="overflow-x:auto"><table id="scen"></table></div>
+
+<div class="grid g2" style="margin-top:16px">
+  <div class="card"><h3 style="margin:0 0 10px;font-size:16px">判断置信度</h3><div class="conf" id="conf"></div></div>
+  <div class="card"><h3 style="margin:0 0 10px;font-size:16px">数据局限</h3><ul class="lim" id="limits"></ul></div>
+</div>
+
+<h2>市场定价观察（不评级）</h2>
+<p class="lead">只记录起始定价，供以后检验宏观判断与资产表现时对照。截至 2026-12-15。</p>
+<div class="card" style="overflow-x:auto"><table id="pricing"></table></div>
+
+<footer>
+  完整报告与逐条证据见 <a href="中国宏观分析试写-202612-台账.md">中国宏观分析试写-202612-台账.md</a>。图表数据来自 <code>runs/20261219-ledger/</code> 下的面板 CSV，由 <code>build_html.py</code> 生成。
+  分工：Codex Astra 与 Gemini agy 分别抽取国内与市场面板并起草分项，互相交叉复核；Claude 负责综合判断与合稿。
+</footer>
+</div>
+
+<script>
+const DATA = {"charts": {"g_prod": {"title": "生产：工业与服务业同比", "unit": "%", "x": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "kind": "line", "note": "1–2 月合并发布，不单列。台账行 4、24。", "series": [{"name": "工业增加值同比", "src": "4", "values": [null, null, 7.7, 6.1, 5.8, 6.8, 5.7, 5.2, 6.5, 4.9, 4.8, 5.2, null, null, 5.7, 4.1, 4.5, 5.3, 4.5, 5.2, 5.5, 4.8, 4.6]}, {"name": "服务业生产指数同比", "src": "24", "values": [null, 5.6, 6.3, 6.0, 6.2, 6.0, 5.8, 5.6, 5.6, 4.6, 4.2, 5.0, null, null, 5.0, 4.3, 4.4, 4.7, 4.3, 4.1, 4.8, 4.6, 4.3]}], "fmt": 1}, "g_pmi": {"title": "调查：PMI 扩散指数", "unit": "点", "x": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "kind": "line", "ref": [50, "荣枯线 50"], "note": "扩散指数，低于 50 为收缩。台账行 27、39、40。", "series": [{"name": "制造业 PMI", "src": "27", "values": [49.1, 50.2, 50.5, 49.0, 49.5, 49.7, 49.3, 49.4, 49.8, 49.0, 49.2, 50.1, 49.3, 49.0, 50.4, 50.3, 50.0, 50.3, 49.2, 49.8, 50.1, 49.3, 49.4]}, {"name": "新订单", "src": "39", "values": [49.2, 51.1, 51.8, 49.2, 49.8, 50.2, 49.4, 49.5, 49.7, 48.8, 49.2, 50.8, 49.2, 48.6, 51.6, 50.6, 49.9, 51.2, 48.5, 50.6, 50.5, 49.4, 49.4]}, {"name": "服务业商务活动", "src": "40", "values": [50.3, 50.0, 50.3, 50.1, 50.2, 50.1, 50.0, 50.5, 50.1, 50.2, 49.5, 49.7, 49.5, 49.7, 50.2, 49.6, 50.3, 50.4, 49.3, 49.3, 50.2, 50.0, 49.7]}], "fmt": 1}, "p_yoy": {"title": "价格：同比", "unit": "%", "x": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "kind": "line", "ref": [0, "0"], "note": "核心 CPI 2026-01 起才有。台账行 36、34、47。", "series": [{"name": "PPI 同比", "src": "36", "values": [-2.3, -2.2, -2.5, -2.7, -3.3, -3.6, -3.6, -2.9, -2.3, -2.1, -2.2, -1.9, -1.4, -0.9, 0.5, 2.8, 3.9, 4.1, 3.5, 3.8, 5.0, 5.7, 5.3]}, {"name": "CPI 同比", "src": "34", "values": [0.5, -0.7, -0.1, -0.1, -0.1, 0.1, 0.0, -0.4, -0.3, 0.2, 0.7, 0.8, 0.2, 1.3, 1.0, 1.2, 1.2, 1.0, 0.5, 0.8, 0.9, 0.7, 0.6]}, {"name": "核心 CPI 同比", "src": "47", "values": [null, null, null, null, null, null, null, null, null, null, null, null, 0.8, 1.8, 1.1, 1.2, 1.1, 1.0, 0.9, 1.0, 1.0, 0.8, 0.8]}], "fmt": 1}, "p_mom": {"title": "价格动能：PPI 环比", "unit": "%", "x": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "kind": "bar", "note": "上月 = 100 指数减 100。台账行 46。", "series": [{"name": "PPI 环比", "src": "46", "values": [-0.2, -0.1, -0.4, -0.4, -0.4, -0.4, -0.2, 0.0, 0.0, 0.1, 0.1, 0.2, 0.4, 0.4, 1.0, 1.7, 0.5, -0.3, -0.7, 0.4, 1.2, 0.7, -0.3]}], "fmt": 1}, "c_credit": {"title": "社融结构：同比多增额", "unit": "亿元", "x": ["2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "kind": "bar", "fmt": 0, "note": "当月流量减上年同月。非政府债部分 = 社融增量 − 政府债净融资，仍含国企等融资。台账行 108、115。", "series": [{"name": "政府债净融资", "src": "社融 · 政府债券净融资同比多增额", "values": [2831.0, -2925.0, -3208.0, -688.0, -2349.0, -5825.0, 694.0, -3575.0, 3469.0, 6983.0, 900.0]}, {"name": "非政府债部分", "src": "非政府债部分同比多增额", "values": [-1192.0, 4431.0, -3513.0, -4673.0, -258.0, -2755.0, 2067.0, -5504.0, -3221.0, -3674.0, -9828.0]}]}, "c_spread": {"title": "信用定价：3 年 AAA 中短票利差", "unit": "bp", "x": ["2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"], "kind": "line", "xlabel": {"2026-12": "2026-12（至 12-15）"}, "fmt": 1, "note": "日度月均，同源中债曲线。台账行 152。", "series": [{"name": "AAA 中短票 − 国债 3Y", "src": "152", "values": [43.83, 50.33, 43.99, 44.05, 43.77, 39.62, 39.97, 35.41, 36.65, 40.59, 38.4, 32.08, 40.78, 46.45]}]}, "r_prop": {"title": "地产与土地：累计同比", "unit": "%", "x": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "kind": "line", "ref": [0, "0"], "note": "累计口径，跨年重新起算。财政数据至 2026-10。台账行 59、58、87。", "series": [{"name": "新建商品房销售面积", "src": "59", "values": [null, -5.1, -3.0, -2.8, -2.9, -3.5, -4.0, -4.7, -5.5, -6.8, -7.8, -8.7, null, -13.5, -10.4, -10.2, -10.8, -11.6, -11.8, -12.1, -13.2, -13.7, -14.6]}, {"name": "房地产开发投资", "src": "58", "values": [null, -9.8, -9.9, -10.3, -10.7, -11.2, -12.0, -12.9, -13.9, -14.7, -15.9, -17.2, null, -11.1, -11.2, -13.7, -16.2, -18.0, -19.2, -19.9, -20.6, -21.6, -22.1]}, {"name": "土地出让收入", "src": "87", "values": [null, -15.7, -15.9, -11.4, -11.9, -6.5, -4.6, -4.7, -4.2, -7.4, -10.7, -14.7, null, -25.2, -24.4, -27.2, -28.7, -31.5, -30.8, -28.6, -27.9, -25.8, null]}], "fmt": 1}, "r_fisc": {"title": "财政支出：累计同比", "unit": "%", "x": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "kind": "line", "ref": [0, "0"], "note": "两本预算有调入调出，不相加。台账行 71、85。", "series": [{"name": "一般公共预算支出", "src": "71", "values": [null, 3.4, 4.2, 4.6, 4.2, 3.4, 3.4, 3.1, 3.1, 2.0, 1.4, 1.0, null, 3.6, 2.6, 1.3, 0.8, 1.5, 1.3, 1.2, 1.0, 1.0, null]}, {"name": "政府性基金预算支出", "src": "85", "values": [null, 1.2, 11.1, 17.7, 16.0, 30.0, 31.7, 30.0, 23.9, 15.4, 13.7, 11.3, null, 16.0, 3.1, -2.7, -4.3, -16.4, -16.4, -17.0, -16.2, -13.8, null]}], "fmt": 1}, "e_prof": {"title": "利润与投资：累计同比", "unit": "%", "x": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "kind": "line", "ref": [0, "0"], "note": "不得相减推当月。设备购置与制造业投资范围不同。台账行 17、52、56。", "series": [{"name": "工业企业利润总额", "src": "17", "values": [null, -0.3, 0.8, 1.4, -1.1, -1.8, -1.7, 0.9, 3.2, 1.9, 0.1, 0.6, null, 15.2, 15.5, 18.2, 18.8, 18.7, 17.6, 15.7, 15.5, 16.0, null]}, {"name": "制造业投资", "src": "52", "values": [null, 9.0, 9.1, 8.8, 8.5, 7.5, 6.2, 5.1, 4.0, 2.7, 1.9, 0.6, null, 3.1, 4.1, 1.2, -0.4, -1.2, -1.7, -2.3, -2.1, -2.9, -3.7]}, {"name": "设备工器具购置", "src": "56", "values": [null, 18.0, 19.0, 18.2, 17.3, 17.3, 15.2, 14.4, 14.0, 13.0, 12.2, 11.8, null, 11.5, 13.9, 11.5, 9.3, 8.1, 9.0, 9.3, 9.7, 8.9, 8.5]}], "fmt": 1}, "x_trade": {"title": "外贸金额：人民币计价同比", "unit": "%", "x": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "kind": "line", "note": "金额口径，未拆量价。台账行 7、8。", "series": [{"name": "出口", "src": "7", "values": [7.2, -2.1, 13.2, 9.1, 6.1, 7.1, 7.9, 4.7, 8.3, -0.9, 5.7, 5.2, 7.9, 36.0, -0.7, 9.6, 13.7, 20.6, 17.7, 18.6, 29.6, 28.7, 23.4]}, {"name": "进口", "src": "8", "values": [-15.1, 2.6, -3.4, 0.8, -2.0, 2.5, 5.0, 1.8, 7.5, 1.4, 1.7, 4.4, 24.6, 11.8, 24.4, 20.6, 21.5, 29.1, 21.4, 21.8, 24.7, 34.7, 34.3]}], "fmt": 1}, "x_order": {"title": "中国接单：新出口订单", "unit": "点", "x": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "kind": "line", "ref": [50, "荣枯线 50"], "note": "台账行 29。", "series": [{"name": "新出口订单", "src": "29", "values": [46.4, 48.6, 49.0, 44.7, 47.5, 47.7, 47.1, 47.2, 47.8, 45.9, 47.6, 49.0, 47.8, 45.0, 49.1, 50.3, 48.6, 50.1, 49.6, 50.1, 50.0, 48.7, 48.9]}], "fmt": 1}, "x_brent": {"title": "输入成本：布伦特现货月均", "unit": "美元/桶", "x": ["2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"], "kind": "line", "xlabel": {"2026-12": "2026-12（至 12-08）"}, "note": "FRED 现货，12 月仅 6 个观测日。台账行 240。", "series": [{"name": "布伦特", "src": "布伦特原油美元价格_月均", "values": [63.8, 62.54, 66.6, 70.89, 103.13, 117.29, 107.14, 85.4, 83.76, 91.08, 114.16, 123.93, 95.66, 98.84]}]}, "x_nanhua": {"title": "国内工业品：南华工业品指数月均", "unit": "点", "x": ["2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"], "kind": "line", "xlabel": {"2026-12": "2026-12（至 12-15）"}, "fmt": 0, "note": "台账行 238。", "series": [{"name": "南华工业品", "src": "238", "values": [3514.0, 3494.0, 3648.0, 3656.0, 4142.0, 4098.0, 4141.0, 3922.0, 3764.0, 3873.0, 4146.0, 4086.0, 3860.0, 3807.0]}]}, "x_us": {"title": "美国利率：月均", "unit": "%", "x": ["2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"], "kind": "line", "xlabel": {"2026-12": "2026-12（至 12-14）"}, "note": "无 FOMC 目标区间记录，只看执行利率。台账行 225、227。", "series": [{"name": "有效联邦基金利率", "src": "225", "values": [3.88, 3.72, 3.64, 3.64, 3.64, 3.64, 3.63, 3.63, 3.63, 3.63, 3.75, 3.88, 3.88, 3.98]}, {"name": "美债 10Y", "src": "227", "values": [4.09, 4.14, 4.21, 4.13, 4.25, 4.32, 4.48, 4.47, 4.6, 4.68, 4.99, 5.13, 4.97, 4.98]}, {"name": "中债 10Y", "src": "147", "values": [1.82, 1.84, 1.85, 1.81, 1.81, 1.78, 1.75, 1.73, 1.74, 1.7, 1.68, 1.65, 1.6, 1.54]}]}, "x_fx": {"title": "汇率：美元兑人民币月均", "unit": "人民币/美元", "x": ["2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"], "kind": "line", "xlabel": {"2026-12": "2026-12（至 12-15）"}, "fmt": 3, "note": "数值下降 = 人民币升值。台账行 220。", "series": [{"name": "美元兑人民币在岸即期", "src": "220", "values": [7.108, 7.0424, 6.9675, 6.9085, 6.8958, 6.837, 6.7939, 6.7761, 6.7762, 6.7368, 6.709, 6.6797, 6.6667, 6.6721]}]}}, "text": {"summary": [["增长仍为正，但动能放缓、覆盖面偏窄", "工业增加值同比 5.5% → 4.6%（2026-09 → 11），服务业生产 4.8% → 4.3%。出口同比仍在两位数，消费、制造业投资、地产与基建没有接力。"], ["工业品同比涨幅仍高，近期价格动能转弱", "PPI 同比 5.3%，环比由 +1.2% 转为 −0.3%；核心 CPI 0.8%，产能利用率低于上年。更像成本推动而非需求拉动，归因待核。"], ["6–12 个月：低速增长、内需偏弱、工业品涨幅回落", "替代 A 为出口接单与财政带动局部修复，替代 B 为放缓扩散到就业和价格。下次看新出口订单与服务业 PMI、财政支出、非政府债部分社融。"]], "axes": [{"axis": "增长", "state": "局部确认", "level": "放缓", "now": "实际 GDP 同比 4.5%（2026Q3），制造业 PMI 49.4", "dirn": "工业、服务业生产同比连续放缓；制造业 PMI 升 0.1 点，服务业 PMI 降 0.3 点", "counter": "Q3 GDP 环比 0.9% → 1.2%；建筑业 PMI 回升 1.5 点；出口同比仍高"}, {"axis": "价格", "state": "局部确认", "level": "分化、动能回落", "now": "PPI 同比 5.3%，平减指数 1.44%（Q3），核心 CPI 0.8%", "dirn": "PPI 环比 +1.2% → +0.7% → −0.3%；核心 CPI 环比 −0.1%", "counter": "平减指数同比已转正；布伦特 12 月初回到 101 美元"}], "modules": [["经济增长", "局部确认", "仍增长但放缓，内需覆盖偏窄"], ["通胀与价格", "局部确认", "工业与消费分化，近期动能回落；成本归因待核"], ["居民", "局部确认", "就业趋稳、实际收入年内回升；支出偏弱，证据不足"], ["企业", "变化待核", "生产先于订单，库存阶段未定；利润与投资背离"], ["房地产与财政", "局部确认", "地产下行持续；财政融资先行、支出偏弱，对冲证据不足"], ["货币与信用", "局部确认", "资金平稳；信用偏弱且分化，信用利差走阔"], ["全球需求与贸易", "证据不足", "海外终端缺数据；中国接单收缩、出口同比高位放缓"], ["全球金融", "局部确认", "美国执行利率上移、美元走强；政策动作待补"], ["全球供给与成本", "变化待核", "油铜先涨后落，与 PPI 环比转负同步；供需归因证据不足"], ["内外传导", "传导待核", "进口成本、贸易待核；汇率利率、跨境资金为外部风险情景"], ["重大事件", "未登记", "本期未纳入事件资料"]], "splits": [{"title": "资金平稳，信用偏弱", "charts": ["c_credit", "c_spread"], "text": "DR001 贴近隔夜逆回购利率，国债与存单收益率下行；但非政府债部分社融 11 月同比少增 9828 亿元，3 年 AAA 中短票利差升到 52 bp。企业中长贷同比多增 2900 亿元，住户中长贷继续净减。", "next": "12 月非政府债部分社融；企业中长贷是否与投资同步改善"}, {"title": "地产偏弱，财政融资先行", "charts": ["r_prop", "r_fisc"], "text": "销售面积、开发投资降幅继续扩大，70 城二手住宅上涨城市只剩 4 个。政府债净融资连续 3 个月同比多增，但一般预算支出累计仅增 1.0%，基金支出 −13.8%，含电力基建 −6.0%。", "next": "11 月财政支出与项目实物量；区分新增与再融资"}, {"title": "生产先于订单，利润与投资背离", "charts": ["e_prof"], "text": "生产 PMI 50.5、新订单 49.4 持平，库存指数回升不代表实际库存增加。利润累计增长 16.0%，制造业投资累计 −3.7%，设备购置 +8.5% 但放缓。", "next": "实际销售与存货；利润行业分布与利润率；企业中长贷用途"}, {"title": "出口同比高，出口订单收缩", "charts": ["x_trade", "x_order"], "text": "人民币出口同比 23.4%，新出口订单连续两月低于 50，美国非农 11 月月增 −6 千人。缺购买方数据，不用出口自证外需；韩国出口 100.3% 的读数待核。", "next": "出口量价拆分；主要买方销售与进口"}], "channels": [["进口成本", "传导待核", "油价、铜价回落与 PPI 环比转负同步；国内地产基建偏弱也可能压低金属价格，缺进口单价与购进价格"], ["贸易", "传导待核", "中国订单 10 月先走弱，美国非农 11 月才转负，时间顺序不支持“海外先变”"], ["汇率与利率", "外部风险情景", "中美 10 年利差月均 −344 bp，但近 3 个月人民币对美元基本持平、CFETS 升 4.4%，国内利率继续下行"], ["跨境资金", "外部风险情景", "缺结售汇、涉外收付与国际收支分项，方向未知"]], "scen": [["主情景", "低速增长、内需偏弱、工业品涨幅回落", "新出口订单仍低于 50，社零与制造业投资不改善，PPI 环比续负", "新订单与服务业 PMI 同时回到 50 以上，社零、服务业生产加快"], ["替代 A", "出口接单与财政带动局部修复", "新出口订单回到 50 以上并有海外买方佐证；财政支出加快，建筑业回到 50 以上，含电力基建降幅收窄", "财政支出仍弱，或出口仅由价格支撑"], ["替代 B", "放缓扩散到就业和价格", "出口同比随订单走弱，失业率回升，PPI 与核心 CPI 环比同步走弱", "就业稳定，企业中长贷与投资同步回升"]], "pricing": [["10 年国债", "1.50%", "1 个月 −11 bp，12 个月 −35 bp", "与内需偏弱方向一致；历史分位待补"], ["10Y − 1Y 期限利差", "42 bp", "12 个月 −4 bp", "曲线变化不大"], ["3 年 AAA 中短票利差", "52 bp", "1 个月 +9 bp", "与资金平稳、信用弱的分歧一致"], ["美元兑人民币", "6.698", "3 个月 −0.2%，12 个月 −5.0%", "人民币对美元基本持平，对一篮子走强"], ["沪铜主连 / 南华工业品", "90000 元/吨 / 3701 点", "3 个月 −15.9% / −12.4%", "与 PPI 环比转负同步"]], "confidence": [["增长放缓", "中"], ["地产下行", "中"], ["信用分化", "中低"], ["价格归因", "低"], ["财政对冲", "低"], ["外需", "低"], ["外部金融传导", "低"]], "limits": ["面板为 2026-12-16 存档版本，未还原各发布日初值与修订链。", "缺进口单价与购进价格、实际存货、GDP 支出贡献、FOMC 目标区间、海外信用利差、跨境资金流量。", "韩国出口同比 2026-11 为 100.3%，待核；离岸人民币止于 2026-10-15；VIX 缺 2026-11；布伦特止于 2026-12-08。", "股票、黄金与全收益指数不在本期范围，不含资产评级、仓位与收益预测。"]}};
+const T = DATA.text;
+const COLORS = ['var(--s1)','var(--s2)','var(--s3)'];
+const STATE = {
+  '广泛印证':['st-solid','●'], '局部确认':['st-soft','◑'], '变化待核':['st-open','◌'], '传导待核':['st-open','◌'],
+  '证据不足':['st-none','○'], '外部风险情景':['st-none','○'], '未登记':['st-none','–']
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const chip = s => { const [c,i] = STATE[s] || ['st-none','○']; return `<span class="chip ${c}"><i>${i}</i>${esc(s)}</span>`; };
+
+document.getElementById('summary').innerHTML = T.summary.map((s,i) =>
+  `<div class="card"><div class="n">0${i+1}</div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('');
+document.getElementById('axes').innerHTML = T.axes.map(a => `<div class="axisrow">
+  <div><div class="name">${esc(a.axis)}</div><div style="margin-top:6px">${chip(a.state)}</div><div class="k" style="margin-top:6px">${esc(a.level)}</div></div>
+  <div><div class="k">当前水平</div>${esc(a.now)}</div><div><div class="k">近期方向</div>${esc(a.dirn)}</div><div><div class="k">最强反证</div>${esc(a.counter)}</div></div>`).join('');
+document.getElementById('statekey').innerHTML = ['局部确认','变化待核','证据不足','外部风险情景'].map(chip).join('') +
+  '<span style="align-self:center">本期没有模块达到“广泛印证”。</span>';
+document.getElementById('modules').innerHTML = T.modules.map(m =>
+  `<div class="card mod"><div class="t">${esc(m[0])}</div><div>${chip(m[1])}</div><p>${esc(m[2])}</p></div>`).join('');
+document.getElementById('splits').innerHTML = T.splits.map((s,i) => `<div class="card split">
+  <h3>${i+1}. ${esc(s.title)}</h3><p>${esc(s.text)}</p><div class="next">下一步看：${esc(s.next)}</div>
+  <div class="charts">${s.charts.map(c => `<div class="chart" data-chart="${c}"></div>`).join('')}</div></div>`).join('');
+document.getElementById('channels').innerHTML = '<h3 style="margin:0 0 6px;font-size:16px">四条跨境渠道</h3>' +
+  T.channels.map(c => `<div class="chan"><b>${esc(c[0])}</b><div>${chip(c[1])}</div><div style="color:var(--ink2)">${esc(c[2])}</div></div>`).join('');
+document.getElementById('scen').innerHTML = '<thead><tr><th>情景</th><th>内容</th><th>需要看到的证据</th><th>出现以下情况则撤回</th></tr></thead><tbody>' +
+  T.scen.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('') + '</tbody>';
+const LV = {'高':4,'中':3,'中低':2,'低':1};
+document.getElementById('conf').innerHTML = T.confidence.map(c =>
+  `<div class="c"><span class="bars">${[1,2,3,4].map(k => `<b class="${k<=LV[c[1]]?'on':''}"></b>`).join('')}</span>${esc(c[0])} <span style="color:var(--ink2)">${esc(c[1])}</span></div>`).join('');
+document.getElementById('limits').innerHTML = T.limits.map(l => `<li>${esc(l)}</li>`).join('');
+document.getElementById('pricing').innerHTML = '<thead><tr><th>对象</th><th class="num">最新</th><th>变化</th><th>与本期判断的关系（待检验）</th></tr></thead><tbody>' +
+  T.pricing.map(r => `<tr><td>${esc(r[0])}</td><td class="num">${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('') + '</tbody>';
+
+// ---------- charts ----------
+const NS = 'http://www.w3.org/2000/svg';
+function niceTicks(lo, hi, n=4){
+  if (lo === hi){ lo -= 1; hi += 1; }
+  const raw = (hi-lo)/n, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1,2,2.5,5,10].map(k=>k*mag).find(s => s >= raw);
+  const a = Math.floor(lo/step)*step, b = Math.ceil(hi/step)*step, out = [];
+  for (let v=a; v<=b+step/2; v+=step) out.push(+v.toFixed(10));
+  return out;
+}
+function fmt(v, d){ if (v==null) return '—'; return v.toLocaleString('zh-CN',{minimumFractionDigits:d,maximumFractionDigits:d}); }
+function tickFmt(v){ const a=Math.abs(v); return a>=10000 ? (v/10000).toLocaleString('zh-CN')+'万' : v.toLocaleString('zh-CN'); }
+
+function draw(el){
+  const id = el.dataset.chart, c = DATA.charts[id]; if (!c) return;
+  const d = c.fmt ?? (c.unit==='亿元'?0:2), xl = c.xlabel || {};
+  if (!el.dataset.built){
+    el.innerHTML = `<h4>${esc(c.title)} <span class="unit">· ${esc(c.unit)}</span></h4>` +
+      (c.series.length>1 ? `<div class="legend">${c.series.map((s,i)=>`<span><i class="sw ${c.kind==='bar'?'bar':''}" style="background:${COLORS[i]}"></i>${esc(s.name)}</span>`).join('')}</div>` : '<div class="legend"></div>') +
+      `<div class="plot"></div><p class="note">${esc(c.note||'')}</p>
+      <details><summary>查看数据表</summary><table class="datatable"><thead><tr><th>所属期</th>${c.series.map(s=>`<th class="num">${esc(s.name)}</th>`).join('')}</tr></thead><tbody>${
+        c.x.map((p,j)=>`<tr><td>${esc(xl[p]||p)}</td>${c.series.map(s=>`<td class="num">${fmt(s.values[j],d)}</td>`).join('')}</tr>`).join('')}</tbody></table></details>
+      <div class="tip"></div>`;
+    el.dataset.built = 1;
+  }
+  const plot = el.querySelector('.plot'), tip = el.querySelector('.tip');
+  const W = Math.max(260, plot.clientWidth), H = 210, m = {l:46, r:56, t:12, b:26};
+  const iw = W-m.l-m.r, ih = H-m.t-m.b, n = c.x.length;
+  const vals = c.series.flatMap(s=>s.values).filter(v=>v!=null);
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  if (c.ref){ lo = Math.min(lo, c.ref[0]); hi = Math.max(hi, c.ref[0]); }
+  if (c.kind==='bar'){ lo = Math.min(lo,0); hi = Math.max(hi,0); }
+  const pad = (hi-lo)*0.06; const ticks = niceTicks(lo - (c.kind==='bar'?0:pad), hi + pad);
+  const y0 = ticks[0], y1 = ticks[ticks.length-1];
+  const Y = v => m.t + ih - (v-y0)/(y1-y0)*ih;
+  const band = iw/n, X = j => m.l + band*(j+.5);
+  const svg = document.createElementNS(NS,'svg');
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.setAttribute('height',H);
+  svg.setAttribute('role','img'); svg.setAttribute('aria-label', c.title);
+  let h = '';
+  ticks.forEach(t => { h += `<line x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}" style="stroke:var(--grid)" stroke-width="1"/>
+    <text x="${m.l-8}" y="${Y(t)+4}" text-anchor="end" font-size="11" style="fill:var(--ink2);font-variant-numeric:tabular-nums">${tickFmt(t)}</text>`; });
+  const every = Math.ceil(n / Math.max(2, Math.floor(iw/62)));
+  c.x.forEach((p,j) => { if (j%every===0 || j===n-1 && (n-1)%every>every/2) h += `<text x="${X(j)}" y="${H-6}" text-anchor="middle" font-size="11" style="fill:var(--ink2)">${p.slice(2).replace('-','.')}</text>`; });
+  if (c.kind==='bar' || y0<0) h += `<line x1="${m.l}" x2="${W-m.r}" y1="${Y(Math.max(y0,Math.min(0,y1)))}" y2="${Y(Math.max(y0,Math.min(0,y1)))}" style="stroke:var(--axis)" stroke-width="1"/>`;
+  if (c.ref && c.ref[0]!==0) h += `<line x1="${m.l}" x2="${W-m.r}" y1="${Y(c.ref[0])}" y2="${Y(c.ref[0])}" style="stroke:var(--ink2)" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="${m.l+4}" y="${Y(c.ref[0])-5}" font-size="11" style="fill:var(--ink2);paint-order:stroke;stroke:var(--surface);stroke-width:3px">${esc(c.ref[1])}</text>`;
+  if (c.kind==='bar'){
+    const k = c.series.length, bw = Math.min(24, band*0.72/k), gap = 2, zero = Y(0);
+    c.series.forEach((s,i) => s.values.forEach((v,j) => { if (v==null) return;
+      const x = X(j) - (k*bw+(k-1)*gap)/2 + i*(bw+gap), yv = Y(v), top = Math.min(yv,zero), hh = Math.max(1,Math.abs(zero-yv)), r = Math.min(4,hh,bw/2);
+      const path = v>=0
+        ? `M${x},${zero}V${top+r}Q${x},${top} ${x+r},${top}H${x+bw-r}Q${x+bw},${top} ${x+bw},${top+r}V${zero}Z`
+        : `M${x},${zero}V${zero+hh-r}Q${x},${zero+hh} ${x+r},${zero+hh}H${x+bw-r}Q${x+bw},${zero+hh} ${x+bw},${zero+hh-r}V${zero}Z`;
+      h += `<path d="${path}" style="fill:${COLORS[i]}"/>`; }));
+  } else {
+    c.series.forEach((s,i) => {
+      let dstr = '', pen = false, last = -1;
+      s.values.forEach((v,j) => { if (v==null){ pen=false; return; } dstr += (pen?'L':'M') + X(j).toFixed(1) + ',' + Y(v).toFixed(1); pen = true; last = j; });
+      h += `<path d="${dstr}" fill="none" style="stroke:${COLORS[i]}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+      s.values.forEach((v,j) => { if (v==null) return; const prev=s.values[j-1], next=s.values[j+1];
+        if (prev==null && next==null) h += `<circle cx="${X(j)}" cy="${Y(v)}" r="3" style="fill:${COLORS[i]}"/>`; });
+      if (last>=0) h += `<circle cx="${X(last)}" cy="${Y(s.values[last])}" r="4" style="fill:${COLORS[i]};stroke:var(--surface)" stroke-width="2"/>`;
+    });
+    // end labels for the latest value, nudged only when far enough apart
+    const ends = c.series.map((s,i) => { const j = s.values.map((v,k)=>v==null?-1:k).reduce((a,b)=>Math.max(a,b),-1); return {i, j, v:s.values[j], y:Y(s.values[j])}; }).filter(e=>e.j>=0).sort((a,b)=>a.y-b.y);
+    for (let q=1;q<ends.length;q++) if (ends[q].y-ends[q-1].y < 13) ends[q].skip = true;
+    ends.forEach(e => { if (!e.skip) h += `<text x="${X(e.j)+8}" y="${e.y+4}" font-size="11" font-weight="600" style="fill:var(--ink);font-variant-numeric:tabular-nums">${fmt(e.v,d)}</text>`; });
+  }
+  h += `<line class="xh" x1="0" x2="0" y1="${m.t}" y2="${m.t+ih}" style="stroke:var(--axis);opacity:0" stroke-width="1"/><g class="hd"></g>
+    <rect x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent" class="hit"/>`;
+  svg.innerHTML = h; plot.innerHTML = ''; plot.appendChild(svg);
+  const hit = svg.querySelector('.hit'), xh = svg.querySelector('.xh'), hd = svg.querySelector('.hd');
+  function show(ev){
+    const r = svg.getBoundingClientRect(), sx = (ev.clientX - r.left) * W / r.width;
+    const j = Math.max(0, Math.min(n-1, Math.floor((sx - m.l)/band)));
+    if (c.kind==='bar'){ xh.style.opacity=0; hd.innerHTML = `<rect x="${m.l+band*j}" y="${m.t}" width="${band}" height="${ih}" style="fill:var(--wash)"/>`; }
+    else { xh.setAttribute('x1',X(j)); xh.setAttribute('x2',X(j)); xh.style.opacity=1;
+      hd.innerHTML = c.series.map((s,i)=> s.values[j]==null?'':`<circle cx="${X(j)}" cy="${Y(s.values[j])}" r="4.5" style="fill:${COLORS[i]};stroke:var(--surface)" stroke-width="2"/>`).join(''); }
+    tip.innerHTML = `<div class="p">${esc(xl[c.x[j]]||c.x[j])}</div>` + c.series.map((s,i)=>`<div class="r"><span><i class="sw" style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${COLORS[i]}"></i>${esc(s.name)}</span><span class="v">${s.values[j]==null?'无数据':fmt(s.values[j],d)+' '+esc(c.unit)}</span></div>`).join('');
+    const er = el.getBoundingClientRect(); let tx = ev.clientX - er.left + 14; const tw = tip.offsetWidth || 170;
+    if (tx + tw > er.width) tx = ev.clientX - er.left - tw - 14;
+    tip.style.left = Math.max(0,tx) + 'px'; tip.style.top = (plot.offsetTop + 8) + 'px'; tip.style.opacity = 1;
+  }
+  hit.addEventListener('mousemove', show);
+  hit.addEventListener('mouseleave', () => { tip.style.opacity = 0; xh.style.opacity = 0; hd.innerHTML = ''; });
+}
+const all = () => document.querySelectorAll('[data-chart]').forEach(draw);
+all(); let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(all, 120); });
+</script>
+</body>
+</html>
