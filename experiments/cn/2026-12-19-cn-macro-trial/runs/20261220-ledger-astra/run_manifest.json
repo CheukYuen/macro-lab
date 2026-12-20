@@ -1,0 +1,91 @@
+{
+ "run_id": "20261220-ledger-astra",
+ "experiment": "cn/2026-12-19-cn-macro-trial",
+ "data_source": "ledger-astra",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-16（台账存档版本，提交 092b9d6）",
+ "inputs": [
+  {
+   "path": "../20261219-ledger/panel_macro.csv",
+   "sha256": "d14f226c3c870d102e6e8b4e41265a944fb8df8a6465542bf7ea15506a441fcf"
+  },
+  {
+   "path": "../20261219-ledger/panel_market_latest.csv",
+   "sha256": "5a3582c545cf332d37ee9e463712e675b958f0f669fb49002e32317ffcebb45e"
+  },
+  {
+   "path": "../20261219-ledger/panel_market_monthly.csv",
+   "sha256": "2b9a984e71196de61022c588cf88d721a228b659316ab353467ae023b1e82f75"
+  }
+ ],
+ "source_manifest_sha256": "4f9bdccbea19ae013f068786f391929e79588dc48424c45bb39fe2b7084aa27d",
+ "source_commit": "2041724",
+ "framework": {
+  "path": "../../../../../docs/中国宏观指标体系与大类资产建模-v0.4-astra.md",
+  "sha256": "f245432e3df0e2e556057d5b5c1cb4258f46f7efa3f849baff02a82a0fd22824"
+ },
+ "requests": "零新增数据请求。仅计算原运行三张面板中的 56 条国内和 26 条市场及海外序列。原版报告用于文字比较。",
+ "steps": [
+  "先完成 v0.4-astra 框架，再用同截面撰写示范报告与版本比较。",
+  "核验原清单与全部登记产物，重算衍生量、条件损益和概率评分。",
+  "Pandoc 渲染离线页面，校验指标覆盖、关键结果、概率表和页面内部链接。"
+ ],
+ "rendering": "pandoc 3.12.1",
+ "limits": [
+  "面板为 2026-12-16 存档版本，未还原各发布日初值与修订链",
+  "缺进口单价与购进价格、实际存货、GDP 支出贡献、FOMC 目标区间、海外信用利差、跨境资金流量",
+  "韩国出口同比 2026-11 为 100.3%，待核原始口径；离岸人民币止于 2026-10-15；VIX 缺 2026-11；布伦特止于 2026-12-08；美国 CPI 缺 2025-10",
+  "未抽取中国 2 年国债（台账 153）、股票估值、黄金与全收益指数",
+  "回顾性复写，非当时实时发布或样本外回测。主观概率与调查分类待验证。无共识快照与可识别的隐含概率。",
+  "利率与利差为曲线截面，现金、平价券、久期、信用损失及估值条件属于假设。缺可比资产全收益与风险预算，未给正式组合权重。"
+ ],
+ "failures": "首次运行在清单生成前校验其链接，现改为生成后复核。原输入校验与计算通过，无新增取数，缺失保持不变。",
+ "raw": [],
+ "outputs": [
+  {
+   "path": "analysis.py",
+   "sha256": "9455d2c5e879897ae5541d5b2d02c4ae9724c2d1e5f3c2d5e67707e748951831",
+   "bytes": 10923
+  },
+  {
+   "path": "build_html.py",
+   "sha256": "c2652142e89f0d1d0e0f96f5fb410c1f53d5dbddb545ef59a03dbab96c6e94be",
+   "bytes": 3978
+  },
+  {
+   "path": "reader.html",
+   "sha256": "cbd2da0d144fdac7bdc7ae0c51d507db664dda34013a8ed03cb59bd32a0166f4",
+   "bytes": 7849
+  },
+  {
+   "path": "run.py",
+   "sha256": "648967e57a077f4feddafc4a12c047909e76cc2d8ea892bd158a0500ebc36046",
+   "bytes": 5553
+  },
+  {
+   "path": "evidence.csv",
+   "sha256": "eaeaa141038b6f54596d9247ebbd95ea904db61ec30abc2088d5c17d192812d2",
+   "bytes": 15529
+  },
+  {
+   "path": "scenarios.csv",
+   "sha256": "7d286a709b2610585eb580ad27f6b13d858004488efcd32ed4439a6005ca3a47",
+   "bytes": 297
+  },
+  {
+   "path": "../../reports/中国宏观分析试写-202612-v0.4-astra-台账.md",
+   "sha256": "4c7daf9708090a38aaea2223237cf7792525683538b5c16a2f21a6b679bb6ea8",
+   "bytes": 24478
+  },
+  {
+   "path": "../../reports/中国宏观分析试写-202612-v0.4-astra-台账.html",
+   "sha256": "4ad9ae53f0bd7b9e9b721d8d7468209f215e5a015455cba2ebfb9152f7ec8f4d",
+   "bytes": 47565
+  },
+  {
+   "path": "../../reports/第1期版本对比-v0.3与v0.4-astra-台账.md",
+   "sha256": "4337e6e1bc9b48695dfc65faf288b9ecd40dd719d400e02711fbda68c10e1ffd",
+   "bytes": 7132
+  }
+ ]
+}

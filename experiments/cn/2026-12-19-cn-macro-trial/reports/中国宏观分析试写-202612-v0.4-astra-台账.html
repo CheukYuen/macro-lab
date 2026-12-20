@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>发债提速，谁先拿到钱？｜中国宏观分析第 1 期</title>
+<style>
+:root{--paper:#fcfbf7;--ink:#152c32;--fade:#546568;--accent:#006859;--rule:#ccd7d2;--soft:#eef3ef;--bar:#187761;--other:#c9d8d7;--rust:#9a4325;--chip:#ffe7ba;--serif:"Songti SC","SimSun",serif}
+*{box-sizing:border-box}html{scroll-padding-top:72px}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.84 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--accent);text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:var(--rust)}
+.wrap{max-width:1100px;padding:0 32px;margin:auto}header{border-top:5px solid var(--accent);padding:30px 0 27px}.tag,small,.caption{color:var(--fade);font-size:14px}
+.tag{font-weight:600;letter-spacing:.08em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3{line-height:1.36;text-wrap:balance}h1{font:700 clamp(32px,4.6vw,58px)/1.3 var(--serif);margin:24px 0 10px}
+header p{font-size:19px;max-width:840px;margin:8px 0}.meta{color:var(--fade);font-size:14px;margin:20px 0 0}
+nav{position:sticky;top:0;background:var(--paper);border-block:1px solid var(--rule);z-index:2}
+nav .wrap{display:flex;gap:24px;overflow:auto;white-space:nowrap;align-items:center;scrollbar-width:thin}
+nav a{padding:12px 0;font-size:15px;font-weight:600;text-decoration:none}nav a:last-child{margin-left:auto;color:var(--rust)}
+main{max-width:980px;margin:auto;padding:0 30px 70px}h2{padding-top:33px;margin:45px 0 18px;border-top:1px solid var(--rule);font-size:28px;letter-spacing:-.02em}
+main>h2:first-child{margin-top:0;border:none}h3{font-size:21px;margin-top:32px;color:var(--accent)}
+p{margin:16px 0}strong{color:var(--accent)}code{white-space:normal;overflow-wrap:anywhere;font-size:.88em;background:var(--soft);padding:2px 4px}
+.table{overflow:auto;margin:22px 0;border-top:2px solid var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.65}
+th,td{border-bottom:1px solid var(--rule);padding:12px;vertical-align:top;text-align:left;min-width:92px}
+th{background:var(--soft);font-weight:650}td:first-child{font-weight:550}td[style*="right"]{white-space:nowrap}tbody tr:hover{background:var(--soft)}
+figure,.panel{padding:22px 24px;background:var(--soft);border-radius:6px;margin:24px 0}
+figure{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;align-items:center;font-size:15px}figcaption,figure small{grid-column:1/-1}
+figcaption{font-size:17px;font-weight:650}figure b{font-weight:500}.bar{background:var(--other);display:flex;border-radius:2px;overflow:hidden}.bar span{background:var(--bar);color:#fff;text-align:right;padding:2px 9px;font-weight:600}
+.panel{border-left:3px solid var(--accent)}.head,.labels{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+button{border:1px solid var(--rule);border-radius:50px;padding:6px 14px;color:var(--accent);background:var(--paper);font:inherit;font-size:14px;cursor:pointer}
+button:hover{border-color:var(--accent)}label{display:block;margin-top:14px;font-size:15px}
+input{width:100%;margin:9px 0;accent-color:var(--accent);cursor:pointer}output{font-variant-numeric:tabular-nums;font-weight:600}
+.answer{font-size:24px;line-height:1.4;margin:10px 0 6px;display:block;color:var(--accent)}.neg{color:var(--rust)}
+.panel small{display:block;line-height:1.65}.panel p{margin:10px 0 0;font-size:15px}
+#compare{font:700 32px/1.36 var(--serif);border-top:4px solid var(--accent)}
+footer{border-top:1px solid var(--rule);color:var(--fade);font-size:14px;padding:18px 0 32px}
+@media(prefers-color-scheme:dark){:root{--paper:#101d21;--ink:#e0eae9;--fade:#a2b8b6;--accent:#83d5bd;--soft:#1b3035;--rule:#365256;--other:#445d63;--bar:#187761;--rust:#ffb481}}
+@media(max-width:700px){html{scroll-padding-top:62px}.wrap,main{padding-inline:17px}body{font-size:16px;line-height:1.78}header{padding:18px 0}header p{font-size:17px}.tag{font-size:12px;gap:6px}h1{margin-top:14px}h2{font-size:23px;margin-top:30px;padding-top:23px}h3{font-size:19px}nav .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0 6px;padding:4px 10px;text-align:center}nav a{font-size:13px;padding:4px 0}nav a:last-child{margin:0}html{scroll-padding-top:82px}th,td{padding:10px 8px;min-width:82px}figure,.panel{padding:16px 14px}figure{gap:10px;font-size:14px}table{font-size:14px}.wide table{min-width:580px}.wide:before{content:"左右滑动查看表格";display:block;font-size:12px;padding:4px;color:var(--fade)}.answer{font-size:20px}#compare{font-size:27px}}
+@media print{:root{--paper:white;--ink:black;--soft:#f4f6f6;--fade:#444;--accent:#124a40;--rule:#aaa}body{font-size:10.5pt}nav,.panel,footer{display:none}table{font-size:9pt}td,th{padding:5pt}.table{overflow:visible}h2,h3{break-after:avoid}tr,figure{break-inside:avoid}h1{font-size:25pt}main,.wrap{max-width:none;padding:0}figure{print-color-adjust:exact}}
+</style>
+<header id="start"><div class="wrap"><div class="tag"><span>MACRO-LAB　/　中国宏观分析　01</span><span>信息截止　2026.12.16</span></div>
+<h1>发债提速，谁先拿到钱？</h1>
+<p>新增专项债在追赶发行进度。项目开工、供应商回款和居民增支，可能走在三个不同的时间点上。</p>
+<div class="meta">v0.4-astra　·　同一批 82 条序列　·　人民币视角<span class="jump">　<a href="#rates">试算利率风险</a>　·　<a href="#compare">对照原版</a></span></div>
+</div></header>
+<nav aria-label="页内目录"><div class="wrap"><a href="#s1">本期选择</a><a href="#s2">财政资金</a><a href="#s3">企业与居民</a><a href="#s4">价格与债券</a><a href="#s5">四种情景</a><a href="#s6">资产比较</a><a href="#s7">复核日期</a><a href="#compare">版本对比 ↓</a></div></nav>
+<main>
+<h2 id="s1">01　本期选择</h2>
+<p><strong>我更看好项目端先有起色，居民消费和企业普遍扩产要慢一步。</strong> 未来一年，最容易犯的错误是看见政府发债和企业中长期贷款好转，就同时买入地产链、可选消费和工业品，指望它们一起受益。这三笔风险都押在同一件尚未证实的事上——新增资金能迅速变成普遍的订单、工资和购买力。</p>
+<p><strong>最值得跟踪的是新增专项债到项目支付的时间差。</strong> 9–10 月新增专项债比上年同期多发 2,478 亿元，地方再融资债反而少发 561 亿元。最近的融资变化比全年累计数显示的更有利于项目启动。但截至 11 月，地产开发、基建和制造业投资仍弱，住户中长期贷款过去三个月合计净减少 1,846 亿元。现在可以上调对局部开工的关注，证据还不足以支持全面内需交易。</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>现在要决定什么</th>
+<th>我的选择</th>
+<th>最先改变选择的条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固收新增资金要不要从 1 年拉到 10 年？</td>
+<td>若一年后要用钱，优先选 1 年期。若目的是对冲需求进一步下行，保留长债作为有成本的选择。两种任务分开</td>
+<td>按当前曲线做平价券试算，一年后剩余 9 年的收益率低于约 1.5514%，长债才跑赢。若财政落实、需求和价格共振，重估长债风险</td>
+</tr>
+<tr>
+<td>是否为 52.28 bp 的 AAA 利差多承担信用风险？</td>
+<td>半年期内不急于用信用债替换匹配久期国债。先辨别供给冲击和偿付压力</td>
+<td>简化假设下再走阔 10.46 bp 就耗尽半年补偿。若回款改善、再融资通畅且利差仍厚，重新比较</td>
+</tr>
+<tr>
+<td>A 股先查哪类盈利？</td>
+<td>优先查订单能兑现为经营现金流的设备与供应商，暂不沿着融资数据扩大到全体消费、建材或小盘股</td>
+<td>项目实付、供应商回款和工资先后改善，加上每股盈利能覆盖估值要求，才上调相应板块</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>把握程度。</strong> 对当前需求覆盖面窄有中等把握。对项目先行、居民滞后的顺序把握较低。最强反证是本轮专项债在追赶进度，企业借款期限也在改善，施工与消费可能比预想更快恢复。若两者同步改善，当前谨慎立场会错过一段上涨。</p>
+<p>本期是同一数据截面的重写，没有新增一期信息。上表是有条件的相对选择，未形成全组合超低配评级。没有股票起始估值、可持有现金及分期限财富指数，无法计算真实持仓的预期超额收益。债券试算以 12 月 15 日截面为锚，不是假设读者能在报告完成前成交。</p>
+<h2 id="s2">02　政府融资正在填补多大的缺口？</h2>
+<h3 id="社融总量掩盖了融资主体的改变">社融总量掩盖了融资主体的改变</h3>
+<p>同取 9–11 月，减小单月发行节奏的影响。以下是当期新增额合计，单位亿元，取自台账行 108、115。</p>
+<div class="table wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>社融构成</th>
+<th style="text-align: right;">2025 年</th>
+<th style="text-align: right;">2026 年</th>
+<th style="text-align: right;">同比多增</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>政府债净融资</td>
+<td style="text-align: right;">28,822</td>
+<td style="text-align: right;">40,174</td>
+<td style="text-align: right;"><strong>+11,352</strong></td>
+</tr>
+<tr>
+<td>扣除政府债后的社融</td>
+<td style="text-align: right;">39,581</td>
+<td style="text-align: right;">22,858</td>
+<td style="text-align: right;"><strong>−16,723</strong></td>
+</tr>
+<tr>
+<td>社融合计</td>
+<td style="text-align: right;">68,403</td>
+<td style="text-align: right;">63,032</td>
+<td style="text-align: right;"><strong>−5,371</strong></td>
+</tr>
+<tr>
+<td>政府债占增量</td>
+<td style="text-align: right;">42.14%</td>
+<td style="text-align: right;">63.74%</td>
+<td style="text-align: right;">+21.60 个百分点</td>
+</tr>
+</tbody>
+</table></div>
+<figure><figcaption>政府债占同期新增社融的比重</figcaption><b>2025 年</b><div class="bar"><span style="width:42.136%">42.14%</span></div><b>2026 年</b><div class="bar"><span style="width:63.736%">63.74%</span></div><small>均取 9–11 月合计。深色为政府债，浅色为其余社融，后者仍含国企融资。</small></figure>
+<p>政府债的同比多增在算术上抵消了其余社融少增的约 68%。从总量看只少了 5,371 亿元，但支撑融资的主体已明显改变。其余社融仍为正，仍含国企等融资，不能说私人部门净偿还了 16,723 亿元，更不能据此认定政府把其他借款人挤出了市场。</p>
+<p><strong>这是近期转向，全年证据更弱。</strong> 1–8 月政府债同比少增 15,045 亿元，9–11 月的追赶仍未填平前期缺口，1–11 月合计少增 3,693 亿元。把近三个月的速度外推全年会高估力度。</p>
+<h3 id="对看空内需最有力的反证藏在地方债的月度变化里">对看空内需最有力的反证，藏在地方债的月度变化里</h3>
+<div class="table wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>地方债发行额同比变化，亿元</th>
+<th style="text-align: right;">1–10 月</th>
+<th style="text-align: right;">其中 9–10 月</th>
+<th style="text-align: right;">最近两个月实际发行额，2025 → 2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新增专项债</td>
+<td style="text-align: right;">−895</td>
+<td style="text-align: right;"><strong>+2,478</strong></td>
+<td style="text-align: right;">7,140 → 9,618</td>
+</tr>
+<tr>
+<td>再融资债</td>
+<td style="text-align: right;">+4,552</td>
+<td style="text-align: right;"><strong>−561</strong></td>
+<td style="text-align: right;">6,427 → 5,866</td>
+</tr>
+</tbody>
+</table></div>
+<p>用 10 月累计金额减 8 月累计金额得到两个月的发行额，再与上年同期对比（73、78）。地方债是发行毛额，上表社融是包含其他政府债的净融资，时间也差一个月。两张表不能相加或用来分摊那 11,352 亿元。</p>
+<p>如果只看年初以来的数据，容易把近期融资全解读成续债。分段后，更合理的竞争解释是新增专项债在赶进度，<strong>项目资金可能已在路上</strong>。这也是我没有把内需继续恶化当作唯一方向的原因。新增专项债仍可能有多种用途，尚不清楚其中多少付给了施工单位。</p>
+<h3 id="哪一种政策路径更符合现有证据">哪一种政策路径更符合现有证据？</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>解释</th>
+<th>按这个解释，下一步先发生什么</th>
+<th>我的取舍</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新增项目延后落地</td>
+<td>基金支出改善、开工与采购增加，建筑调查和投资先动</td>
+<td>略偏向这一路径。政府性基金支出累计同比从 8 月 −17.0% 改善至 10 月 −13.8%，11 月建筑业商务活动从 48.0 回升至 49.5，仍在收缩区间</td>
+</tr>
+<tr>
+<td>先修复存量现金流</td>
+<td>供应商账期缩短、经营现金流改善、短债压力下降，新增订单反应小</td>
+<td>仍有可能。土地收入前 10 月同比 −25.8%，地方有现金约束。没有清欠到账和应收账期，不能判断规模或宣布已发生</td>
+</tr>
+<tr>
+<td>扩张广泛传给居民</td>
+<td>住户融资、就业收入、服务和非补贴消费同步好转</td>
+<td>目前排在最后。一般预算支出前 10 月仅增 1.0%，前 11 月含电力基建投资 −6.0%，地产开发投资 −22.1%</td>
+</tr>
+</tbody>
+</table></div>
+<p>证据来自 38、57、58、71、85、87。支出累计降幅收窄并不直接给出当月支出增速。只要投资继续下滑，建筑调查一次反弹就可能只是项目节奏变化。若支出改善后首先看到应收账款回收加快、开工却未动，应把重点从材料需求转向偿债和信用风险。</p>
+<p><strong>政策预测。</strong> 未来一至两个季度，我预计项目活动会比居民广泛增支更早出现改善迹象。依据是地方融资时点与住宅抵押品压力的差异。若后续实际支出迟迟不动，首先下调执行速度假设。若居民支出率先恢复，转查居民转移支付、收入和消费补贴。没有依据推断管理者的个人激励或政府接受长期分化。</p>
+<h2 id="s3">03　为什么企业借得更久，我仍不押普遍扩产？</h2>
+<p><strong>过去三个月，新增企事业中长期贷款同比多了 4,000 亿元，票据融资却少了 7,856 亿元。</strong> 两项合起来仍少 3,856 亿元。贷款结构可能变得更长期，也可能存在票据到期、融资替换或不同借款人的变化。缺短贷、借款人和用途，不能把两项相加当作全部企业信用。把窗口拉长到 6–11 月，中长期贷款同比仍少 1,700 亿元（123、124）。</p>
+<p>企业是否开始主动扩产，还要过三道检验。</p>
+<div class="table wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>检验</th>
+<th>看起来支持复苏的事实</th>
+<th>让我保留意见的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新订单能否接上生产</td>
+<td>11 月生产 PMI 从 49.8 回到 50.5，人民币出口同比 +23.4%</td>
+<td>新订单仍为 49.4，新出口订单 48.9。订单减产成品库存从 1.9 降至 0.5 点，全部来自库存指数回升，无法判定实物积压（7、29、37、39、41、45）</td>
+</tr>
+<tr>
+<td>利润能否形成有回报的投资</td>
+<td>前 10 月规上工业利润 +16.0%，前 11 月设备购置 +8.5%</td>
+<td>前 11 月制造业投资 −3.7%，三季度制造业利用率 73.3%，上年同期 74.8%。更新设备与扩产有别，缺盈利分布、回款和自由现金流（17、42、52、56）</td>
+</tr>
+<tr>
+<td>改善有没有传到居民</td>
+<td>三季度 GDP 环比 1.2%，高于二季度 0.9%。前三季度城镇实际收入累计增速从上半年的 3.4% 升到 3.6%</td>
+<td>9–11 月住户中长贷由上年净增 1,900 亿元转为净减 1,846 亿元。11 月二手房价格环比上涨仅 4/70 城，社零同比 +0.5%，服务业商务活动 49.7（5、10、12、40、62、122）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>为什么不能把出口增长当成普遍盈利改善？</strong> 对齐 9–11 月，人民币出口同比的月度均值从上年同期 4.37% 升到 27.23%，同期工业增加值同比均值从 5.40% 降至 4.97%，服务业生产从 4.80% 降至 4.57%，社零从 2.40% 降至 0.67%（7、4、24、5）。这是不同口径的并列观察，出口是名义金额，产出指标和社零也各有范围，不能相减推算外需贡献。三季度实际 GDP 同比仍增 4.5%（2）。我判断总量仍有支撑，国内收入与需求的扩散偏弱。出口价格、交付老订单和少数行业放量都能产生这种组合，缺出口量价和买方销售，分不出谁主导。</p>
+<p><strong>一个容易低估的反例。</strong> 2026 年 3 月和 6 月，制造业新订单和服务业商务活动都在 50 以上，但 4、5 月社零同比只有 +0.2%、−0.6%，7、8 月也只有 +0.6%、+0.4%。即使调查双双转强，仍需用真实支出核验。这里仅列两个例子，不能估计稳定领先期。</p>
+<p><strong>我对盈利的具体判断。</strong> 如果采购回升先于终端消费，最先值得看的是能收到预付款、交付后能回款的供应商。假设设备商扩大销售却替客户垫资，新增利润可能被应收和库存占用，融资压力反而加大。相反，如果清欠先行，即使利润增速平平，信用风险也可能先下降。这两种路径会让同一企业的股票和债券出现不同机会。面板没有行业回款、政府订单依赖和高科技投资细分，不能把设备购置增长归给 AI，也不能把居民弱消费直接归因于欠款。</p>
+<h2 id="s4">04　工业品涨幅回落，长债就值得追吗？</h2>
+<h3 id="先把基数效应算清楚">先把基数效应算清楚</h3>
+<p>11 月 PPI 同比 +5.3%，环比 −0.3%。核心 CPI 同比 +0.8%，环比 −0.1%（36、46、47、48）。我预计 <strong>2027 年 3 月 PPI 同比低于 5.3%</strong>，把握中等。即使预测正确，债市也未必有新的利好。</p>
+<p>原因在于，2025 年 12 月至 2026 年 3 月，PPI 环比依次为 +0.2%、+0.4%、+0.4%、+1.0%，连乘上涨约 2.01%。新四个月要复制这个幅度，明年 3 月的同比才能守住 5.3%。按同一口径推演，有以下结果。</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>2026 年 12 月至 2027 年 3 月累计价格变化假设</th>
+<th style="text-align: right;">对应 2027 年 3 月 PPI 同比约值</th>
+<th>如何解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0%</td>
+<td style="text-align: right;">3.22%</td>
+<td>价格水平横盘，同比也会明显降温</td>
+</tr>
+<tr>
+<td>+1%</td>
+<td style="text-align: right;">4.25%</td>
+<td>价格继续涨，同比仍回落</td>
+</tr>
+<tr>
+<td>+3%</td>
+<td style="text-align: right;">6.32%</td>
+<td>涨幅重新扩大，需要区分成本和需求</td>
+</tr>
+</tbody>
+</table></div>
+<p>计算为 <code>1.053 × (1 + 新四个月累计变化) / 1.020132 − 1</code>。用过去 12 个已公布环比还原 11 月同比约 5.30%，仅作同口径近似，换基、权重与四舍五入可能产生误差。</p>
+<p><strong>最强反证</strong>是刚过去的 8–11 月环比累计恰好也涨了约 2.01%，再次达到并不困难。我的倾向来自新订单偏弱、沪铜与南华工业品近三个月分别约跌 15.9%、12.4%（236、238，至 12 月 15 日）。布伦特 10 月均价 123.93 美元，11 月降至 95.66 美元，但 12 月 8 日已回到 101.36 美元（240）。若油价再涨而内需仍弱，下游毛利可能受压。若订单、利用率和核心价格同步上行，则是更需要担心的需求再通胀。进口量价和购进价格缺失，成本传导尚待验证。</p>
+<h3 id="长债相对短债只有约-5-个基点的逆向空间">长债相对短债，只有约 5 个基点的逆向空间</h3>
+<p>12 月 15 日，1 年国债收益率 1.0804%，10 年 1.5010%，相差 42.06 bp。10 年收益率近三个月已下降 18.55 bp（142、147、151）。市场已出现明显的利率下行，无法从这条曲线直接读出市场预期降息多少次。</p>
+<p>把问题改成一笔可算的选择。假设两只国债都按面值 100 买入，每年付息一次，票息分别等于上述收益率。持有一年，短债收回本息，长债收到首笔票息后按剩余 9 年现金流卖出。暂忽略税费与买卖价差。</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>一年后剩余 9 年收益率，相对今日 10 年</th>
+<th style="text-align: right;">长债比短债多赚或少赚</th>
+<th>直观含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>−10 bp</td>
+<td style="text-align: right;">+126.07 bp</td>
+<td>若需求继续下行，久期对冲有价值</td>
+</tr>
+<tr>
+<td>不变</td>
+<td style="text-align: right;">+42.06 bp</td>
+<td>只获得初始票息优势</td>
+</tr>
+<tr>
+<td>+5 bp</td>
+<td style="text-align: right;">+0.36 bp</td>
+<td>两者近乎持平</td>
+</tr>
+<tr>
+<td>+10 bp</td>
+<td style="text-align: right;">−41.14 bp</td>
+<td>小幅反弹即可反转排序</td>
+</tr>
+<tr>
+<td>+20 bp</td>
+<td style="text-align: right;">−123.54 bp</td>
+<td>项目落地、供给压力或通胀反弹都是风险</td>
+</tr>
+</tbody>
+</table></div>
+<section class="panel" id="rates" aria-label="持有一年，长债能否跑赢？">
+<div class="head"><strong>持有一年，长债能否跑赢？</strong><button type="button">恢复初值</button></div>
+<label for="yieldMove"><span class="labels">退出 9 年收益率相对期初 10 年<output id="moveLabel" for="yieldMove"></output></span>
+<input id="yieldMove" type="range" min="-30" max="30" step="0.5" value="5"></label><label for="cost"><span class="labels">长债增量成本<output id="costLabel" for="cost"></output></span>
+<input id="cost" type="range" min="0" max="20" step="1" value="0"></label><output class="answer" id="yieldAnswer" aria-live="polite"></output><small>退出收益率为 <b id="exit"></b>。年付息平价券，初始收益率取 12 月 15 日。正值表示长债领先。</small></section>
+<p>用退出收益率 y 折现九笔 1.501 元票息和本金 100 元。令卖价加首年票息等于 101.0804 元，解得 y 约 <strong>1.5514%</strong>，即高出 5.04 bp。若长债多付 5 bp 成本，空间缩至 4.44 bp。这里比较的期限随债券自然缩短，不能把它直接当作一年后 10 年常期限利率的目标。</p>
+<p><strong>决策含义。</strong> 若只相信 PPI 同比会降，选择一年到期的资产更符合一年后需要确定现金流的目标。若相信的是订单与服务一起转弱，且实际退出收益率将明显低于上述门槛，长债就更适合表达这个判断。主要机会成本是衰退性下行时错失资本利得。仅凭门槛窄不能断言长债预期回报更低。</p>
+<p><strong>长债胜算要多大？</strong> 只为检验选择，假设退出利率只有两种变化。若下行 10 bp 或上行 10 bp，按期望收益比较，下行概率超过约 24.6% 时长债占优。若下行仍为 10 bp，上行风险改为 20 bp，所需下行概率升至约 49.5%。算法是上涨利率情形下的相对损失除以两种相对收益之差。长债的吸引力很大程度取决于财政供给与通胀反弹能把利率推高多少。这两组数字是投资者的持平门槛，不是实际下行概率。第 05 节的 PMI 权重不能拿来填这里。</p>
+<p><strong>短债还有一个对手。</strong> 1 年国债 1.0804% 比隔夜政策利率 1.25% 低 16.96 bp（142、133，分别至 15、16 日）。政策利率不能直接投资。假设扣费后的滚动现金前三个月恰好能获得 1.25% 的年化净收益，按简单计息，后九个月只需平均约 1.024% 就能追平一年国债。若可用工具的净收益路径高于这条线，滚动现金的收益更高。若担心再投资利率更快下降，一年锁定才更有吸引力。实际产品收益未知，短债相对现金暂不评级。</p>
+<h3 id="信用债的补偿能扛多久">信用债的补偿能扛多久？</h3>
+<p>资金面平稳并未让信用溢价一起下降。12 月 15 日 DR001 比隔夜政策利率低 0.41 bp（136）。3 年 AAA 中短票相对同期限国债的利差，10 月均值 32.08 bp，11 月均值 40.78 bp，12 月截至 15 日均值 46.45 bp，15 日点值 <strong>52.28 bp</strong>（152）。不能把 52.28 当作 12 月均值。</p>
+<p>假设用半年持有期、利差久期 2.5，国债端久期匹配，暂忽略相对滚降、违约和成本。半年利差收入约 26.14 bp。再走阔 10.46 bp 就大致用完。若未来半年恰好重演此前一个月的 9.38 bp 走阔，剩余优势只有 <strong>2.69 bp</strong>。这只是冲击尺度，不把一个月的变化外推六次。</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>假设变化</th>
+<th style="text-align: right;">能承受的走阔幅度</th>
+<th>决策含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>利差久期 2，成本与损失为零</td>
+<td style="text-align: right;">13.07 bp</td>
+<td>同等利差下较能承受波动</td>
+</tr>
+<tr>
+<td>利差久期 2.5，半年损失与成本合计 10 bp</td>
+<td style="text-align: right;">6.46 bp</td>
+<td>重演上述走阔就会跑输</td>
+</tr>
+<tr>
+<td>利差久期 3，成本与损失为零</td>
+<td style="text-align: right;">8.71 bp</td>
+<td>久期假设本身足以改变结论</td>
+</tr>
+</tbody>
+</table></div>
+<section class="panel" id="credit" aria-label="持有半年，利差收入还剩多少？">
+<div class="head"><strong>持有半年，利差收入还剩多少？</strong><button type="button">恢复初值</button></div>
+<label for="spreadMove"><span class="labels">信用利差变动<output id="spreadLabel" for="spreadMove"></output></span>
+<input id="spreadMove" type="range" min="-30" max="30" step="0.5" value="10"></label><label for="duration"><span class="labels">利差久期（年）<output id="durLabel" for="duration"></output></span>
+<input id="duration" type="range" min="1" max="3" step="0.1" value="2.5"></label><label for="loss"><span class="labels">半年信用损失与增量成本<output id="lossLabel" for="loss"></output></span>
+<input id="loss" type="range" min="0" max="25" step="1" value="0"></label><output class="answer" id="spreadAnswer" aria-live="polite"></output><small>按此假设可承受走阔 <b id="break"></b>。利率久期匹配、相对滚降为零，正值表示信用债领先。</small></section>
+<p>若只是集中供给而基本面稳定，利差回落 10 bp 在基准假设下可多赚约 51 bp，这是持有匹配国债的机会成本。优先查发行供给、企业回款和再融资，再判断利差是否值得赚。这里没有代表具体组合的久期、损失率与持有回报，不推广到低评级债券。信用与长债算例期限不同，不能直接拿两个门槛排序。</p>
+<h2 id="s5">05　未来一年，我最不认同哪种复苏路径？</h2>
+<p><strong>我不建议用制造业订单回暖单独确认全面复苏。</strong> 两者过去都曾反弹，但就业、居民融资与服务支出能否接力仍是约束。相比只押订单恢复或只押衰退，我更有把握的是两端同步转强并不容易。</p>
+<p>选取 2027 年 9–11 月制造业新订单 PMI（39）与服务业商务活动指数（40）各自的三个月简单均值。达线定义为均值 ≥50，按原始读数加总 ≥150 判定。这个试验只预测两项调查，服务业包含企业服务，制造业订单也包含内销，不能用来直接结算出口或居民消费。2026 年 9–11 月两项均值为 49.77 与 49.97。</p>
+<div class="table wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>2027 年 9–11 月结果</th>
+<th style="text-align: right;">主观概率</th>
+<th>最值得跟踪的机制</th>
+<th>如果兑现，先改哪项判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>仅制造业新订单达线</td>
+<td style="text-align: right;"><strong>35%</strong></td>
+<td>项目采购或外贸客户追加订单，尚未传到服务</td>
+<td>查设备链回款，保留对终端需求的折扣</td>
+</tr>
+<tr>
+<td>两项均低于 50</td>
+<td style="text-align: right;"><strong>30%</strong></td>
+<td>项目落地迟缓，出口交付减速，地产继续拖累</td>
+<td>重算长债对冲价值，防信用利差继续扩大</td>
+</tr>
+<tr>
+<td>两项均达线</td>
+<td style="text-align: right;"><strong>20%</strong></td>
+<td>投资带动收入和服务，或居民需求自行修复</td>
+<td>查社零、工资和实际支出。若一致，上调内需敞口、下调久期偏好</td>
+</tr>
+<tr>
+<td>仅服务业达线</td>
+<td style="text-align: right;"><strong>15%</strong></td>
+<td>服务先恢复，工业订单仍受供给和外需制约</td>
+<td>将消费服务与传统制造、建材分开评估</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>这些权重是主观判断，置信度低。</strong> 订单达线合计 55%，服务达线 35%。订单略占优的依据是专项债追赶、企事业中长贷局部恢复、出口交付强。对服务更谨慎主要因为住宅与住户融资弱、9–11 月社零同比简单平均只有 0.67%，上年同期为 2.40%。反证是服务已接近 50，就业也暂未恶化，11 月城镇调查失业率 5.1% 与上月持平（9）。</p>
+<p><strong>这是一个主动偏离短样本频率的观点。</strong> 在原面板 2024 年 9 月至 2026 年 11 月的 25 个重叠三月窗口中，同时达线有 9 个，仅订单达线只有 3 个。本期把仅订单达线提到 35%，对项目先行的判断承担了很大风险。若把 10 个百分点从仅订单移给同时达线，订单与服务的概率差缩至 10 个百分点，最可能结果已变成并列。若判别线改为 49.8 或 50.2，历史同步达线数分别变为 14 和 5。这个样本不足以校准模型，也不能把调查未同步的 80% 读作资产下跌概率。模型概率与市场隐含概率均留空。</p>
+<p><strong>短期先验收，长期另立假设。</strong> 未来三个月先看项目支付和新增订单能否领先于住户融资。未来五年要检验的是新增资本开支能否替代地产，成为普遍工资和现金收入的来源。若非地产投资、供应商回款、工资与服务消费跨年度同步修复，就撤回长期分化假设。缺人口、生产率和行业投入产出资料，本期不预测五年资产收益。</p>
+<h2 id="s6">06　这组判断怎么用到其他资产？</h2>
+<p><strong>股票最关键的是投资者能分到多少。</strong> 若某指数一年目标总回报假设为 5%、现金分红相当于买入价的 2%，市盈率不变时需要每股盈利增长 3%。若市盈率压缩 5% 或 10%，需要的每股盈利增长分别变成 8.42% 或 14.44%。计算为 <code>1.03 / 期末相对起始市盈率 − 1</code>，未计分红再投资和税费。这些全是假设，不是面板中的市场估值。规上工业利润增长 16% 无法直接代入任何股票指数的每股盈利。</p>
+<div class="table wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>配置问题，以未来一年为主</th>
+<th>当期倾向和不能越过的证据边界</th>
+<th>改判所需的最少信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>现金与利率债</td>
+<td>现金留作流动性参照，按资金使用期选择久期，见第 04 节。1 年国债不等于随取现金</td>
+<td>可持有的滚动现金净收益、分期限财富指数与组合久期</td>
+</tr>
+<tr>
+<td>信用债</td>
+<td>半年内偏向先保留匹配国债，只有信用风险补偿仍充足才替换</td>
+<td>可比成分、供给和损失假设、回款、同期限净回报</td>
+</tr>
+<tr>
+<td>A 股整体相对现金，港股与中概相对 A 股</td>
+<td>不因出口额高就提高股票整体权重。上市地差异可能来自行业结构、美元折现率或汇率，暂不排序</td>
+<td>同币种全收益、起始估值与每股盈利、可投资现金基准</td>
+</tr>
+<tr>
+<td>A 股内部相对宽基</td>
+<td>设备优先查订单兑现，消费查就业和支出，金融查息差与资产质量。红利查派息覆盖，成长、小盘、创业板与科创板查估值和成分重叠。没有风格超配依据</td>
+<td>同业现金回收、股本变化、盈利广度、估值与分红，不能用行业故事替代指数暴露</td>
+</tr>
+<tr>
+<td>商品</td>
+<td>不因专项债提速一并增持铜和黑色。前者还受电网和全球制造影响，后者需施工用量验证</td>
+<td>具体项目采购、钢材与铜库存、成本和换月。缺黑色价格，不做配对交易判断</td>
+</tr>
+<tr>
+<td>人民币与黄金</td>
+<td>近三个月广义美元约 +5.9%，美元兑人民币约 −0.23%，CFETS 约 +4.37%（229、220、221）。双边汇率与篮子不能混用，国内需求弱也不足以断言人民币贬值或人民币黄金上涨</td>
+<td>补结售汇、持有利差、黄金本地价格和成本。美国 10 年实际利率 2.78%（226，12 月 14 日）只作外部条件</td>
+</tr>
+<tr>
+<td>房地产与 REITs</td>
+<td>住宅价格广度低，未见普遍财富效应修复。不能由此下调所有经营性地产</td>
+<td>补租金、入住率、融资和再定价，核对分派与续租</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>组合风险。</strong> 若已经持有设备成长股与长债，两者可能同时受益于贴现率下降。若供给冲击推高长端利率而企业又难以转嫁成本，股债可能一起受损。先核对共同利率敞口，再谈分散。本期没有完整持仓或风险预算，不给模型权重。</p>
+<h2 id="s7">07　下次怎样判断我错了？</h2>
+<div class="table wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>时间与检验</th>
+<th>本次登记的判断</th>
+<th>失败时怎么改</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2027 年 3 月中旬首次核查，缺数据顺延</td>
+<td>2026 年 12 月至 2027 年 2 月建筑业商务活动均值高于 2026 年 9–11 月的约 49.27（三月之和 &gt;147.8，行 38），同时住户中长贷三个月合计不高于上年同期 1,754 亿元（122）。两项同时成立才支持“项目先行”这项短期代理预测</td>
+<td>若只见住户先改善，转查居民需求。若两者都弱，撤回项目先行。若都强，测试广泛修复。建筑调查仍需支付和实物量确认</td>
+</tr>
+<tr>
+<td>2027 年 3 月 PPI 公开后</td>
+<td>同比低于 5.3%，用首发值验收，等于也算未命中</td>
+<td>先拆油价、订单与核心价格，再判定成本压力还是需求走强</td>
+</tr>
+<tr>
+<td>2027 年上半年数据齐备后</td>
+<td>预计含电力基建投资累计同比比 −6.0% 改善，且改善早于居民普遍增支</td>
+<td>单独核验基建方向。跨年基数变化需查同范围项目量。缺工资与服务支出时，扩散顺序记未决</td>
+</tr>
+<tr>
+<td>2027 年 12 月 16 日复核</td>
+<td>用 9–11 月两项调查首发值结算第 05 节四种结果，留存原概率。另看同期社零同比均值、服务产出和工资</td>
+<td>记录多分类 Brier 分数，对照四项等权与原样本频率。只中调查、未中消费时，记传导判断失误</td>
+</tr>
+<tr>
+<td>2031 年 12 月结构复审</td>
+<td>比较地产依赖不同的地区，观察非地产投资能否连续带动工资、服务消费与回款</td>
+<td>若跨部门扩散且对照地区有差异，修正长期分化判断。面板不够则保留未决</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>资产另算。</strong> 上述经济预测与收益测试分开。12 月 15 日只是定价截面。真实可执行性检验以本版形成后的首个共同可交易日为起点，重设起价，半年或一年后比较匹配久期的债券净总回报。缺实际工具、起价或基准则记未评估，不用 10 年常期限收益率变化冒充持有收益。本期没有已到期的预测。</p>
+<p><strong>数据和限制。</strong> 与 <a href="../runs/20261219-ledger/run_manifest.json">v0.3 运行记录</a>相同，台账存档提交 <code>092b9d6</code>，只读原版 56 条国内与 26 条市场及海外序列。首次识别、原始发布和修订历史未完全重建。月度多至 11 月，财政与利润至 10 月，季度至三季度，境内行情至 12 月 15 日，隔夜政策利率至 16 日，美元与 CFETS 至 11 日，油价至 8 日。未使用异常韩国出口值、过期离岸报价或后续讲座与文章作为事实依据。没有一致预期快照，定价门槛无法证明市场错价。详见<a href="../runs/20261220-ledger-astra/run_manifest.json">本版清单</a>。</p>
+<h2 id="compare">同样的数据，新版多回答了什么？</h2><p><strong>最值得保留的改动，是把“财政融资先行”拆成了两个投资者现在就要做的选择。</strong> 第一，发债提速之后，是先上调项目开工预期，还是同时上调居民需求？第二，即使需求偏弱，今天多承担九年的期限风险，能否得到足够补偿？前者改变跟踪顺序，后者改变延长久期的理由。</p>
+<p>我的结论是先核查项目端，暂不把增长改善推广到全部消费和地产链。一年后要用的钱，优先考虑到期匹配。要对冲需求进一步下行，再单独衡量长债。两项结论都有会使其失效的条件。<strong>这次试写增强了决策依据，尚未证明新版本能提高投资回报。</strong></p>
+<h2 id="一同一份证据判断差在哪里">一、同一份证据，判断差在哪里？</h2>
+<div class="table wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>研究问题</th>
+<th>v0.3 已经做到了什么</th>
+<th>v0.4-astra 增加了什么</th>
+<th>对决策的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>政府债多增意味着什么</td>
+<td>第 1.2、3.3 节已识别融资领先、支出和基建跟进不足</td>
+<td>三个月政府多增 11,352 亿元，其余少增 16,723 亿元。地方再融资债前十个月多发 4,552 亿元，最近两个月却少发 561 亿元</td>
+<td>不把融资回升全解释为化债，也不把发行等同施工。第一项要查的是资金支付与项目量</td>
+</tr>
+<tr>
+<td>企事业中长贷回升能否买周期</td>
+<td>第 3.4 节已经质疑借款主体、票据和融资用途</td>
+<td>近三个月中长贷同比多 4,000 亿元，票据少 7,856 亿元。拉长到半年中长贷还少 1,700 亿元</td>
+<td>期限结构变化比普遍扩张更有证据。订单、回款与利用率要分开核验</td>
+</tr>
+<tr>
+<td>怎样看 PPI 回落</td>
+<td>第 1.1、2.2 节已列成本、基数与需求反证</td>
+<td>到次年 3 月，累计价格即使上涨 1%，同比也可能从 5.3% 降至约 4.25%</td>
+<td>同比回落本身不足以支持延长久期，需再查实际价格压力与起始收益率</td>
+</tr>
+<tr>
+<td>长债与短债如何选择</td>
+<td>报告记录了利率下行与曲线变化，未要求做交易比较</td>
+<td>同样持有一年，平价券的退出收益率门槛约 1.5514%。利率下行空间假设同为 10 bp，上行风险由 10 变为 20 bp 时，下行概率门槛从 24.6% 提高至 49.5%</td>
+<td>区分到期用钱和对冲需求下行。另算滚动现金持平条件，避免把短债当现金</td>
+</tr>
+<tr>
+<td>信用利差扩大是否值得买</td>
+<td>第 3.4 节已给出供给与信用风险两种解释</td>
+<td>52.28 bp 利差在半年内的简化补偿约 26.14 bp。用 2.5 利差久期测算，走阔约 10.46 bp 就耗尽</td>
+<td>即使看好信用，也要明确能承担多少走阔。成本与损失增加 10 bp，门槛降至 6.46 bp</td>
+</tr>
+<tr>
+<td>产业强是否意味着股票强</td>
+<td>第 3.2 节已指出盈利质量与现金回收待核</td>
+<td>新增长沿着供应商回款、股本与估值逐层检验。用假设回报 5%、分红 2%、估值压缩 10% 算出每股盈利需增约 14.44%</td>
+<td>有了筛选条件。缺真实估值，依然无法决定哪个股票指数值得超配</td>
+</tr>
+<tr>
+<td>未来怎么判错</td>
+<td>第 1.3 节已有主情景、两个替代情景与撤回条件</td>
+<td>预先指定四种互斥调查结果、主观概率、计分基准、复核时点，另验真实消费与投资</td>
+<td>即使猜中 PMI，也可能误判居民需求。经济与资产分别记账</td>
+</tr>
+</tbody>
+</table></div>
+<p>原版的问题是按当时的任务只做到周期判断。其数据口径、国内外模块和逐项反证仍然有用。新版篇幅优先给最有决策价值的分歧，查指标原值、完整海外背景和历史口径时，原版更方便。</p>
+<h2 id="二哪一项判断最容易错">二、哪一项判断最容易错？</h2>
+<p><strong>新版对“制造业订单先于服务恢复”的把握可能过高。</strong> 原面板 25 个重叠窗口中，仅订单达线发生 3 次，约 12%。新版却给了 35%。这 23 个百分点的偏离完全是研究者对近期融资结构变化的判断。专项债若只是在年末补发，或服务率先恢复，这个判断就会受损。</p>
+<p>下表预先列出每一种结果出现时各方案的多分类 Brier 分数。越低越好，均为条件计算，尚未到期。样本频率用本次冻结的 3/25、7/25、9/25、6/25。v0.3 没有给出这组概率。</p>
+<div class="table wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>2027 年 9–11 月结果</th>
+<th style="text-align: right;">新版权重</th>
+<th style="text-align: right;">新版分数</th>
+<th style="text-align: right;">等权分数</th>
+<th style="text-align: right;">短样本频率分数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>仅订单达线</td>
+<td style="text-align: right;">35%</td>
+<td style="text-align: right;">0.575</td>
+<td style="text-align: right;">0.750</td>
+<td style="text-align: right;">1.040</td>
+</tr>
+<tr>
+<td>两项均未达线</td>
+<td style="text-align: right;">30%</td>
+<td style="text-align: right;">0.675</td>
+<td style="text-align: right;">0.750</td>
+<td style="text-align: right;">0.720</td>
+</tr>
+<tr>
+<td>两项均达线</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">0.875</td>
+<td style="text-align: right;">0.750</td>
+<td style="text-align: right;">0.560</td>
+</tr>
+<tr>
+<td>仅服务达线</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">0.975</td>
+<td style="text-align: right;">0.750</td>
+<td style="text-align: right;">0.800</td>
+</tr>
+</tbody>
+</table></div>
+<p>因此，若两项均达线或仅服务达线，这期主观分布将同时输给两个简单基准。只看“最可能情景”会忽略这种代价。<a href="../runs/20261220-ledger-astra/scenarios.csv">评分底稿</a>只评价两项调查的概率，不评价盈利或组合表现。原版没有提供可比的概率分布，保留原文，不补造得分。</p>
+<h2 id="三这次比较控制了什么没控制什么">三、这次比较控制了什么，没控制什么？</h2>
+<ul>
+<li><strong>固定输入。</strong> 原台账版本 <code>092b9d6</code>，原运行目录 <code>20261219-ledger</code>。校验原清单及所有登记产物的 SHA-256。计算只读取原三张面板，不扩大到台账的其他行。用<a href="../runs/20261220-ledger-astra/evidence.csv">计算底稿</a>复核新增数字。</li>
+<li><strong>允许变化。</strong> 问题排序、时间窗口、衍生计算、政策解释、主观情景与定价假设。债券用原收益率加假设现金流。股票门槛只是假设情形。均不构成新增行情。框架成文晚于信息截止日，属于同截面复写，无法消除研究者事后选择题材的影响。</li>
+<li><strong>无法比较。</strong> 当前没有两套实际组合、同一可交易起点、持有期净全收益或多期预测。原版没有配置指令，不替它假设持有现金。不能计算两个版本的超额收益差，也不能凭这次写作认定哪一版预测更准。</li>
+</ul>
+<h2 id="四下一期最值得补的三组证据">四、下一期最值得补的三组证据</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>优先动作</th>
+<th>哪个决策会因此变化</th>
+<th>观察结果相反时怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>按用途核对专项债支付、开工量和材料采购，并补供应商应收周转、经营现金流</td>
+<td>在新增工程需求与存量清欠两条路径之间选择</td>
+<td>回款先好、开工没动，研究信用修复。开工先好、回款继续拉长，谨慎看承包商股东收益</td>
+</tr>
+<tr>
+<td>补 1 年与长债可持有回报、3 年匹配信用组合、现金基准、真实久期和成本</td>
+<td>将两个示范门槛升级为同口径配置比较</td>
+<td>扣费或换久期后结果反转，继续保留条件偏好</td>
+</tr>
+<tr>
+<td>补 A 股宽基与候选风格的估值快照、每股盈利、分红和全收益</td>
+<td>区分设备订单受益与股东可获得的回报</td>
+<td>盈利兑现赶不上估值要求，保留产业判断，撤回股票偏好</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>建议保留原版作为数据与反证附录的范本，新版用于首页决策和正文。</strong> 下一轮优先让一个相对选择接受完整的价格与回报检验，比再增加一批没有基准的资产观点更有价值。</p>
+
+</main>
+<footer><div class="wrap"><a href="#start">回到顶部 ↑</a>　·　<a href="中国宏观分析试写-202612-台账.html">v0.3 原展示页</a>　·　<a href="中国宏观分析试写-202612-v0.4-astra-台账.md">新版 Markdown</a>　·　<a href="../../../../docs/中国宏观指标体系与大类资产建模-v0.4-astra.md">研究框架</a><br>本页可离线阅读。附带的原文与数据链接依赖项目目录，试算不会改写报告假设。</div></footer>
+<script>
+const data={"y10": 0.015009999999999999, "y1": 0.010804000000000001, "spread": 52.28, "prior": [35, 30, 20, 15]};
+const el=id=>document.getElementById(id);
+function signed(x){return (x>0?"+":"")+x.toFixed(2)+" bp"}
+function update(){
+ const r=Number(el("yieldMove").value), c=Number(el("cost").value);
+ const y=data.y10+r/10000;
+ let pv=(1+y)**-9;
+ for(let k=1;k<=9;k++)pv+=data.y10/(1+y)**k;
+ const a=10000*(pv+data.y10-1-data.y1)-c;
+ el("moveLabel").textContent=signed(r); el("costLabel").textContent=c+" bp";
+ el("exit").textContent=(100*y).toFixed(4)+"%";
+ el("yieldAnswer").textContent="长债相对 1 年债　"+signed(a);
+ el("yieldAnswer").classList.toggle("neg",a<0);
+ const s=Number(el("spreadMove").value), d=Number(el("duration").value), f=Number(el("loss").value);
+ const b=data.spread/2-d*s-f;
+ el("spreadLabel").textContent=signed(s);el("durLabel").textContent=d.toFixed(1);
+ el("lossLabel").textContent=f+" bp";
+ el("spreadAnswer").textContent="信用债相对国债　"+signed(b);
+ el("spreadAnswer").classList.toggle("neg",b<0);
+ el("break").textContent=((data.spread/2-f)/d).toFixed(2)+" bp";
+}
+for(const input of document.querySelectorAll("input"))input.addEventListener("input",update);
+for(const reset of document.querySelectorAll("button"))reset.addEventListener("click",()=>{
+ for(const input of reset.closest("section").querySelectorAll("input"))input.value=input.defaultValue;
+ update();
+});
+update();
+</script>
+</html>
