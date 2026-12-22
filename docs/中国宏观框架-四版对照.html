@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>中国宏观框架四版对照</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#24211e);--soft:light-dark(#f4f2ee,#1e1b19);--ink:light-dark(#161412,#f1ede7);--mute:light-dark(#625c55,#aca49a);--line:light-dark(#cdc8c0,#443e38);--red:light-dark(#b5301a,#ff8a70);--pick:light-dark(#161412,#f1ede7);--pickink:light-dark(#fff,#161412)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;padding-bottom:84px;overflow-x:clip}
+.wrap{max-width:1400px;margin:auto;padding:0 max(16px,3vw)}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.15;margin:40px 0 10px}
+h2{font-size:28px;line-height:1.25;margin:60px 0 6px}
+h3{font-size:21px;line-height:1.35;margin:0}
+p{margin:6px 0}a{color:inherit;text-underline-offset:3px}
+.lead{max-width:46em}.mute{color:var(--mute);font-size:14px}
+.scroll{overflow-x:auto;background:var(--panel);margin-top:18px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.5}
+th,td{border-bottom:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
+thead th{border-bottom:2px solid var(--ink)}
+.map{min-width:900px;table-layout:fixed}.map th:first-child{width:130px}
+.map thead b{font-size:20px;display:block}.map thead span{font-weight:400;font-size:13.5px;color:var(--mute);display:block}
+.lv{display:block;font-weight:700}.none{color:var(--mute)}.full{background:light-dark(#ecd9d2,#4a2a21)}.part{background:var(--soft)}
+.cols{display:grid;grid-template-columns:210px minmax(0,1fr);gap:28px;margin-top:20px}
+nav{position:sticky;top:16px;align-self:start;font-size:14.5px}
+nav a{display:flex;gap:8px;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line);text-decoration:none}
+nav a:hover{text-decoration:underline}nav i{font-style:normal;color:var(--red);white-space:nowrap}nav i.done{color:var(--mute)}
+.topic{background:var(--panel);padding:24px;margin-bottom:22px}
+.kind{font-size:14px;font-weight:600;color:var(--red);margin:0 0 2px}
+.opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
+.opt{border:1px solid var(--line);background:var(--soft);display:flex;flex-direction:column}
+.opt.on{border-color:var(--pick);box-shadow:inset 0 0 0 1px var(--pick)}
+.opt p{margin:0;padding:10px 12px 4px;font-size:14.5px;line-height:1.55;flex:1}
+.opt small{padding:0 12px 10px;font-size:13px;color:var(--mute)}
+button,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border:1px solid var(--ink);background:transparent;padding:6px 14px}
+.opt button{border:0;border-bottom:1px solid var(--line);text-align:left;font-weight:700;display:flex;justify-content:space-between;align-items:center;width:100%}
+.opt button span{font-weight:400;font-size:13px}
+[aria-pressed=true]{background:var(--pick);color:var(--pickink)}
+button:disabled{cursor:default;color:var(--mute)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.ev,.adv{padding:12px 14px;margin:10px 0;font-size:15px}.ev{border:1px dashed var(--mute)}
+.adv{background:light-dark(#f6e4de,#3a231c)}.adv button{margin-top:8px}
+.noadv .adv,.noadv .advnote{display:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}.row label{flex:1 1 300px;font-size:14px}
+textarea{width:100%;min-height:48px;background:var(--soft);border:1px solid var(--line);padding:9px 11px;font-size:16px;resize:vertical;display:block}
+.agree{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.agree>div{background:var(--panel);padding:16px 18px}.agree b{display:block}.agree p{font-size:14.5px}
+.agree button{font-size:14px;margin-top:6px}
+.trial{min-width:980px;table-layout:fixed}.trial th:first-child{width:120px}
+.bar{position:fixed;inset:auto 0 0;background:var(--pick);color:var(--pickink);z-index:5}
+.bar .wrap{display:flex;gap:10px;align-items:center;padding-block:10px;flex-wrap:wrap}
+.bar b{margin-right:auto}.bar button{border-color:currentColor;font-size:14.5px}
+#out{min-height:320px;font-size:14px;font-family:ui-monospace,Menlo,"PingFang SC",monospace;background:var(--panel)}
+#warn{background:#b5301a;color:#fff;padding:10px 16px}
+@media(max-width:1080px){.cols{grid-template-columns:minmax(0,1fr)}nav{position:static;columns:2}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){nav{columns:1}.opts,.agree{grid-template-columns:minmax(0,1fr)}.topic{padding:18px 14px}body{padding-bottom:140px}.bar b{width:100%}}
+@media print{.bar,nav,.adv button{display:none}.cols{display:block}body{padding:0}}
+</style>
+</head>
+<body>
+<p id="warn" hidden>浏览器不允许本页保存数据。选择在关闭页面后会丢失，请及时导出。</p>
+<div class="wrap">
+<h1>四版框架，十三项取舍</h1>
+<p class="lead">四版的分析底座基本相同，都用同一份台账、增长与价格两条主线。真正要定的是三件事：信号要不要设固定触发线，预测要不要写概率，什么条件下才敢给评级。</p>
+<p class="mute">v0.3 是已确认的底座，astra 和 carbon 从它分出，opus 是看过前三版后写的综合稿。本页对四版平等并列，opus 对其他版本的批评只算它的观点。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="四版覆盖范围"><table class="map" id="map"></table></div>
+<p class="mute">深色为写出了可执行的规则，浅色为部分涉及。深浅只表示覆盖程度，不表示质量。这是我读原文后的归类。</p>
+
+<h2 id="agree">已有共识，默认保留</h2>
+<p class="lead">以下八条在四版之间没有实质冲突。有异议的点一下，会写进决定清单。</p>
+<div class="agree" id="agr"></div>
+
+<h2 id="topics">逐项拍板</h2>
+<p class="lead">点版本名称选定，选两版以上即为合并。没有选择的算待定。</p>
+<p class="mute advnote">浅红底色是我的建议，不是原文。opus 稿由与我同款的模型参与撰写，我的建议可能因此偏向它，请留意。</p>
+<div class="cols"><nav id="nav" aria-label="议题"></nav><div id="list"></div></div>
+
+<h2 id="trials">同一期试写，结论差在哪里</h2>
+<p class="lead"><strong>这张表不能用来比较哪版框架更好。</strong>opus 试写的作者没有拿到 opus 框架；carbon 只有框架内的示范；各版所用序列也不同。所有预测都还没有到期。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="试写结论对照"><table class="trial" id="tri"></table></div>
+<p class="mute">信息截止 2026-12-16。以上是研究存档的摘录，不是投资建议。</p>
+
+<h2 id="export">决定清单</h2>
+<p class="lead">随选择实时更新。导出后交给我，就能据此写新稿。</p>
+<label for="out" class="mute">Markdown 预览</label>
+<textarea id="out" readonly></textarea>
+<p class="mute">选择保存在这个浏览器里，换浏览器或清除网站数据后会丢失。制作于 2026-12-22，四份原稿之后若有修改，本页不会自动更新。</p>
+<p><button id="clear">清空全部选择</button></p>
+</div>
+<div class="bar"><div class="wrap"><b id="prog" aria-live="polite"></b><button id="tog" aria-pressed="false">隐藏建议</button><button id="copy">复制清单</button><button id="dl">下载 Markdown</button></div></div>
+
+<script>
+{
+const B='中国宏观指标体系与大类资产建模',V=['v0.3','astra','carbon','opus'];
+const F=[B+'.md',B+'-v0.4-astra.md',B+'-v0.4-carbon.md',B+'-v0.4-opus.md'];
+const $=s=>document.querySelector(s);
+const MAP=[
+['判断状态',['full','可执行','两项结果、四组国内驱动、三组外部环境，另有传导与事件'],['full','可执行','围绕一个关键分歧，追踪钱先到谁手里'],['full','可执行','双轨、多周期、现金流三个“透视镜”'],['full','可执行','一张状态卡，加四项固定检查']],
+['推演情景',['part','部分','主情景与替代情景，不写概率'],['full','可执行','四种互斥结果，写主观概率并计分'],['full','可执行','一个基准、两个跳变，由三个开关触发'],['full','可执行','四种固定结果，写概率和结算规则']],
+['核对价格',['part','部分','分清观察价格与持有回报，不算门槛'],['full','可执行','股票、长债、信用三个持平算法'],['part','部分','加入估值分位和制度摩擦，不算持平点'],['full','可执行','八类比较的盈亏平衡算法']],
+['给出评级',['none','未做','当时约定暂缓资产排序'],['full','可执行','宏观方向、条件偏好、正式评级三层'],['full','可执行','五档标签，并已给出示范评级'],['full','可执行','情景一致性与价格补偿两相对照']],
+['到期结算',['part','部分','保留原判断并分项复盘'],['full','可执行','登记字段、Brier 概率评分'],['part','部分','复盘三类误差，不计概率分'],['full','可执行','经济、传导、资产三本账']]];
+$('#map').innerHTML='<thead><tr><th scope="col">研究步骤</th>'+[['12-16','先把周期看清楚'],['12-20','找出最值得下注的分歧'],['12-20','解释中国特有的机制'],['12-22','把判断连到评级和结算']].map((x,i)=>`<th scope="col"><b>${V[i]}</b><span>2026-${x[0]}</span>${x[1]}<br><a href="${encodeURI(F[i])}">原文</a></th>`).join('')+'</tr></thead><tbody>'+MAP.map(r=>`<tr><th scope="row">${r[0]}</th>${r.slice(1).map(c=>`<td class="${c[0]}"><span class="lv">${c[1]}</span>${c[2]}</td>`).join('')}</tr>`).join('')+'</tbody>';
+
+const A=[
+['只用当时看得到的数据','记录信息截止日，区分首发与修订，不用后来的数据倒推。'],
+['未经验证的关系都标为假设','传导关系、领先时间和资产含义都要用数据检验。'],
+['观察价格不等于持有回报','股票用全收益，债券用匹配的财富指数，期货另算换月。'],
+['融资、支付、开工分开看','发债放量不能直接当作新增需求。'],
+['经济看对不等于资产赚钱','经济判断和资产表现分开复盘。'],
+['每个判断都写反证','同时写明什么证据会让我们改判。'],
+['证据不足不等于标配','v0.4 三版都写明这条。v0.3 不做评级，研究方案第 5.2 节有同样建议。'],
+['宏观只做到风格和板块指数','行业、个股与实际仓位交给其他模块。']];
+$('#agr').innerHTML=A.map((a,i)=>`<div><b>${a[0]}</b><p>${a[1]}</p><button data-a="${i}" aria-pressed="false">有异议</button></div>`).join('');
+
+// s: 四版立场 [文字, 出处]；null 表示未涉及。r: 建议 [选中的版本, 文字, 填入备注]
+const T=[
+{g:'范围',t:'研究期限',k:'真冲突，此前已定',q:'中期看多远？这决定预测的结算日和评级有效期。',
+s:[['1–3 个月、<strong>6–12 个月</strong>、3–5 年，中期为核心。','开头'],['1–6 个月、<strong>6–24 个月</strong>、3–10 年。默认 12 个月为主评价日，3 个月先核查。','1.2 节'],['沿用 v0.3 的三档期限。','2.2、3.2 节'],['沿用 v0.3 的三档期限，并写明每档不能做什么。','2.3 节']],
+e:'你在 12 月 16 日确认了 6–12 个月为核心。astra 的期限是后来获准的独立试用，没有替代原决定。',
+r:[[0,1],'期限用 v0.3，再借 astra 的“单一主评价日”。只写区间，到期时容易挑对自己有利的日子结算。','期限用 v0.3 的 1–3 个月、6–12 个月、3–5 年；借用 astra 的单一主评价日。']},
+{g:'范围',t:'机构一致预期',k:'真冲突，此前已定',q:'要不要收集机构预测，用来计算“预期差”？',
+s:[['排除机构预期、预期差和替代预测。','6.3 节'],['有同口径、带时间戳的预测快照才计算预期差，缺快照不倒填。','4.3 节'],['明确不依赖机构一致预期。','开头'],['不纳入，理由是与已定的数据范围冲突。改用盈亏平衡点。','2.2 节']],
+e:'你在 12 月 15 日决定不纳入。astra 获准研究预期差，但至今没有建立预期库。',
+r:[[3],'维持不纳入。“现在的价格能承受多大坏变化”不需要机构预测，也能回答大部分定价问题。','不纳入机构一致预期，用盈亏平衡点代替预期差。']},
+{g:'范围',t:'每期报告的写法',k:'可以合并',q:'正文按模块写全，还是只写最重要的矛盾？',
+s:[['十一行分析表逐项填写，开头三句话。覆盖最全。','第 8 节'],['首页只放一个分歧，正文两到三条传导链，其余进附表。','第 7 节'],['一到两个主矛盾，深挖二到四个议题，全模块进底表。','1.2、第 7 节'],['一个主要矛盾，展开两到三个模块，依次写情景、评级和复盘。正文三到四页。','3.1、第 7 节']],
+r:[[1,3],'用 opus 的章节顺序，首页采用 astra 的要求：一项选择、一项不做的事、一项会让判断改变的观察。v0.3 的全表留作底表。','章节顺序用 opus，首页写法用 astra，v0.3 的分析表留作底表。']},
+{g:'分析',t:'增长分化怎么看',k:'真冲突',q:'外需强、内需弱时，能不能把两边的增速直接相减？',
+s:[['看改善扩散到哪些部门，区分局部修复与广泛回升，不分两组。','2.1、6.1 节'],['看强度、广度、分配和扩散，并追问谁先支出。分组要固定，单次背离不算证据。','2.2、2.4 节'],['强制分上轨与下轨，计算出口减社零等“剪刀差”，据此定性。','2.1 节'],['两组名单事先固定，各报水平和方向。差值大小没有直接经济含义。','3.2 节检查一']],
+e:'carbon 用设备购置累计同比减地产投资累计同比，得到 30.6 个百分点。但它自己的第 1.2 节也禁止累计同比直接相减。',
+r:[[1,3],'固定两组名单，用 astra 的方法追踪增长是否传到第二个部门。剪刀差最多用来画图，不用来定性。','两组名单固定，各报水平和方向；追踪回款、工资和消费是否跟进；不用增速差值定性。']},
+{g:'分析',t:'库存信号',k:'真冲突',q:'生产跑在订单前面时，要不要自动发出“被动累库”预警？',
+s:[['看新订单减库存，并拆开两项。四种阶段须由实际销售和存货确认。','3.2 节'],['差值同样要拆开。排产强于订单且周转恶化时，不能确认主动补库。','2.1、8.3 节'],['生产减新订单大于 1 点，且库存差连续收窄、库存回升、PPI 环比转负，就发预警，实物待核。','2.2 节'],['新订单、生产、库存三项原值同列，只写候选阶段。单月信号等下一次发布再升级。','3.2 节检查二']],
+e:'我用存档 PMI 数了一遍：71 个月里有 39 个月“生产减新订单”超过 1 点，单用这一条几乎没有筛选力。加上库存差连续两月收窄、库存回升、订单低于 50 而生产高于 50，只剩 6 个月。这里没有计入 PPI 条件，也没有检验预警后是否真的累库。',
+r:[[3],'日常用 opus 的三项原值。carbon 的组合条件留作待检验的假设，有了实际存货数据再决定是否启用。','日常写法用 opus；carbon 的组合预警登记为假设，用实际存货检验后再定。']},
+{g:'分析',t:'实际利率',k:'可以合并',q:'借钱到底贵不贵，对谁贵？',
+s:[null,null,['居民、工业企业、债券市场分开计算。假设居民和传统企业的实际成本仍在 2%–3% 以上。','2.3 节穿透一'],['同样分三类主体，但居民与企业分开检验，PPI 同比和环比都要列。能改善预测才算有解释力。','1.2、3.2 节']],
+e:'v0.3 只把实际新发贷款利率列为待补。astra 没有设专门的分部门算法。按 2026-11 读数，1 年期 LPR 减核心 CPI 为 2.20%，减 PPI 同比则为 −2.30%，换个价格口径，符号就反了。',
+r:[[2,3],'分主体的思路来自 carbon，检验方式用 opus。拿到新发放贷款利率之前，只作背景，不作主结论。','分主体计算用 carbon，检验标准用 opus；新发放贷款利率补齐前只作背景。']},
+{g:'分析',t:'政策预测',k:'程度不同',q:'要不要预测政府会怎么做？能写到多确定？',
+s:[['只登记公告、生效和实施，不预测政策行为。','5.2 节'],['按公告、额度、使用、支付、受益人行为五步记录。同时写竞争解释，不代写决策者动机。','第 3 节'],['提出“双轨反应函数”：总量达标时，全面刺激的紧迫性偏低。','3.1 节'],['把同一假设写成命题，预先定义前提、“广覆盖”和放弃条件。','4.3 节']],
+r:[[1,3],'命题用 opus 的写法，证据边界用 astra。carbon 的假设是命题的来源，但它对战略意图的描述目前难以证伪，不宜当作前提。','用 opus 的可检验命题，加 astra 的五步记录和竞争解释；不把决策者意图当作前提。']},
+{g:'预测与配置',t:'情景与概率',k:'真冲突',q:'未来结果怎么划分，要不要写出概率？',
+s:[['一个主情景加替代情景，不写概率。','第 6、8 节'],['两个结果划出四格，互不重叠。代理量每期选定，写主观概率并计分。','第 4 节'],['一个基准加两个跳变情景，由 S1–S3 开关触发。只说“概率最高”，不写数字。','3.2 节'],['固定用新出口订单和服务业活动，与上年同期三个月合计比较。先列历史频率，再写概率。','4.1–4.2 节']],
+e:'opus 要求首次使用前先算历史频率，我算了。2022-03 至 2026-11 共 57 个滚动窗口：内外同升 12 次，外强内弱 16 次，内需接力 7 次，内外同弱 22 次。没有哪一格接近空白。但窗口高度重叠，只看每年 11 月仅有 5 个样本。',
+r:[[3],'用 opus 的固定四格，各期才能连续比较和计分。carbon 的三个开关可能同时发生，不宜分概率，可留作事件观察。研究方案目前不要求概率，选这项就等于新增一条要求。','用 opus 的固定四格和结算规则，写主观概率并计分；carbon 的 S1–S3 只作事件观察。']},
+{g:'预测与配置',t:'固定触发线',k:'真冲突，此前已有原则',q:'指标越过某个数字，就自动改变判断吗？',
+s:[['不用固定月数、加权分数或投票来裁定。','6.1 节'],['可以设阈值，但要事先写明理由和判定规则，用来结算预测。','4.1 节'],['写明数字开关，例如新出口订单连续 3 个月低于 48.5、红利利差低于 200 bp。','3.2、5.2、6.4 节'],['门槛只触发重新评审，并注明数字来自计算、历史还是主观假设。','6.2 节']],
+e:'HANDOFF 记录的原则是“不做程序阈值决策树”。carbon 开头也这样声明，但第 3.2 节又写“一旦开关得到数据确认，立即执行跨资产配置切换”。',
+r:[[3],'保留数字，但只用来提醒重审，并写明出处。没有数字，容易事后找理由；自动切换，又缺少回测支持。','可以写数字门槛，但只触发重新评审，且必须注明数字来源。']},
+{g:'预测与配置',t:'资产怎样定价',k:'可以合并，分红口径有冲突',q:'怎么判断现在的价格值不值得买？',
+s:[['先提出可检验假设，分清观察价格与持有回报，不设定价门槛。','第 7 节'],['计算股票所需盈利增长、长债和信用能承受的利率变化，再把产业利润拆到每股。','5.1–5.2 节'],['基本面、起始估值、制度摩擦三维核对。净抽水率<strong>扣除</strong>现金分红。','4.1–4.2 节'],['问三件事：靠什么赚钱、能承受多大坏变化、谁增加供给。净供给率<strong>不含</strong>分红。','5.1–5.4 节']],
+r:[[1,2,3],'以盈亏平衡为主，把 carbon 的制度摩擦列为必查项。净供给率不含分红，因为全收益已经包含分红，再算一次会重复。','以盈亏平衡算法为主，制度摩擦列为必查项；净股权供给率不含现金分红。']},
+{g:'预测与配置',t:'评级的门槛',k:'真冲突',q:'证据齐到什么程度，才可以写“超配”？',
+s:[null,['分三层：宏观方向、条件偏好、正式评级。对象、基准、定价、净收益都齐全，才给正式评级。','6.1 节'],['三维中至少两维明显有利，且没有致命逆风，即可超配。核心数据缺失时暂不评级。','5.1 节'],['主要情景方向一致，而且价格补偿充足，才是超配候选。算不出补偿就暂不评级。','6.1 节']],
+e:'以红利为例：carbon 示范给出超配，同时注明评级前仍要补齐全收益序列。opus 用自己的规则演算，结论是暂不评级。',
+r:[[1,3],'判断规则用 opus，再保留 astra 的“条件偏好”这一层。否则在全收益数据补齐前，很多资产只能写暂不评级，报告会失去用处。','评级规则用 opus；数据不全但方向可辨时，用 astra 的“条件偏好”，不写成正式评级。']},
+{g:'预测与配置',t:'要不要常设配置',k:'真冲突',q:'在没有新信号时，是否默认持有某种组合结构？',
+s:[null,['不预设。缺战略基准、可持有工具和风险预算时，不给权重。','6.2 节'],['基准状态下采用“哑铃”：红利作底仓，硬科技作波段。短期优先逆向，不追涨。','5.2 节'],['不设。配置由每期情景和价格得出，并提示多项评级可能押在同一个判断上。','2.2、5.2 节']],
+r:[[1,3],'不常设。按 opus 的情景表，红利与科创同时占优只出现在“外强内弱”这一种结果里，两者未必能互相对冲。','不设默认配置；每期检查各项评级是否依赖同一个情景。']},
+{g:'验证',t:'先验证什么、补什么数据',k:'顺序不同',q:'下一步的取数和实验从哪里开始？',
+s:[['七项检验，从订单库存能否预测生产开始，先经济后资产。','7.4 节'],['六个问题。先查企业回款、财政用途和增长扩散，定价数据同步准备。','8.1 节'],['假设 H1–H8。先补企业现金流与存货、各指数全收益、真实贷款利率。','附录 B'],['假设改用 T 编号，避免与讲座、carbon 的 H 编号混淆。首批数据与 carbon 基本相同。','8.1–8.2 节']],
+r:[[2,3],'编号用 T。第一批先补工业企业财务数据和全收益序列：前者能检验库存与回款，后者决定能否正式评级。贷款利率紧随其后。','统一用 T 编号；第一批补工业企业财务数据与全收益序列，随后补新发放贷款利率。']}
+];
+let g='';
+$('#list').innerHTML=T.map((x,i)=>`<section class="topic" id="t${i}"><p class="kind">${x.g}｜${x.k}</p><h3>${i+1}. ${x.t}</h3><p>${x.q}</p><div class="opts">${V.map((v,j)=>{const s=x.s[j];return `<div class="opt" id="o${i}_${j}"><button data-t="${i}" data-v="${j}" aria-pressed="false" ${s?'':'disabled'}>${v}<span>${s?'选':'未涉及'}</span></button><p>${s?s[0]:'<span class="none">没有专门规则，不能选。</span>'}</p>${s?`<small>${s[1]}</small>`:''}</div>`}).join('')}</div>${x.e?`<div class="ev"><strong>核对</strong>　${x.e}</div>`:''}<div class="adv"><strong>我的建议</strong>　${x.r[1]}<br><button data-r="${i}">按建议填入</button></div><div class="row"><button data-n="${i}" aria-pressed="false">都不要</button><label for="n${i}">备注<textarea id="n${i}" data-note="${i}" placeholder="例如：合并时各取什么"></textarea></label></div></section>`).join('');
+$('#nav').innerHTML=T.map((x,i)=>`<a href="#t${i}"><span>${i+1}. ${x.t}</span><i id="s${i}">待定</i></a>`).join('');
+
+const R=[
+['本期主线','增长放缓、覆盖面偏窄，工业品价格动能转弱','发债提速后，项目端先于居民改善','双轨分化，叠加被动累库预警和低等级利差走阔','沪深 300 半年来估值降约两成，市盈率只反映出一部分'],
+['长债与短债','不评级','条件偏好：一年后要用钱，优先 1 年期','1–5 年超配，10 年和 30 年标配','不评级'],
+['信用债','不评级','半年内不急于用信用债替换匹配国债','AAA 标配，AA 及以下低配','不评级'],
+['A 股宽基','不评级','不形成评级','标配','沪深 300 相对综合债超配，把握偏低'],
+['红利相对宽基','不评级','没有风格超配依据','<strong>超配</strong>','<strong>低配</strong>，把握不高（opus 框架内演算为暂不评级）'],
+['科创 50','不评级','没有风格超配依据','标配','暂不评级'],
+['黄金与商品','不评级','黄金不判断方向；不因专项债一并增持铜和黑色','黄金标配，商品低配','不评级'],
+['可结算的预测','有撤回条件，没有概率','四种结果：35%、30%、20%、15%','有改判条件，没有数字概率','四条预测：60%、75%、60%、85%'],
+['使用的数据','台账 82 条序列','与 v0.3 相同的 82 条','框架索引扩到 140 条，含估值与利差','同一存档，另用估值和全收益序列']];
+const E='../experiments/cn/2026-12-19-cn-macro-trial/reports/',L=[E+'中国宏观分析试写-202612-台账.md',E+'中国宏观分析试写-202612-v0.4-astra-台账.md',F[2],E+'中国宏观分析试写-202612-v0.4-opus-台账.md'];
+$('#tri').innerHTML='<thead><tr><th scope="col">比较项</th>'+['v0.3 试写','astra 试写','carbon 文内示范','opus 独立试写'].map((v,i)=>`<th scope="col">${v}<br><a href="${encodeURI(L[i])}">原文</a></th>`).join('')+'</tr></thead><tbody>'+R.map(r=>`<tr><th scope="row">${r[0]}</th>${r.slice(1).map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')+'</tbody>';
+
+const K='cn-macro-framework-compare-v1',blank=()=>({p:{},n:{},a:[],hide:false});
+let S=blank();
+try{const x=JSON.parse(localStorage.getItem(K)||'null');if(x&&x.p&&x.n&&Array.isArray(x.a))S=x}catch(e){}
+try{localStorage.setItem(K+'t','1');localStorage.removeItem(K+'t')}catch(e){$('#warn').hidden=false}
+const label=i=>{const p=S.p[i];if(p==='none')return'都不要';if(!p||!p.length)return'待定';return(p.length>1?'合并 ':'')+p.map(j=>V[j]).join('＋')};
+const done=()=>T.filter((_,i)=>label(i)!=='待定').length;
+const md=()=>{const o=['# 中国宏观框架收敛决定清单','',`来源：四版对照页（2026-12-22）。已定 ${done()} 项，待定 ${T.length-done()} 项。`,'','## 逐项决定',''];
+T.forEach((x,i)=>{o.push(`### ${i+1}. ${x.t}`,'',`- 决定：${label(i)}`);const n=(S.n[i]||'').trim();if(n)o.push('- 备注：'+n.replace(/\n+/g,'；'));if(Array.isArray(S.p[i]))S.p[i].forEach(j=>o.push(`- ${V[j]} 原稿立场（${x.s[j][1]}）：${x.s[j][0].replace(/<[^>]+>/g,'')}`));o.push('')});
+o.push('## 共识','');A.forEach((a,i)=>o.push(`- ${S.a.includes(i)?'【有异议】':'保留：'}${a[0]}`));return o.join('\n')+'\n'};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){$('#warn').hidden=false}};
+const draw=()=>{T.forEach((_,i)=>{const p=S.p[i];V.forEach((_,j)=>{const on=Array.isArray(p)&&p.includes(j);$(`#o${i}_${j}`).classList.toggle('on',on);const b=$(`#o${i}_${j} button`);b.setAttribute('aria-pressed',on);if(!b.disabled)b.lastElementChild.textContent=on?'已选':'选'});
+$(`[data-n="${i}"]`).setAttribute('aria-pressed',p==='none');const s=$('#s'+i),l=label(i);s.textContent=l==='待定'?l:l.startsWith('合并')?'合并':l;s.className=l==='待定'?'':'done';const n=$('#n'+i);if(n.value!==(S.n[i]||''))n.value=S.n[i]||''});
+A.forEach((_,i)=>{const b=$(`[data-a="${i}"]`),on=S.a.includes(i);b.setAttribute('aria-pressed',on);b.textContent=on?'已标异议':'有异议'});
+document.body.classList.toggle('noadv',S.hide);$('#tog').textContent=S.hide?'显示建议':'隐藏建议';$('#tog').setAttribute('aria-pressed',S.hide);
+$('#prog').textContent=`已定 ${done()} / ${T.length}`+(S.a.length?`，共识异议 ${S.a.length}`:'');$('#out').value=md()};
+const flash=(b,t)=>{const o=b.dataset.o||(b.dataset.o=b.textContent);b.textContent=t;setTimeout(()=>b.textContent=o,1600)};
+document.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;const d=b.dataset;
+if(d.v!==undefined){let p=Array.isArray(S.p[d.t])?S.p[d.t]:[];const j=+d.v;S.p[d.t]=p.includes(j)?p.filter(x=>x!==j):[...p,j].sort()}
+else if(d.n!==undefined)S.p[d.n]=S.p[d.n]==='none'?[]:'none';
+else if(d.a!==undefined){const j=+d.a;S.a=S.a.includes(j)?S.a.filter(x=>x!==j):[...S.a,j].sort()}
+else if(d.r!==undefined){const r=T[d.r].r,old=(S.n[d.r]||'').trim();S.p[d.r]=[...r[0]];if(!old.includes(r[2]))S.n[d.r]=old?old+'\n'+r[2]:r[2]}
+else if(b.id==='tog')S.hide=!S.hide;
+else if(b.id==='clear'){if(!confirm('清空全部选择和备注？此操作无法撤销。'))return;S=blank()}
+else if(b.id==='copy'){try{await navigator.clipboard.writeText(md());flash(b,'已复制')}catch(e){$('#out').focus();$('#out').select();flash(b,document.execCommand('copy')?'已复制':'请手动复制')}return}
+else if(b.id==='dl'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md()],{type:'text/markdown;charset=utf-8'}));a.download='中国宏观框架-收敛决定清单.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);return}
+else return;save();draw()});
+document.addEventListener('input',ev=>{const i=ev.target.dataset.note;if(i===undefined)return;S.n[i]=ev.target.value;save();draw()});
+draw();
+}
+</script>
+</body>
+</html>
