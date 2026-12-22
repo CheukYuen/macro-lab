@@ -1,0 +1,67 @@
+{
+ "run_id": "20261222-ledger-opus",
+ "experiment": "cn/2026-12-19-cn-macro-trial",
+ "data_source": "ledger",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-16（台账存档版本）",
+ "inputs": [
+  "experiments/cross/2026-12-15-source-check/reports/*.csv",
+  "../20261219-ledger/panel_*.csv"
+ ],
+ "requests": "未联网、未新取数。",
+ "steps": [
+  "1 准备隔离输入包：原始数据、台账、不含结论的口径说明",
+  "2 全新上下文的子代理独立选题、计算、写稿。未提供 HANDOFF、各版框架、前两份试写和讲座，也未提供 v0.4-opus 框架稿",
+  "3 主会话核验初稿：隐含盈利（点位/市盈率）在非财报日随股价变动，2026 年斜率约 0.4，初稿标题结论不成立，退回",
+  "4 子代理用四种办法剔除失真，主线与评级改向",
+  "5 主会话独立重算实收分红，结果吻合；把沪深300评级把握由中等改为偏低，删去“互相印证”，补上实收分红较一年前少 4.0%"
+ ],
+ "limits": [
+  "隔离靠任务要求，不是技术隔离。子代理环境自动带入 AGENTS.md、几条提交标题和用户与主会话的部分对话，自报未见旧稿结论",
+  "指数点位与市盈率加权口径不同属推断，没有核对编制方法原文",
+  "修正后的利润属于市盈率那一篮子股票，按指数权重计算的利润没有数据",
+  "实收分红滞后，三季报下修要到 2027 年夏天才体现",
+  "便宜能带来超额收益的历史证据只有两三段独立样本",
+  "三季报利润下修的原因未查明；Wind 月度估值算法未确认；中证红利没有全收益序列",
+  "存档版本数据，未还原历史首发值；历史检验为探索性质，未事先登记"
+ ],
+ "failures": "初稿“沪深300四季度跌了8%，却没有变便宜”因度量失真撤回。另有候选“指数利润跟着股价走”因样本外不成立淘汰，见 candidates.md。",
+ "raw": [],
+ "outputs": [
+  {
+   "path": "calc.py",
+   "sha256": "0c764a075e048a0a6673cb5443c985be234845f96fe4af03efb790fe0d0693aa",
+   "bytes": 28552
+  },
+  {
+   "path": "numbers.csv",
+   "sha256": "dc0c50004ebc1db25e6badac69c6571eaa88fad88129ee09bf971da87db60eec",
+   "bytes": 34028
+  },
+  {
+   "path": "candidates.md",
+   "sha256": "9d884dd2b4702c11a58cd0157b440e26ac8d1aea98a1fb9dc1e4143a872630b2",
+   "bytes": 5363
+  },
+  {
+   "path": "口径说明.md",
+   "sha256": "350cb81b30540fc6250a19b7f5b07da8dbecfc44cc0adbadcdab44def9b59b9b",
+   "bytes": 2381
+  },
+  {
+   "path": "check_distortion.py",
+   "sha256": "44ae1255373e2d4db200b35efa68c51866666c34afd2ef51a25cbf30cf70b84b",
+   "bytes": 2140
+  },
+  {
+   "path": "check_dividend.py",
+   "sha256": "816e913a4a579c033ff9d852c9b070f18f87be504400ce85821c6c6e8894ad6e",
+   "bytes": 1872
+  },
+  {
+   "path": "../../reports/中国宏观分析试写-202612-v0.4-opus-台账.md",
+   "sha256": "e766eeb077a08efcaecf2da4fbc90e69d0b0e7d3a63c8a140407920ebcda9a84",
+   "bytes": 14408
+  }
+ ]
+}
