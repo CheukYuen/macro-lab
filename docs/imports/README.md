@@ -9,5 +9,6 @@
 | `codex-global-macro-allocation-20261014/` | invest-lab `docs/designs/global-macro-allocation/`、`runs/macro-allocation-design-20261014/`（均未提交） | 复制后从 invest-lab 删除 | Codex 会话的全球宏观与大类资产配置详细设计（6 份）及运行记录 | proposed，待用户审阅。见 `IMPORT.md` |
 | `multi-model-cn-allocation-202608/` | `/Users/leon/Stock/macro`，提交 `6a83f61`（2026-08-04） | 从 Git HEAD 导出；原仓库保留 | 五个模型回答同一提问："股债商大类分析在中国是否有用" | 原提问未存档。见 `IMPORT.md` |
 | `youtube-jinweiping-20261214/` | YouTube `IEwOJB9YTfQ`（2026-12-14 上传，ACCA 2026 粤港澳大湾区 CFO 峰会） | Gemini API 分段直读 + `yt-dlp`/`ffmpeg` 抽 22 张 1080p 关键帧压缩存档（原视频未入库） | 靳卫萍《宏观地缘与经济周期》全片无断档宏观与 AI 政治经济总结、22 张关键图表及与 v0.3 框架映射 | 外部候选参考，经验规律标为待验证假设。见 `IMPORT.md` |
+| `bilibili-xingziqiang-20261221/` | Bilibili `BV1fTUZzYEgn`（2026-12-21 发布，大摩闭门会 44 分 43 秒，无 PPT） | `yt-dlp` 临时拉取纯音频（未入库）+ Gemini File API（`gemini-3-flash-preview`）分段直读及二轮交叉核听 | 邢自强、蔡志鹏、Steven《2026 收官宏观策略谈》全片深度总结（美 AI 反思、1.3 万亿顺差与新兴市场、11 月数据/财政/消费税、美芯片三法案、地产深度拆解）及与 v0.3/v0.4-astra 框架映射 | 外部候选参考，预测与归因标为待验证假设。见 `IMPORT.md` |
 
 文件逐一核对：迁入的 1670 个文件（含 `.agents/skills/` 与 `skills-lock.json`），SHA-256 与来源一致。
