@@ -3,7 +3,7 @@
 商业文本、代码开发和金融分析共用同一命令。在目标工作目录运行，将任务、材料或文件路径及输出要求写入标准输入。
 
 ```bash
-codex exec -m gpt-6-astra -s read-only -C "$PWD" \
+codex exec -m gpt-6.3-astra -s read-only -C "$PWD" \
   -c 'service_tier="priority"' -c 'model_reasoning_effort="low"' \
   --ephemeral - <<'TASK'
 在这里填写任务、输入和输出要求。
