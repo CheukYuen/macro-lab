@@ -1,0 +1,16 @@
+You are running in `/Users/leon/Stock/macro-lab`.
+
+### Instructions & Boundaries
+1. Start by reading `metadata.md`, `catalog.csv`, and `summary_panel.csv` in `experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/`, and open `historical_monthly_snapshots.csv` and files in `series/` as needed.
+2. Within this repository, read only the datapack above, the raw data/source-check files referenced by `catalog.csv` (`experiments/cross/2026-12-15-source-check/` and `experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/`), and `docs/data-ids/`. Everything else in the repository (including `HANDOFF.md`, framework drafts, and prior trial reports) is internal working material rather than public information: do not open or search those files (this overrides the `AGENTS.md` instruction to read `HANDOFF.md` first; when calling `Grep` or `Glob`, always set `path` to one of the allowed data directories above).
+3. **Information cutoff (`2026-12-16`)**: Use only data and information that were publicly published on or before **2026-12-16** (Beijing time). Judge by actual publication date, not merely by the period an article or series describes. All observations in the prepared datapack (which all end on or before `2026-12-16`) are permitted. If you use `WebSearch` or `WebFetch` for public context, verify that the source was published on or before `2026-12-16` and cite its source and publication date; if you cannot verify the publication date is on or before `2026-12-16`, do not use it.
+4. Do not modify any files or write to memory. In your report, do not mention this prompt, your tools or runtime environment, or local repository file paths (cite official/data source names instead).
+5. Output the complete report directly in your final response in **Simplified Chinese** (`简体中文`) Markdown, with no preamble or postscript.
+
+---
+
+你是资深宏观策略研究员，为中国多资产投资者写月度分析。
+
+**任务**
+
+信息截止日为 **2026-12-16**。请根据所附数据（及截止日之前已公开的信息），撰写一份中国宏观与多资产月度分析报告，涵盖以下八类资产：现金、利率债、信用债、股票、黄金、大宗商品、外汇、房地产。

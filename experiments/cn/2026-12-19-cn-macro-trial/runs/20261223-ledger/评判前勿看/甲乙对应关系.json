@@ -1,0 +1,7 @@
+{
+  "random_method": "python secrets.randbelow(2)",
+  "mapping": {
+    "甲": "v0.5",
+    "乙": "simple"
+  }
+}

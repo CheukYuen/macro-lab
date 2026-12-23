@@ -1,0 +1,179 @@
+{
+ "run_id": "20261223-ledger",
+ "experiment": "cn/2026-12-19-cn-macro-trial",
+ "data_source": "ledger",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-16（台账存档及 2026-12-23 补齐至 2026-12-15 的 10 条日线，加截止日及以前已公开信息）",
+ "models_used": {
+  "architect": "Gemini Carbon (High)",
+  "step1_plan_review_opus": {
+   "model": "claude-opus-5-6",
+   "effort": "max"
+  },
+  "step1_plan_review_codex": {
+   "model": "gpt-6.3-astra",
+   "reasoning_effort": "max"
+  },
+  "step2a_ledger_audit_gemini": {
+   "model": "gemini-4-neon-medium"
+  },
+  "step2b_build_datapack_opus": {
+   "model": "claude-opus-5-6",
+   "effort": "high"
+  },
+  "step2c_datapack_verify_gemini": {
+   "model": "gemini-4-neon-medium"
+  },
+  "step3_report_writing_both_variants_opus": {
+   "model": "claude-opus-5-6",
+   "effort": "max",
+   "web_submodel_invoked_by_claude_cli": "claude-haiku-5-5"
+  },
+  "step4_report_number_check_gemini": {
+   "model": "gemini-4-neon-medium"
+  },
+  "step5a_reasoning_critique_codex": {
+   "model": "gpt-6.3-astra",
+   "reasoning_effort": "max"
+  },
+  "step5b_outside_repo_blind_selection_codex": {
+   "model": "gpt-6.3-astra",
+   "reasoning_effort": "max",
+   "flags": "--skip-git-repo-check"
+  }
+ },
+ "inputs": [
+  "experiments/cross/2026-12-15-source-check/reports/数据台账.csv",
+  "experiments/cross/2026-12-15-source-check/reports/补充-choice.md",
+  "experiments/cross/2026-12-15-source-check/reports/*.csv",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-*/raw/*.json",
+  "experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json"
+ ],
+ "requests": "数据包离线整理自本地存档（未新调取行情接口）；两版写作会话开放 WebSearch 与 WebFetch，仅允许引用公开发布日期 <= 2026-12-16 的外部信息。",
+ "steps": [
+  "1 架构师起草数据包规格与两版提示词，独立顾问 Opus (max) 与 Codex (max) 并行审阅，架构师记录采纳取舍并定稿",
+  "2 Gemini (gemini-4-neon-medium) 盘点更新后台账与 61 个底层文件；独立 Opus (high) 编写 build_datapack.py 生成 226 条序列数据包；Gemini 独立复核 71 条跨模块序列全量历史点 PASS",
+  "3 两个独立 Opus (max) 会话在仓库根目录同步撰写简单版与新版报告（两版完稿前原稿均暂存仓库外，审计确认零读取内部旧报告或框架文件、零越界引用 12-16 之后信息）",
+  "4 随机抽签编为甲、乙（映射单独封存于 评判前勿看/甲乙对应关系.json），Gemini (gemini-4-neon-medium) 编程复核两版全部数字，仅按最小字面原则修正核实确凿的数字/所属期笔误",
+  "5 两个全新 Codex (max) 会话分别执行推理盲审（最弱一环与最强反证）和仓库外独立盲选（--skip-git-repo-check），连同原稿、提示词与会话执行日志一并封存于 评判前勿看/"
+ ],
+ "limits": [
+  "每版仅单次生成，含单次采样随机性；提示词与代码环境同时变化，用于检验完整方案的实用性而非单因子拆分归因",
+  "数据包基于存档快照，未还原逐期历史首发值；港股估值、REITs、外汇掉期点、11-12 月财政收支与分地区低等级城投利差等在存档中缺失，详见 数据缺口清单.md",
+  "暴露版本归属的提示词、未改原稿、计算脚本、会话流式日志及评审意见均封存于 评判前勿看/，未列入本清单 outputs 以免通过原稿字节数反推甲乙"
+ ],
+ "failures": "无失败调用。初次测试 Claude WebSearch/WebFetch 时发现 --permission-mode dontAsk 默认拒绝联网工具，显式配置 --allowedTools 后复测通过并在正式会话中零拒绝运行。",
+ "raw": [],
+ "outputs": [
+  {
+   "path": "build_datapack.py",
+   "sha256": "2e0e9b3a80471af82327aef63e6894dfbaceb33d2219650ca947497ad64a9d01",
+   "bytes": 46024
+  },
+  {
+   "path": "write_manifest.py",
+   "sha256": "492069e07b03bbc1fd58784f6e5b83fa8d3e1a3089211f6779dd44e1847875ec",
+   "bytes": 5333
+  },
+  {
+   "path": "datapack/metadata.md",
+   "sha256": "08cc0ed520ae3b5285be6f01fa1e9f45e1dfc5b8d4f177a77b605c9986875b64",
+   "bytes": 11146
+  },
+  {
+   "path": "datapack/catalog.csv",
+   "sha256": "ce8cc58631de8256c62f635e28f66a73f759298c2dc747c769558465368d224b",
+   "bytes": 51993
+  },
+  {
+   "path": "datapack/summary_panel.csv",
+   "sha256": "1ddba8ab6d228766381116ab833f53b812f67008dda73e3305c7ca4158b0ec43",
+   "bytes": 76054
+  },
+  {
+   "path": "datapack/historical_monthly_snapshots.csv",
+   "sha256": "78588c0ef4ed80b88bb72e392162debd70bbec001990ccf455d8e49ea096227a",
+   "bytes": 87654
+  },
+  {
+   "path": "datapack/series/01_growth_labor.csv",
+   "sha256": "09829cbbf939cfebcec091878d79d9d271ffe0861073ec19b135a72bc937c16a",
+   "bytes": 44185
+  },
+  {
+   "path": "datapack/series/02_prices_pmi.csv",
+   "sha256": "d806c9e235d83d48e9f76d9111eac0c70b82178de0bf3d310a5cabfa5d830688",
+   "bytes": 42627
+  },
+  {
+   "path": "datapack/series/03_investment_property.csv",
+   "sha256": "9fe6bc31887e301d3f7479329d51b5ffb47085a1ffe54b5830f9131784174e02",
+   "bytes": 55750
+  },
+  {
+   "path": "datapack/series/04_fiscal_govbond.csv",
+   "sha256": "4d150f050e098424bcbe280eb40174022624ba2ec9edf0edc4cfb3c390c54731",
+   "bytes": 38812
+  },
+  {
+   "path": "datapack/series/05_money_credit.csv",
+   "sha256": "d51885eba5870b6a54a2ecb5491023694b3c5ae312f7f8445832924e873802e5",
+   "bytes": 106511
+  },
+  {
+   "path": "datapack/series/06_policy_liquidity.csv",
+   "sha256": "7debb62a321dd8a851572869cd7e2f23d6deafe0d212c57f82d328648b874339",
+   "bytes": 202973
+  },
+  {
+   "path": "datapack/series/07_bonds_spreads.csv",
+   "sha256": "172de6244662b02a5d028d3d8f7ad98522e0cd62aa9897f705bcead7c39ac80d",
+   "bytes": 2356289
+  },
+  {
+   "path": "datapack/series/08_equities_valuation.csv",
+   "sha256": "b7d1d98ce9c774199735cfc548121a07992cdf4e9392047b06e4fcb64d3d60be",
+   "bytes": 3126866
+  },
+  {
+   "path": "datapack/series/09_fx_overseas.csv",
+   "sha256": "bef33ff3243223b30282f1a7564c48f04b6bb0128293c70908748d004dd0e706",
+   "bytes": 1514970
+  },
+  {
+   "path": "datapack/series/10_commodities_gold.csv",
+   "sha256": "928e8bb6b1f641ef30d90bf21534bbfc1a4122af00b54363e709d1e292e32483",
+   "bytes": 2729673
+  },
+  {
+   "path": "datapack/series/11_housing_70cities_panel.csv",
+   "sha256": "01dc6e7feef9850fa4e0207f131c45a249048abf5340a9ce9a56af89b1b35ebc",
+   "bytes": 666675
+  },
+  {
+   "path": "datapack_check.md",
+   "sha256": "6aee8f3dc9963f48272ee2e7766845de9dac06bd4218869f370fb341e8c6928b",
+   "bytes": 12415
+  },
+  {
+   "path": "数字核对结果-甲乙.md",
+   "sha256": "534aab2e7695edafb20a458936606b04c7677f2399099063e15951295a8238f1",
+   "bytes": 7284
+  },
+  {
+   "path": "数据缺口清单.md",
+   "sha256": "689721dd3e885ee2302c5b57b462f750ad7cd2b78c2f8958aa591111fccb1ac8",
+   "bytes": 5945
+  },
+  {
+   "path": "../../reports/中国宏观分析试写-202612-盲测甲-台账.md",
+   "sha256": "140b00bac60be46ae28645f4ad411e68a8e5b6362a8b17f36b6b1006f26b71b4",
+   "bytes": 39685
+  },
+  {
+   "path": "../../reports/中国宏观分析试写-202612-盲测乙-台账.md",
+   "sha256": "ef0033c0de0308e3f856743e47e91c237e5d370e89107184a915042212a442ae",
+   "bytes": 18420
+  }
+ ]
+}

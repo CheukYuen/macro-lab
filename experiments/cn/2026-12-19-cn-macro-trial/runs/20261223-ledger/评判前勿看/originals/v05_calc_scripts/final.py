@@ -1,0 +1,33 @@
+import sys; sys.path.insert(0,'/tmp/macrolab_calc')
+import numpy as np, pandas as pd, dp, re
+s=open('/tmp/macrolab_calc/scen.py',encoding='utf-8').read()
+s=s.replace("'恒指−沪深300': (0, -3, 0), '红利−沪深300': (-1, 12, -14), '科创50−沪深300': (-4, -18, 10), '黄金−现金': (3, 12, -10), '沪铜−现金': (-1, -20, 16), 'REITs−现金': (3, -2, -1)",
+            "'恒指−沪深300': (0, -2, 1), '红利−沪深300': (-1, 11, -14), '科创50−沪深300': (-4, -18, 10), '黄金−现金': (3, 11, -11), '沪铜−现金': (2, -20, 16), 'REITs−现金': (3, -3, -1)")
+exec(compile(s,'scen','exec'))
+print('---- 利率隐含 ----')
+y1,y10,omo=dp.s('S127'),dp.s('S131'),dp.s('S117')
+z=pd.concat([y1,y10,omo],axis=1,keys=['a','b','o'],sort=True).dropna(); a=(z.a-z.o)*100; t=(z.b-z.o)*100
+print('1Y-7天: 现(按7天1.40) -32.0 分位',round((a<=-32).mean()*100,1),'中位',round(a.median(),1),'; 10Y-7天 现10.1 分位',round((t<=10.1).mean()*100,1),'中位',round(t.median(),1))
+print('---- 芯片涨价对出口贡献 ----')
+ic,ex=26116,288754; ic0=ic/2.026; ex0=ex/1.181; vol=.031
+for v in (.024,.032): print('数量',v,'价格贡献额',round(ic-ic0*(1+v)),'占出口增量',round((ic-ic0*(1+v))/(ex-ex0)*100,1),'贡献pp',round((ic-ic0*(1+v))/ex0*100,1))
+print('11月IC单价(美元) 同比',round((2.221/1.024-1)*100,1),' 1-10月(人民币)',round((2.019/1.032-1)*100,1))
+print('---- 财政三角核对 ----'); print('政府债净融资变动(1-11月)',127843-131536,'广义赤字变动(1-10月)',-12760,'差',-3693+12760,' 财政存款多增',30600-20400)
+print('GDP 近4季(亿)',dp.s('S009').iloc[-4:].sum(),' 差额/GDP%',round((-3693+12760)/dp.s('S009').iloc[-4:].sum()*100,2))
+print('企业中长贷 10-11月', 1600+4600, '去年', 300+1700)
+print('政府债占1-11月社融增量',round(127843/302145*100,1))
+print('股票融资 同比',round((5895/4203-1)*100,1))
+print('300TR 目标', round(6016.46*1.013925,1))
+print('REITs 产权类分派率约', round(1.52+3.42,2), ' 储备/市值', round((396+606)/2420*100,1))
+print('工业: 应收账款10.5 存货12.0 营收6.7')
+tr=dp.s('S149'); 
+print('CSI300 2026 高点', tr.loc['2026'].max(), tr.loc['2026'].idxmax().date())
+hs=dp.s('S191'); print('PMI新出口', dp.s('S026').iloc[-1])
+d=dp.s('S206'); c=dp.s('S195'); print('CFETS 10-30→12-11', c.loc['2026-10-30'], c.iloc[-1], round((c.iloc[-1]/c.loc['2026-10-30']-1)*100,1))
+u=dp.s('S202'); f=dp.s('S199'); print('US2Y',u.iloc[-1],'EFFR',f.iloc[-1], 'US10Y', dp.s('S201').iloc[-1], 'TIPS', dp.s('S200').iloc[-1])
+h=dp.housing(); m=h[h.series_id=='S050'].pivot(index='期标',columns='城市',values='数值'); l=m.iloc[-1]; print('11月 上涨/持平/下跌',(l>0).sum(),(l==0).sum(),(l<0).sum(), '上涨城市', l[l>0].to_dict())
+e=dp.panel(['S005','S006'],['ex','im']); print(e.iloc[-8:].to_string())
+r=dp.s('S008'); print('城镇实际收入', r.iloc[-1], '全国', dp.s('S012').iloc[-1])
+print('产能利用率', dp.s('S037').iloc[-1], '去年同期', dp.s('S037').loc['2025-09-01'])
+print('中债新综合财富 近12个月', round((dp.s('S178').iloc[-1]/dp.s('S178').loc['2025-11-01']-1)*100,2))
+print('股债相关', dp.s('S179').iloc[-1], dp.s('S180').iloc[-1])

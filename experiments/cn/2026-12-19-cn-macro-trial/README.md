@@ -46,6 +46,7 @@
 | ledger | [md](reports/中国宏观分析试写-202612-台账.md) · [html 展示页](reports/中国宏观分析试写-202612-台账.html) | [runs/20261219-ledger](runs/20261219-ledger/run_manifest.json) | 台账证据文件离线抽取 | 多模型分工，见下 |
 | v0.4-astra | [md](reports/中国宏观分析试写-202612-v0.4-astra-台账.md) · [离线阅读与试算](reports/中国宏观分析试写-202612-v0.4-astra-台账.html) · [版本对比](reports/第1期版本对比-v0.3与v0.4-astra-台账.md) | [runs/20261220-ledger-astra](runs/20261220-ledger-astra/run_manifest.json) | 原 82 条序列，无新增行情 | DONE_WITH_LIMITS，含主观概率与压力测试 |
 | v0.4-opus | [md](reports/中国宏观分析试写-202612-v0.4-opus-台账.md) | [runs/20261222-ledger-opus](runs/20261222-ledger-opus/run_manifest.json) | 同一存档，另用估值与全收益序列 | DONE_WITH_LIMITS，独立选题，含相对评级与可结算预测 |
+| 20261223-blind | [盲测甲](reports/中国宏观分析试写-202612-盲测甲-台账.md) · [盲测乙](reports/中国宏观分析试写-202612-盲测乙-台账.md) | [runs/20261223-ledger](runs/20261223-ledger/run_manifest.json) | 226 条台账标准化数据包（含 12-23 补采行情）+ 截止日前公开信息 | DONE_WITH_LIMITS，同模型同强度双版隐名评判（[数字核对](runs/20261223-ledger/数字核对结果-甲乙.md) · [缺口清单](runs/20261223-ledger/数据缺口清单.md)；原稿、提示词与评审封存于 `评判前勿看/`） |
 
 ## v0.4-astra 复核与复现
 
