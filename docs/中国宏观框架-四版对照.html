@@ -43,6 +43,9 @@ button:disabled{cursor:default;color:var(--mute)}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .ev,.adv{padding:12px 14px;margin:10px 0;font-size:15px}.ev{border:1px dashed var(--mute)}
 .adv{background:light-dark(#f6e4de,#3a231c)}.adv button{margin-top:8px}
+.ok{display:inline-block;background:var(--pick);color:var(--pickink);font-size:13px;font-weight:700;line-height:1.5;padding:0 7px;white-space:nowrap}
+h3 .ok{margin-left:8px;vertical-align:3px}nav .ok{align-self:flex-start;margin:3px 0 0 auto;font-size:12px;padding:0 5px}nav .ok,nav i{flex:none}
+.dec{border-left:5px solid var(--pick);background:var(--soft);padding:12px 14px;margin:12px 0}.dec p{margin:0}.dec button{margin-top:8px;font-size:15px}
 .noadv .adv,.noadv .advnote{display:none}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}.row label{flex:1 1 300px;font-size:14px}
 textarea{width:100%;min-height:48px;background:var(--soft);border:1px solid var(--line);padding:9px 11px;font-size:16px;resize:vertical;display:block}
@@ -57,7 +60,7 @@ textarea{width:100%;min-height:48px;background:var(--soft);border:1px solid var(
 #warn{background:#b5301a;color:#fff;padding:10px 16px}
 @media(max-width:1080px){.cols{grid-template-columns:minmax(0,1fr)}nav{position:static;columns:2}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){nav{columns:1}.opts,.agree{grid-template-columns:minmax(0,1fr)}.topic{padding:18px 14px}body{padding-bottom:140px}.bar b{width:100%}}
-@media print{.bar,nav,.adv button{display:none}.cols{display:block}body{padding:0}}
+@media print{.bar,nav,.adv button,.dec button{display:none}.cols{display:block}body{padding:0}}
 </style>
 </head>
 <body>
@@ -74,8 +77,8 @@ textarea{width:100%;min-height:48px;background:var(--soft);border:1px solid var(
 <div class="agree" id="agr"></div>
 
 <h2 id="topics">逐项拍板</h2>
-<p class="lead">点版本名称选定，选两版以上即为合并。没有选择的算待定。</p>
-<p class="mute advnote">浅红底色是我的建议，不是原文。opus 稿由与我同款的模型参与撰写，我的建议可能因此偏向它，请留意。</p>
+<p class="lead"><strong id="conf"></strong>，标题旁有“✓ 已定”。其余的点版本名称选定，选两版以上即为合并。“都不要”表示不采用任何一版的固定规则。没有选择的算待定。</p>
+<p class="mute advnote">浅红底色是我的建议，不是原文，2026-12-23 已按后续讨论更新，只出现在还没定的项里。完整取舍见<a href="%E4%B8%AD%E5%9B%BD%E5%AE%8F%E8%A7%82%E6%A1%86%E6%9E%B6-%E6%94%B6%E6%95%9B%E6%96%B9%E6%A1%88.md">收敛方案</a>。opus 稿由与我同款的模型参与撰写，我的建议可能因此偏向它，请留意。</p>
 <div class="cols"><nav id="nav" aria-label="议题"></nav><div id="list"></div></div>
 
 <h2 id="trials">同一期试写，结论差在哪里</h2>
@@ -117,58 +120,74 @@ const A=[
 $('#agr').innerHTML=A.map((a,i)=>`<div><b>${a[0]}</b><p>${a[1]}</p><button data-a="${i}" aria-pressed="false">有异议</button></div>`).join('');
 
 // s: 四版立场 [文字, 出处]；null 表示未涉及。r: 建议 [选中的版本, 文字, 填入备注]
+// d: 你已确认的决定（纯文字，可选）。标注一项只需加这个字段；有 d 时不再显示 r 的文字，填入备注也改用 d。
 const T=[
 {g:'范围',t:'研究期限',k:'真冲突，此前已定',q:'中期看多远？这决定预测的结算日和评级有效期。',
+d:'1–3 个月、6–12 个月、3–5 年，以 6–12 个月为核心，只有它给资产结论；评价日统一为 12 个月。',
 s:[['1–3 个月、<strong>6–12 个月</strong>、3–5 年，中期为核心。','开头'],['1–6 个月、<strong>6–24 个月</strong>、3–10 年。默认 12 个月为主评价日，3 个月先核查。','1.2 节'],['沿用 v0.3 的三档期限。','2.2、3.2 节'],['沿用 v0.3 的三档期限，并写明每档不能做什么。','2.3 节']],
 e:'你在 12 月 16 日确认了 6–12 个月为核心。astra 的期限是后来获准的独立试用，没有替代原决定。',
-r:[[0,1],'期限用 v0.3，再借 astra 的“单一主评价日”。只写区间，到期时容易挑对自己有利的日子结算。','期限用 v0.3 的 1–3 个月、6–12 个月、3–5 年；借用 astra 的单一主评价日。']},
+r:[[0,1],'<strong>已定。</strong>期限维持此前决定，只有 6–12 个月给资产结论。评价日统一为 12 个月，取自 astra 的“单一主评价日”，避免到期时挑日子结算。','已定：1–3 个月、6–12 个月、3–5 年，只有 6–12 个月给资产结论；评价日统一为 12 个月。']},
 {g:'范围',t:'机构一致预期',k:'真冲突，此前已定',q:'要不要收集机构预测，用来计算“预期差”？',
+d:'不用机构预期。改看市场价格是否已经反映（price in）。',
 s:[['排除机构预期、预期差和替代预测。','6.3 节'],['有同口径、带时间戳的预测快照才计算预期差，缺快照不倒填。','4.3 节'],['明确不依赖机构一致预期。','开头'],['不纳入，理由是与已定的数据范围冲突。改用盈亏平衡点。','2.2 节']],
 e:'你在 12 月 15 日决定不纳入。astra 获准研究预期差，但至今没有建立预期库。',
-r:[[3],'维持不纳入。“现在的价格能承受多大坏变化”不需要机构预测，也能回答大部分定价问题。','不纳入机构一致预期，用盈亏平衡点代替预期差。']},
+r:[[0,2,3],'维持不纳入。“现在的价格能承受多大坏变化”不需要机构预测，也能回答大部分定价问题。','不纳入机构一致预期，用盈亏平衡点代替预期差。']},
 {g:'范围',t:'每期报告的写法',k:'可以合并',q:'正文按模块写全，还是只写最重要的矛盾？',
+d:'一份通用分析，再分别推导各项结论。首页用 astra，正文顺序用 opus，底表用 carbon。',
 s:[['十一行分析表逐项填写，开头三句话。覆盖最全。','第 8 节'],['首页只放一个分歧，正文两到三条传导链，其余进附表。','第 7 节'],['一到两个主矛盾，深挖二到四个议题，全模块进底表。','1.2、第 7 节'],['一个主要矛盾，展开两到三个模块，依次写情景、评级和复盘。正文三到四页。','3.1、第 7 节']],
-r:[[1,3],'用 opus 的章节顺序，首页采用 astra 的要求：一项选择、一项不做的事、一项会让判断改变的观察。v0.3 的全表留作底表。','章节顺序用 opus，首页写法用 astra，v0.3 的分析表留作底表。']},
+r:[[1,2,3],'<strong>已定。</strong>首页用 astra，正文顺序用 opus，底表用 carbon。主体是一份通用分析，再分别推导各项结论，不设一个主矛盾，也不写综合方向。','已定：首页用 astra，正文顺序用 opus，底表用 carbon；一份通用分析，再分别推导各项结论。']},
 {g:'分析',t:'增长分化怎么看',k:'真冲突',q:'外需强、内需弱时，能不能把两边的增速直接相减？',
+d:'交给模型判断，四版方法作参考。',
 s:[['看改善扩散到哪些部门，区分局部修复与广泛回升，不分两组。','2.1、6.1 节'],['看强度、广度、分配和扩散，并追问谁先支出。分组要固定，单次背离不算证据。','2.2、2.4 节'],['强制分上轨与下轨，计算出口减社零等“剪刀差”，据此定性。','2.1 节'],['两组名单事先固定，各报水平和方向。差值大小没有直接经济含义。','3.2 节检查一']],
 e:'carbon 用设备购置累计同比减地产投资累计同比，得到 30.6 个百分点。但它自己的第 1.2 节也禁止累计同比直接相减。',
-r:[[1,3],'固定两组名单，用 astra 的方法追踪增长是否传到第二个部门。剪刀差最多用来画图，不用来定性。','两组名单固定，各报水平和方向；追踪回款、工资和消费是否跟进；不用增速差值定性。']},
+r:['none','<strong>已定：不设固定规则，交给模型判断。</strong>四版方法只作参考。提醒模型：各指标统计范围不同，增速相减不能直接当作分化程度。','已定：交给模型判断，四版方法作参考。']},
 {g:'分析',t:'库存信号',k:'真冲突',q:'生产跑在订单前面时，要不要自动发出“被动累库”预警？',
+d:'交给模型判断，不设自动预警。',
 s:[['看新订单减库存，并拆开两项。四种阶段须由实际销售和存货确认。','3.2 节'],['差值同样要拆开。排产强于订单且周转恶化时，不能确认主动补库。','2.1、8.3 节'],['生产减新订单大于 1 点，且库存差连续收窄、库存回升、PPI 环比转负，就发预警，实物待核。','2.2 节'],['新订单、生产、库存三项原值同列，只写候选阶段。单月信号等下一次发布再升级。','3.2 节检查二']],
 e:'我用存档 PMI 数了一遍：71 个月里有 39 个月“生产减新订单”超过 1 点，单用这一条几乎没有筛选力。加上库存差连续两月收窄、库存回升、订单低于 50 而生产高于 50，只剩 6 个月。这里没有计入 PPI 条件，也没有检验预警后是否真的累库。',
-r:[[3],'日常用 opus 的三项原值。carbon 的组合条件留作待检验的假设，有了实际存货数据再决定是否启用。','日常写法用 opus；carbon 的组合预警登记为假设，用实际存货检验后再定。']},
+r:['none','<strong>已定：不设固定规则，也不设自动预警，交给模型判断。</strong>提醒模型：“生产减新订单”超过 1 点很常见。','已定：交给模型判断，不设自动预警。']},
 {g:'分析',t:'实际利率',k:'可以合并',q:'借钱到底贵不贵，对谁贵？',
+d:'交给模型判断，四版方法作参考。',
 s:[null,null,['居民、工业企业、债券市场分开计算。假设居民和传统企业的实际成本仍在 2%–3% 以上。','2.3 节穿透一'],['同样分三类主体，但居民与企业分开检验，PPI 同比和环比都要列。能改善预测才算有解释力。','1.2、3.2 节']],
 e:'v0.3 只把实际新发贷款利率列为待补。astra 没有设专门的分部门算法。按 2026-11 读数，1 年期 LPR 减核心 CPI 为 2.20%，减 PPI 同比则为 −2.30%，换个价格口径，符号就反了。',
-r:[[2,3],'分主体的思路来自 carbon，检验方式用 opus。拿到新发放贷款利率之前，只作背景，不作主结论。','分主体计算用 carbon，检验标准用 opus；新发放贷款利率补齐前只作背景。']},
+r:['none','<strong>已定：不设固定规则，交给模型判断。</strong>carbon 和 opus 的分主体算法作参考。提醒模型：先说明对谁、用哪种利率和价格。','已定：交给模型判断，写明主体和价格口径。']},
 {g:'分析',t:'政策预测',k:'程度不同',q:'要不要预测政府会怎么做？能写到多确定？',
+d:'交给模型判断，四版方法作参考。',
 s:[['只登记公告、生效和实施，不预测政策行为。','5.2 节'],['按公告、额度、使用、支付、受益人行为五步记录。同时写竞争解释，不代写决策者动机。','第 3 节'],['提出“双轨反应函数”：总量达标时，全面刺激的紧迫性偏低。','3.1 节'],['把同一假设写成命题，预先定义前提、“广覆盖”和放弃条件。','4.3 节']],
-r:[[1,3],'命题用 opus 的写法，证据边界用 astra。carbon 的假设是命题的来源，但它对战略意图的描述目前难以证伪，不宜当作前提。','用 opus 的可检验命题，加 astra 的五步记录和竞争解释；不把决策者意图当作前提。']},
+r:['none','<strong>已定：不设固定规则，交给模型判断。</strong>提醒模型：公告额度、实际使用和最终支付是三件事。','已定：交给模型判断，区分公告、使用和支付。']},
 {g:'预测与配置',t:'情景与概率',k:'真冲突',q:'未来结果怎么划分，要不要写出概率？',
+d:'情景由模型选。情景和预测都写概率，预测要到期能判对错。',
 s:[['一个主情景加替代情景，不写概率。','第 6、8 节'],['两个结果划出四格，互不重叠。代理量每期选定，写主观概率并计分。','第 4 节'],['一个基准加两个跳变情景，由 S1–S3 开关触发。只说“概率最高”，不写数字。','3.2 节'],['固定用新出口订单和服务业活动，与上年同期三个月合计比较。先列历史频率，再写概率。','4.1–4.2 节']],
 e:'opus 要求首次使用前先算历史频率，我算了。2022-03 至 2026-11 共 57 个滚动窗口：内外同升 12 次，外强内弱 16 次，内需接力 7 次，内外同弱 22 次。没有哪一格接近空白。但窗口高度重叠，只看每年 11 月仅有 5 个样本。',
-r:[[3],'用 opus 的固定四格，各期才能连续比较和计分。carbon 的三个开关可能同时发生，不宜分概率，可留作事件观察。研究方案目前不要求概率，选这项就等于新增一条要求。','用 opus 的固定四格和结算规则，写主观概率并计分；carbon 的 S1–S3 只作事件观察。']},
+r:[[1],'情景由模型每期自选，彼此不重叠，写出大致概率，并留下两到三条到期能判对错的预测。原建议是 opus 的固定四格，但情景已决定交给模型，固定四格不再合适。研究方案目前不要求概率，选这项就等于新增一条要求。','情景由模型每期自选且互不重叠；写大致概率，留两到三条可结算的预测。']},
 {g:'预测与配置',t:'固定触发线',k:'真冲突，此前已有原则',q:'指标越过某个数字，就自动改变判断吗？',
+d:'不设触发线。何时改判由模型决定。',
 s:[['不用固定月数、加权分数或投票来裁定。','6.1 节'],['可以设阈值，但要事先写明理由和判定规则，用来结算预测。','4.1 节'],['写明数字开关，例如新出口订单连续 3 个月低于 48.5、红利利差低于 200 bp。','3.2、5.2、6.4 节'],['门槛只触发重新评审，并注明数字来自计算、历史还是主观假设。','6.2 节']],
 e:'HANDOFF 记录的原则是“不做程序阈值决策树”。carbon 开头也这样声明，但第 3.2 节又写“一旦开关得到数据确认，立即执行跨资产配置切换”。',
-r:[[3],'保留数字，但只用来提醒重审，并写明出处。没有数字，容易事后找理由；自动切换，又缺少回测支持。','可以写数字门槛，但只触发重新评审，且必须注明数字来源。']},
+r:[[0],'不设自动触发。模型写明什么会推翻结论；用到数字时说明来源，越线只提醒重看。','不设自动触发线；数字须注明来源，越线只提醒重看。']},
 {g:'预测与配置',t:'资产怎样定价',k:'可以合并，分红口径有冲突',q:'怎么判断现在的价格值不值得买？',
+d:'代码计算盈亏平衡，模型判断是否已经 price in。',
 s:[['先提出可检验假设，分清观察价格与持有回报，不设定价门槛。','第 7 节'],['计算股票所需盈利增长、长债和信用能承受的利率变化，再把产业利润拆到每股。','5.1–5.2 节'],['基本面、起始估值、制度摩擦三维核对。净抽水率<strong>扣除</strong>现金分红。','4.1–4.2 节'],['问三件事：靠什么赚钱、能承受多大坏变化、谁增加供给。净供给率<strong>不含</strong>分红。','5.1–5.4 节']],
-r:[[1,2,3],'以盈亏平衡为主，把 carbon 的制度摩擦列为必查项。净供给率不含分红，因为全收益已经包含分红，再算一次会重复。','以盈亏平衡算法为主，制度摩擦列为必查项；净股权供给率不含现金分红。']},
+r:[[1,2,3],'能算的用盈亏平衡，由脚本计算，模型负责解读；carbon 的制度因素作参考。净供给率不含分红，因为全收益已经包含分红，再算一次会重复。','盈亏平衡由脚本计算，模型解读；制度因素作参考；净股权供给率不含现金分红。']},
 {g:'预测与配置',t:'评级的门槛',k:'真冲突',q:'证据齐到什么程度，才可以写“超配”？',
+d:'评级由模型给出并说明理由，不设达标条件。',
 s:[null,['分三层：宏观方向、条件偏好、正式评级。对象、基准、定价、净收益都齐全，才给正式评级。','6.1 节'],['三维中至少两维明显有利，且没有致命逆风，即可超配。核心数据缺失时暂不评级。','5.1 节'],['主要情景方向一致，而且价格补偿充足，才是超配候选。算不出补偿就暂不评级。','6.1 节']],
 e:'以红利为例：carbon 示范给出超配，同时注明评级前仍要补齐全收益序列。opus 用自己的规则演算，结论是暂不评级。',
-r:[[1,3],'判断规则用 opus，再保留 astra 的“条件偏好”这一层。否则在全收益数据补齐前，很多资产只能写暂不评级，报告会失去用处。','评级规则用 opus；数据不全但方向可辨时，用 astra 的“条件偏好”，不写成正式评级。']},
+r:['none','三种写法：正式评级、条件偏好、暂不评级。条件偏好也要说明价格已反映多少，只是还缺可比回报数据。保留这一档，否则在全收益数据补齐前，很多资产只能写暂不评级。','分正式评级、条件偏好、暂不评级三种写法。']},
 {g:'预测与配置',t:'要不要常设配置',k:'真冲突',q:'在没有新信号时，是否默认持有某种组合结构？',
+d:'不设常设配置。',
 s:[null,['不预设。缺战略基准、可持有工具和风险预算时，不给权重。','6.2 节'],['基准状态下采用“哑铃”：红利作底仓，硬科技作波段。短期优先逆向，不追涨。','5.2 节'],['不设。配置由每期情景和价格得出，并提示多项评级可能押在同一个判断上。','2.2、5.2 节']],
-r:[[1,3],'不常设。按 opus 的情景表，红利与科创同时占优只出现在“外强内弱”这一种结果里，两者未必能互相对冲。','不设默认配置；每期检查各项评级是否依赖同一个情景。']},
+r:[[1,3],'不常设，每期从分析和价格重新得出。按 opus 的情景表，红利与科创同时占优只出现在“外强内弱”这一种结果里，两者未必能互相对冲。','不设默认配置；多项结论押在同一假设时提示共同风险。']},
 {g:'验证',t:'先验证什么、补什么数据',k:'顺序不同',q:'下一步的取数和实验从哪里开始？',
+d:'先用现有数据试跑简单版和新版，隐名评判；再按模型提出的缺口补数，会改变结论的才补。',
 s:[['七项检验，从订单库存能否预测生产开始，先经济后资产。','7.4 节'],['六个问题。先查企业回款、财政用途和增长扩散，定价数据同步准备。','8.1 节'],['假设 H1–H8。先补企业现金流与存货、各指数全收益、真实贷款利率。','附录 B'],['假设改用 T 编号，避免与讲座、carbon 的 H 编号混淆。首批数据与 carbon 基本相同。','8.1–8.2 节']],
-r:[[2,3],'编号用 T。第一批先补工业企业财务数据和全收益序列：前者能检验库存与回款，后者决定能否正式评级。贷款利率紧随其后。','统一用 T 编号；第一批补工业企业财务数据与全收益序列，随后补新发放贷款利率。']}
+r:['none','先用同一份 12 月存档比较提示词产出，再补三组数据：工业企业营收、存货和应收账款；主要指数全收益；出口分商品、分国别。','先比较提示词产出，再补工业企业财务、全收益、出口分项三组数据。']}
 ];
 let g='';
-$('#list').innerHTML=T.map((x,i)=>`<section class="topic" id="t${i}"><p class="kind">${x.g}｜${x.k}</p><h3>${i+1}. ${x.t}</h3><p>${x.q}</p><div class="opts">${V.map((v,j)=>{const s=x.s[j];return `<div class="opt" id="o${i}_${j}"><button data-t="${i}" data-v="${j}" aria-pressed="false" ${s?'':'disabled'}>${v}<span>${s?'选':'未涉及'}</span></button><p>${s?s[0]:'<span class="none">没有专门规则，不能选。</span>'}</p>${s?`<small>${s[1]}</small>`:''}</div>`}).join('')}</div>${x.e?`<div class="ev"><strong>核对</strong>　${x.e}</div>`:''}<div class="adv"><strong>我的建议</strong>　${x.r[1]}<br><button data-r="${i}">按建议填入</button></div><div class="row"><button data-n="${i}" aria-pressed="false">都不要</button><label for="n${i}">备注<textarea id="n${i}" data-note="${i}" placeholder="例如：合并时各取什么"></textarea></label></div></section>`).join('');
-$('#nav').innerHTML=T.map((x,i)=>`<a href="#t${i}"><span>${i+1}. ${x.t}</span><i id="s${i}">待定</i></a>`).join('');
+const OK='<span class="ok">✓ 已定</span>',conf=T.filter(x=>x.d).length;
+$('#conf').textContent=`已确认 ${conf} / ${T.length} 项`;
+$('#list').innerHTML=T.map((x,i)=>`<section class="topic" id="t${i}"><p class="kind">${x.g}｜${x.k}</p><h3>${i+1}. ${x.t}${x.d?OK:''}</h3><p>${x.q}</p>${x.d?`<div class="dec"><p><strong>决定：</strong>${x.d}</p><button data-r="${i}">按决定填入</button></div>`:''}<div class="opts">${V.map((v,j)=>{const s=x.s[j];return `<div class="opt" id="o${i}_${j}"><button data-t="${i}" data-v="${j}" aria-pressed="false" ${s?'':'disabled'}>${v}<span>${s?'选':'未涉及'}</span></button><p>${s?s[0]:'<span class="none">没有专门规则，不能选。</span>'}</p>${s?`<small>${s[1]}</small>`:''}</div>`}).join('')}</div>${x.e?`<div class="ev"><strong>核对</strong>　${x.e}</div>`:''}${x.d?'':`<div class="adv"><strong>我的建议</strong>　${x.r[1]}<br><button data-r="${i}">按建议填入</button></div>`}<div class="row"><button data-n="${i}" aria-pressed="false">都不要</button><label for="n${i}">备注<textarea id="n${i}" data-note="${i}" placeholder="例如：合并时各取什么"></textarea></label></div></section>`).join('');
+$('#nav').innerHTML=T.map((x,i)=>`<a href="#t${i}"><span>${i+1}. ${x.t}</span>${x.d?OK:''}<i id="s${i}">待定</i></a>`).join('');
 
 const R=[
 ['本期主线','增长放缓、覆盖面偏窄，工业品价格动能转弱','发债提速后，项目端先于居民改善','双轨分化，叠加被动累库预警和低等级利差走阔','沪深 300 半年来估值降约两成，市盈率只反映出一部分'],
@@ -189,21 +208,21 @@ try{const x=JSON.parse(localStorage.getItem(K)||'null');if(x&&x.p&&x.n&&Array.is
 try{localStorage.setItem(K+'t','1');localStorage.removeItem(K+'t')}catch(e){$('#warn').hidden=false}
 const label=i=>{const p=S.p[i];if(p==='none')return'都不要';if(!p||!p.length)return'待定';return(p.length>1?'合并 ':'')+p.map(j=>V[j]).join('＋')};
 const done=()=>T.filter((_,i)=>label(i)!=='待定').length;
-const md=()=>{const o=['# 中国宏观框架收敛决定清单','',`来源：四版对照页（2026-12-22）。已定 ${done()} 项，待定 ${T.length-done()} 项。`,'','## 逐项决定',''];
-T.forEach((x,i)=>{o.push(`### ${i+1}. ${x.t}`,'',`- 决定：${label(i)}`);const n=(S.n[i]||'').trim();if(n)o.push('- 备注：'+n.replace(/\n+/g,'；'));if(Array.isArray(S.p[i]))S.p[i].forEach(j=>o.push(`- ${V[j]} 原稿立场（${x.s[j][1]}）：${x.s[j][0].replace(/<[^>]+>/g,'')}`));o.push('')});
+const md=()=>{const o=['# 中国宏观框架收敛决定清单','',`来源：四版对照页（2026-12-22）。已确认 ${conf} / ${T.length} 项；页面上点选 ${done()} 项。`,'','## 逐项决定',''];
+T.forEach((x,i)=>{o.push(`### ${i+1}. ${x.t}`,'');if(x.d)o.push('- 已确认：'+x.d);if(!x.d||label(i)!=='待定')o.push(`- ${x.d?'页面点选':'决定'}：${label(i)}`);const n=(S.n[i]||'').trim();if(n)o.push('- 备注：'+n.replace(/\n+/g,'；'));if(Array.isArray(S.p[i]))S.p[i].forEach(j=>o.push(`- ${V[j]} 原稿立场（${x.s[j][1]}）：${x.s[j][0].replace(/<[^>]+>/g,'')}`));o.push('')});
 o.push('## 共识','');A.forEach((a,i)=>o.push(`- ${S.a.includes(i)?'【有异议】':'保留：'}${a[0]}`));return o.join('\n')+'\n'};
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){$('#warn').hidden=false}};
 const draw=()=>{T.forEach((_,i)=>{const p=S.p[i];V.forEach((_,j)=>{const on=Array.isArray(p)&&p.includes(j);$(`#o${i}_${j}`).classList.toggle('on',on);const b=$(`#o${i}_${j} button`);b.setAttribute('aria-pressed',on);if(!b.disabled)b.lastElementChild.textContent=on?'已选':'选'});
-$(`[data-n="${i}"]`).setAttribute('aria-pressed',p==='none');const s=$('#s'+i),l=label(i);s.textContent=l==='待定'?l:l.startsWith('合并')?'合并':l;s.className=l==='待定'?'':'done';const n=$('#n'+i);if(n.value!==(S.n[i]||''))n.value=S.n[i]||''});
+$(`[data-n="${i}"]`).setAttribute('aria-pressed',p==='none');const s=$('#s'+i),l=label(i);s.textContent=l==='待定'?(T[i].d?'':l):l.startsWith('合并')?'合并':l;s.className=l==='待定'?'':'done';const n=$('#n'+i);if(n.value!==(S.n[i]||''))n.value=S.n[i]||''});
 A.forEach((_,i)=>{const b=$(`[data-a="${i}"]`),on=S.a.includes(i);b.setAttribute('aria-pressed',on);b.textContent=on?'已标异议':'有异议'});
 document.body.classList.toggle('noadv',S.hide);$('#tog').textContent=S.hide?'显示建议':'隐藏建议';$('#tog').setAttribute('aria-pressed',S.hide);
-$('#prog').textContent=`已定 ${done()} / ${T.length}`+(S.a.length?`，共识异议 ${S.a.length}`:'');$('#out').value=md()};
+$('#prog').textContent=`已点选 ${done()} / ${T.length}`+(S.a.length?`，共识异议 ${S.a.length}`:'');$('#out').value=md()};
 const flash=(b,t)=>{const o=b.dataset.o||(b.dataset.o=b.textContent);b.textContent=t;setTimeout(()=>b.textContent=o,1600)};
 document.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;const d=b.dataset;
 if(d.v!==undefined){let p=Array.isArray(S.p[d.t])?S.p[d.t]:[];const j=+d.v;S.p[d.t]=p.includes(j)?p.filter(x=>x!==j):[...p,j].sort()}
 else if(d.n!==undefined)S.p[d.n]=S.p[d.n]==='none'?[]:'none';
 else if(d.a!==undefined){const j=+d.a;S.a=S.a.includes(j)?S.a.filter(x=>x!==j):[...S.a,j].sort()}
-else if(d.r!==undefined){const r=T[d.r].r,old=(S.n[d.r]||'').trim();S.p[d.r]=[...r[0]];if(!old.includes(r[2]))S.n[d.r]=old?old+'\n'+r[2]:r[2]}
+else if(d.r!==undefined){const r=T[d.r].r,old=(S.n[d.r]||'').trim();S.p[d.r]=r[0]==='none'?'none':[...r[0]];const t=T[d.r].d||r[2];if(!old.includes(t))S.n[d.r]=old?old+'\n'+t:t}
 else if(b.id==='tog')S.hide=!S.hide;
 else if(b.id==='clear'){if(!confirm('清空全部选择和备注？此操作无法撤销。'))return;S=blank()}
 else if(b.id==='copy'){try{await navigator.clipboard.writeText(md());flash(b,'已复制')}catch(e){$('#out').focus();$('#out').select();flash(b,document.execCommand('copy')?'已复制':'请手动复制')}return}
