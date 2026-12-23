@@ -1,0 +1,20 @@
+{
+ "function": "c.edb",
+ "codes": [
+  "EMM00058124",
+  "EMG00002651",
+  "EMM01588169",
+  "EMI01778678"
+ ],
+ "start": "2021-01-04",
+ "end": "2026-12-15",
+ "retrieved_from": "2026-12-23T18:19:19+08:00",
+ "retrieved_to": "2026-12-23T18:19:23+08:00",
+ "errors": {
+  "EMG00002651": "10000013 service error",
+  "EMI01778678": "10000013 service error",
+  "EMM00058124": "10000013 service error",
+  "EMM01588169": "10000013 service error"
+ },
+ "values": {}
+}

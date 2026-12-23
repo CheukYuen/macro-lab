@@ -7,7 +7,7 @@
 | 区域 | 实验 | 日期 | 问题 | 状态 | 版本 |
 | --- | --- | --- | --- | --- | --- |
 | cn | [2026-10-macro-report](cn/2026-10-macro-report/README.md) | 2026-10-16 | 2026 年 10 月中国市场与外部宏观环境 | DONE_WITH_LIMITS | wind（docx）、choice（md） |
-| cross | [2026-12-15-source-check](cross/2026-12-15-source-check/README.md) | 2026-12-15 至 16 | 宏观数据复测与[缺口追补、政策利率切换及黄金主连](cross/2026-12-15-source-check/README.md) | DONE_WITH_LIMITS | 国家统计局、人民银行、财政部、Choice、Wind、FRED、中债、中证、[同花顺](cross/2026-12-15-source-check/reports/补充-hithink.md)、[a-stock-data 补充](cross/2026-12-15-source-check/reports/能力验证-a-stock-data.md) |
+| cross | [2026-12-15-source-check](cross/2026-12-15-source-check/README.md) | 2026-12-15 至 23 | 宏观数据复测与[缺口追补、政策利率切换及黄金主连](cross/2026-12-15-source-check/README.md) | DONE_WITH_LIMITS | 国家统计局、人民银行、财政部、Choice、Wind、FRED、中债、中证、[同花顺](cross/2026-12-15-source-check/reports/补充-hithink.md)、[Choice 日线补齐](cross/2026-12-15-source-check/reports/补充-choice.md)、[a-stock-data 补充](cross/2026-12-15-source-check/reports/能力验证-a-stock-data.md) |
 | cn | [2026-12-19-cn-macro-trial](cn/2026-12-19-cn-macro-trial/README.md) | 2026-12-19 | 第一期中国宏观分析与投资判断复写（信息截止 2026-12-16，同一面板） | DONE_WITH_LIMITS | [ledger](cn/2026-12-19-cn-macro-trial/reports/中国宏观分析试写-202612-台账.md)（v0.3） · [v0.4-astra](cn/2026-12-19-cn-macro-trial/reports/中国宏观分析试写-202612-v0.4-astra-台账.html) · [版本对比](cn/2026-12-19-cn-macro-trial/reports/第1期版本对比-v0.3与v0.4-astra-台账.md) · [v0.4-opus](cn/2026-12-19-cn-macro-trial/reports/中国宏观分析试写-202612-v0.4-opus-台账.md)（独立选题） |
 
 区域：`cn` 中国、`us` 美国、`global` 全球、`cross` 跨区域。

@@ -1,0 +1,18 @@
+{
+ "function": "c.csd",
+ "field": "CLOSE",
+ "codes": [
+  "000001.SH",
+  "399006.SZ",
+  "HSI.HI",
+  "SPX.GI",
+  "USDCNH.FX",
+  "USDX.FX"
+ ],
+ "start": "2021-01-04",
+ "end": "2026-12-15",
+ "options": "Period=1,AdjustFlag=1,Order=1,Market=0,Ispandas=1",
+ "retrieved_from": "2026-12-23T18:11:13+08:00",
+ "retrieved_to": "2026-12-23T18:11:18+08:00",
+ "errors": {}
+}

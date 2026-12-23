@@ -23,7 +23,7 @@ class CatalogTest(unittest.TestCase):
                          {"无Wind": 183, "另有Wind": 4, "仅Wind": 35, "部分日期仅Wind": 3})
         self.assertEqual({r["指标"]: int(r["Wind独有期数"]) for r in self.main
                           if r["Wind依赖"] == "部分日期仅Wind"},
-                         {"沪铜主连收盘": 1, "7天逆回购固定利率": 663, "布伦特原油连续期货收盘": 33})
+                         {"沪铜主连收盘": 1, "7天逆回购固定利率": 663, "布伦特原油连续期货收盘": 2})
         self.assertEqual(sum(r["状态"] == "待补" for r in self.rows), 5)
         self.assertEqual(sum(r["状态"] == "未返回" for r in self.rows), 8)
 
@@ -77,6 +77,22 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(sample("70城二手住宅价格同比中位数"), ("2026-11", -4.1, "%"))
         self.assertEqual(sample("70城二手住宅价格环比中位数"), ("2026-11", -0.3, "%"))
 
+    def test_choice_daily_replaces_october(self):
+        codes = {"000001.SH", "399006.SZ", "HSI.HI", "SPX.GI", "USDCNH.FX", "USDX.FX"}
+        found = [r for r in self.main if r["来源"] == "Choice" and r["代码"] in codes]
+        self.assertEqual({r["代码"] for r in found}, codes)
+        for r in found:
+            self.assertEqual((r["起始"], r["截止"]), ("2021-01-04", "2026-12-15"))
+            self.assertTrue(r["证据路径"].endswith("补充-choice.行情.csv"))
+
+    def test_choice_edb_gap_filled(self):
+        codes = {"EMM00058124", "EMG00002651", "EMM01588169", "EMI01778678"}
+        found = [r for r in self.main if r["来源"] == "Choice" and r["代码"] in codes]
+        self.assertEqual({r["代码"] for r in found}, codes)
+        for r in found:
+            self.assertEqual((r["起始"], r["截止"]), ("2024-01-02", "2026-12-15"))
+            self.assertNotIn("间隔", r["连续性说明"])
+
     def test_html_consistency(self):
         html = (self.reports / "数据总览.html").read_text(encoding="utf8")
         payload = json.loads(html.split("const records=", 1)[1].split(";\n", 1)[0])
@@ -85,7 +101,7 @@ class CatalogTest(unittest.TestCase):
             paths = [(self.reports / f).resolve() for f in item["证据路径"]]
             item["证据路径"] = " | ".join(str(p.relative_to(REPO)) for p in paths)
             self.assertEqual(item, row)
-        run = self.root / "runs/20261216-update"
+        run = self.root / "runs/20261223-choice"
         meta = json.loads((run / "run_manifest.json").read_text(encoding="utf8"))
         for output in meta["outputs"]:
             digest = hashlib.sha256((run / output["path"]).read_bytes()).hexdigest()

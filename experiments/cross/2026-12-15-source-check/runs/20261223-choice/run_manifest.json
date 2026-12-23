@@ -1,0 +1,487 @@
+{
+ "run_id": "20261223-choice",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "choice",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-15 各市场当日收盘",
+ "retrieved_at": [
+  "2026-12-23T18:11:13+08:00",
+  "2026-12-23T18:20:11+08:00"
+ ],
+ "requests": [
+  {
+   "function": "c.csd",
+   "field": "CLOSE",
+   "codes": [
+    "000001.SH",
+    "399006.SZ",
+    "HSI.HI",
+    "SPX.GI",
+    "USDCNH.FX",
+    "USDX.FX"
+   ],
+   "start": "2021-01-04",
+   "end": "2026-12-15",
+   "options": "Period=1,AdjustFlag=1,Order=1,Market=0,Ispandas=1",
+   "retrieved_from": "2026-12-23T18:11:13+08:00",
+   "retrieved_to": "2026-12-23T18:11:18+08:00",
+   "errors": {}
+  },
+  {
+   "function": "c.edb",
+   "codes": [
+    "EMM00058124",
+    "EMG00002651",
+    "EMM01588169",
+    "EMI01778678"
+   ],
+   "start": "2021-01-04",
+   "end": "2026-12-15",
+   "retrieved_from": "2026-12-23T18:19:31+08:00",
+   "retrieved_to": "2026-12-23T18:20:11+08:00",
+   "errors": {
+    "2021-01-04": {
+     "EMG00002651": "10000013 service error",
+     "EMI01778678": "10000013 service error",
+     "EMM00058124": "10000013 service error",
+     "EMM01588169": "10000013 service error"
+    },
+    "2022-01-01": {
+     "EMG00002651": "10000013 service error",
+     "EMI01778678": "10000013 service error",
+     "EMM00058124": "10000013 service error",
+     "EMM01588169": "10000013 service error"
+    },
+    "2023-01-01": {
+     "EMG00002651": "10000013 service error",
+     "EMI01778678": "10000013 service error",
+     "EMM00058124": "10000013 service error",
+     "EMM01588169": "10000013 service error"
+    }
+   },
+   "windows": [
+    [
+     "2021-01-04",
+     "2021-12-31"
+    ],
+    [
+     "2022-01-01",
+     "2022-12-31"
+    ],
+    [
+     "2023-01-01",
+     "2023-12-31"
+    ],
+    [
+     "2024-01-01",
+     "2024-12-31"
+    ],
+    [
+     "2025-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2026-01-01",
+     "2026-12-15"
+    ]
+   ]
+  },
+  {
+   "file": "check-hithink.json",
+   "args": "index history-batch --thscodes 000001.SH,399006.SZ",
+   "note": "2024-01-02 至 2026-12-15，仅核对"
+  },
+  {
+   "file": "check-SP500.csv",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2021-01-04&coed=2026-12-15",
+   "note": "仅核对"
+  },
+  {
+   "file": "check-VIXCLS.csv",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2024-01-02&coed=2026-12-15",
+   "note": "仅核对"
+  }
+ ],
+ "checks": {
+  "000001.SH": {
+   "name": "上证指数",
+   "start": "2021-01-04",
+   "end": "2026-12-15",
+   "days": 1442,
+   "overlap": [
+    "2026-06-01",
+    "2026-10-16"
+   ],
+   "overlap_days": 93,
+   "mismatches": [],
+   "largest_move": [
+    "2024-09-30",
+    8.06
+   ],
+   "missing_weekdays": [],
+   "check_hithink": {
+    "from_date": "2024-01-02",
+    "days": 715,
+    "max_abs_diff": 0.005
+   }
+  },
+  "399006.SZ": {
+   "name": "创业板指",
+   "start": "2021-01-04",
+   "end": "2026-12-15",
+   "days": 1442,
+   "overlap": [
+    "2026-06-01",
+    "2026-10-16"
+   ],
+   "overlap_days": 93,
+   "mismatches": [],
+   "largest_move": [
+    "2024-10-08",
+    17.25
+   ],
+   "missing_weekdays": [],
+   "check_hithink": {
+    "from_date": "2024-01-02",
+    "days": 715,
+    "max_abs_diff": 0.005
+   }
+  },
+  "HSI.HI": {
+   "name": "恒生指数",
+   "start": "2021-01-04",
+   "end": "2026-12-15",
+   "days": 1464,
+   "overlap": [
+    "2026-06-01",
+    "2026-10-16"
+   ],
+   "overlap_days": 97,
+   "mismatches": [],
+   "largest_move": [
+    "2025-04-07",
+    -13.22
+   ],
+   "missing_weekdays": []
+  },
+  "SPX.GI": {
+   "name": "标普500",
+   "start": "2021-01-04",
+   "end": "2026-12-15",
+   "days": 1495,
+   "overlap": [
+    "2026-06-01",
+    "2026-10-15"
+   ],
+   "overlap_days": 96,
+   "mismatches": [],
+   "largest_move": [
+    "2025-04-09",
+    9.52
+   ],
+   "missing_weekdays": [],
+   "check_fred": {
+    "from_date": "2021-01-04",
+    "days": 1495,
+    "max_abs_diff": 0.02
+   }
+  },
+  "USDCNH.FX": {
+   "name": "美元兑离岸人民币",
+   "start": "2021-01-04",
+   "end": "2026-12-15",
+   "days": 1550,
+   "overlap": [
+    "2026-06-01",
+    "2026-10-15"
+   ],
+   "overlap_days": 99,
+   "mismatches": [],
+   "largest_move": [
+    "2022-11-04",
+    -2.12
+   ],
+   "missing_weekdays": [
+    "2021-10-25",
+    "2022-01-27"
+   ]
+  },
+  "USDX.FX": {
+   "name": "美元指数",
+   "start": "2021-01-04",
+   "end": "2026-12-15",
+   "days": 1549,
+   "overlap": [
+    "2026-06-01",
+    "2026-10-15"
+   ],
+   "overlap_days": 99,
+   "mismatches": [],
+   "largest_move": [
+    "2022-11-10",
+    -2.3
+   ],
+   "missing_weekdays": [
+    "2021-06-29",
+    "2021-10-25",
+    "2022-01-26"
+   ]
+  },
+  "EMG00002651": {
+   "name": "标准普尔500波动率指数(VIX)",
+   "start": "2024-01-02",
+   "end": "2026-12-15",
+   "days": 764,
+   "overlap_days": 109,
+   "mismatches": [],
+   "longest_gap_calendar_days": 4,
+   "filled_days": 32,
+   "repeats": [
+    "2024-05-06",
+    "2024-11-27",
+    "2026-01-28"
+   ],
+   "check_fred": {
+    "from_date": "2024-01-02",
+    "days": 764,
+    "max_abs_diff": 0.0
+   }
+  },
+  "EMI01778678": {
+   "name": "期货收盘价(连续):COMEX黄金",
+   "start": "2024-01-02",
+   "end": "2026-12-15",
+   "days": 763,
+   "overlap_days": 109,
+   "mismatches": [],
+   "longest_gap_calendar_days": 4,
+   "filled_days": 32,
+   "repeats": [
+    "2024-05-03",
+    "2024-05-16",
+    "2024-05-29",
+    "2025-05-28",
+    "2025-07-29",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-03-27",
+    "2026-06-26",
+    "2026-08-27",
+    "2026-09-04",
+    "2026-09-14",
+    "2026-09-18",
+    "2026-09-28",
+    "2026-10-12",
+    "2026-10-15",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-28"
+   ]
+  },
+  "EMM00058124": {
+   "name": "中间价:美元兑人民币",
+   "start": "2024-01-02",
+   "end": "2026-12-15",
+   "days": 716,
+   "overlap_days": 104,
+   "mismatches": [],
+   "longest_gap_calendar_days": 11,
+   "filled_days": 31,
+   "repeats": [
+    "2026-02-27"
+   ]
+  },
+  "EMM01588169": {
+   "name": "期货收盘价(连续):ICE布油",
+   "start": "2024-01-02",
+   "end": "2026-12-15",
+   "days": 756,
+   "overlap_days": 106,
+   "mismatches": [],
+   "longest_gap_calendar_days": 4,
+   "filled_days": 31,
+   "repeats": [
+    "2025-03-27",
+    "2025-07-23"
+   ]
+  }
+ },
+ "history": [
+  "六个行情序列一次登录取完，无报错。",
+  "四条 EDB 首次按 2021-01-04 起整段请求，均报 10000013，见 raw/edb-failed-1.json。第二次登录按年分段，2024 至 2026 年成功，2021 至 2023 年仍报 10000013，未再重试。",
+  "各来源均在 2026-12-23 取数，请求截止日均为 2026-12-15。"
+ ],
+ "limits": [
+  "取数日晚于截止日，若供应商事后修订历史值，无法从本次结果识别",
+  "恒生指数、离岸人民币、美元指数没有做独立来源逐日核对",
+  "离岸人民币缺 2 个工作日，美元指数缺 3 个，未填补",
+  "Choice 未说明外汇日收盘的截取时点",
+  "四条 EDB 序列 2021 至 2023 年未取到，原因未确定",
+  "布油连续合约与 Wind 有 24 日不同，COMEX 黄金有 19 日与前一日相同"
+ ],
+ "inputs": {
+  "docs/data-ids/choice-market.csv": "ace0236a1190525e98f345d00484f280069462c00af291318fbf1e30674be7a9",
+  "experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/edb.json": "b74a675773da244fe4c0cd7d4da293cef17b1fc6ba322342ab292f30f3146832",
+  "experiments/cn/2026-10-macro-report/runs/20261016-choice/raw/market_close.csv": "3046f357802692a778ab7480fb12e7790dee8e9daddc0cfd1b5e47444214fa17",
+  "experiments/cross/2026-12-15-source-check/README.md": "0357ce45a9c810a3032863e772f2102ae97c3ff7d4d7019415de805f438a484a",
+  "experiments/cross/2026-12-15-source-check/reports/政策利率-overnight.csv": "87e18e253427291659272eb52a8c94731088926b4c302d8f41779bf41d597769",
+  "experiments/cross/2026-12-15-source-check/reports/月度补充-a-stock-data.csv": "446f8a35be0e904f6ec5d98f2a616b4c638a28a24e8ac2aee3679e4ee805bcb3",
+  "experiments/cross/2026-12-15-source-check/reports/补充-fiscal.csv": "dadf307418898bf117765cccbf0dadbf7dd7588a36c95c226eb01f0be31a3f99",
+  "experiments/cross/2026-12-15-source-check/reports/补充-hithink.行情.csv": "a957720a5a73912baa0a9e2fd74a49c15e22e3c80deaabfc7b33012d793c91dc",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.FRED.csv": "c9d0098360aede7fb6f06014f160a503d7611c7c52b7a93e4d34a9d7bc7d5b13",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv": "dbaadfdaff1283cfcf60fc11edf2e310f99a52d4211e052a6636da6ed8a8d891",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.中债.csv": "5afa602dd9de5718f1fb989c23cde406b3ec9e4a875543562b925cb17dff6879",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.中证.csv": "037d6a158f7e5caac05bf7407efcbaed3be20bdc6314cd52e80bf8042b5c0359",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.估值.csv": "b5186552430a2219ef4cbd60c50d6920174730782cc130e2f572867883c2e8d2",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.股债.csv": "9855bcc88279d5e37f49b4c2754403bf48001c2484fa83b9cfcb6034214832ef",
+  "experiments/cross/2026-12-15-source-check/reports/补充-nbs.GDP.csv": "ac9a7904907ca6ac78247ad89d318f36696f7f940caca06257d10776f94fa6df",
+  "experiments/cross/2026-12-15-source-check/reports/补充-nbs.PMI.csv": "358f66f3ec404963b981fd9f88478df90ff64664f00ee65ba23da4051daa746b",
+  "experiments/cross/2026-12-15-source-check/reports/补充-nbs.原始序列.csv": "8421901873460ac039826046a9e798f78bd4d8c4beabb6b6985ae241a329b9a3",
+  "experiments/cross/2026-12-15-source-check/reports/补充-nbs.发布补录.csv": "68366aec525f84fa83116fc8c53b2e2baf8f93978fd26eb40a65eae9a5ecf2de",
+  "experiments/cross/2026-12-15-source-check/reports/补充-pboc.csv": "b5b71b5dd44c7c552aa8460bbf22ad7e2d90433923f8b92a2a3de0034a7b17b7",
+  "experiments/cross/2026-12-15-source-check/reports/追补-central.annual.csv": "20f580d0c35c843672247f48b7e712c14b67e437d4f95fcc5f38b9bb45352dfb",
+  "experiments/cross/2026-12-15-source-check/reports/追补-central.csv": "47e703fe8575cc8f249e3c1b43712c0941808f254805070b2e15dd414ac9e5a5",
+  "experiments/cross/2026-12-15-source-check/reports/追补-gap.上期所核对.csv": "c7d7035505713610aa5ba1bfc5baf32b4557dfaec0b1867da6595cf6026ad4a0",
+  "experiments/cross/2026-12-15-source-check/reports/追补-gap.中证信用.csv": "12f59814217fc6fd5f5afdc72e17739dd20d41c081b09b5b07c52cbf8d645ae5",
+  "experiments/cross/2026-12-15-source-check/reports/追补-gap.国债.csv": "d83bdd905df1df92bd2ca53fc894ea155d9c975b520abe8a5544befe7ba3a454",
+  "experiments/cross/2026-12-15-source-check/reports/追补-gap.投资发布.csv": "31fc6e80a887c1d219897652805dd850ce81299b5f2f4c3f701828e759336396",
+  "experiments/cross/2026-12-15-source-check/reports/追补-gap.指数.csv": "1016fbc6415eac2fdc25e955c01b8ba04940be1e47b39ab5d4416a746b229e33",
+  "experiments/cross/2026-12-15-source-check/reports/追补-gap.黄金主连.csv": "8da7afda52339e6f2f2c42d1befd26b4010a9b2946272165fb5f18359b0b3512",
+  "experiments/cross/2026-12-15-source-check/reports/追补-gap.黄金月度.csv": "03c436bbf8cd1a67d5deafbe8c5067932399c244c4c265511377952cff94d083",
+  "experiments/cross/2026-12-15-source-check/reports/追补-housing.城市.csv": "af48692da1deeea079eefab59bcab096f7e43d38f6f19b7655c90da74386fbf5",
+  "experiments/cross/2026-12-15-source-check/reports/追补-housing.涨跌.csv": "d9ae2be1005a17b96c856e26891634d3ef89544d4a915a961bfba970adce53a0",
+  "experiments/cross/2026-12-15-source-check/reports/追补-omo.20261216.csv": "deada594b5a5cf82d4470373ff81b721cfc13af8bfc9faa14e177ebc5d6fb426",
+  "experiments/cross/2026-12-15-source-check/reports/追补-omo.csv": "83e669907d350f0160eb9c8e384b7300be7061773851e60054c66695cf1e3d77",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/E1000172.json": "c2528f7f10dadd2eaa5759ed4cf6a0cd0207df715768271d63b8ea9a135428e2",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/E1000174.json": "cce6c6f13d6eded61bfa9da4f62fd0f16e598cf67316dee7f587c0ce7a5eb00e",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/E1000469.json": "13bb7259374641a53af402d288b6c53950342195ab3f73d26358c7b1345841d1",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/E1300004.json": "5731b152d13766d75152fa166a92d0e9cf6209383626a48e40d0de9e2889cf27",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMG00002651.json": "e84731adf428e0da1ba631e130d6816bf73f3625fd3016884e0cf83d4c5da0e9",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI00135328.json": "e0dc2e5f0e3b3f09065a85a4bb7b30bcddced464b6a1dc21af6c4b3235af813e",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMI01778678.json": "7bbfbc0caa4edfeea7fbfd972b66d4c47f7dfd18fb0c2f2eda0251567c38dddc",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00000012.json": "fdfe36cf4d8a8301d5b2f8c77d6371ea599375ffd927861f789fb3458b0b2e03",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00008445.json": "229ee2f97f58c35360056be148db14def3bae81db041fecc3134d0e2d8bef491",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00027220.json": "8389e1b808bb0885e655e2d7f09ca1759aaa9e19c5865ef06df1e73b84b0fe51",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00058124.json": "dc7f7c79d6e885bb4c73ddd08098e9403f2c1593cf7f561a1e94843b1f3faba1",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00058496.json": "c81a9be15d5f1b3c15e19d34507899939d897c62ce887b1b681d94ae05479134",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00063225.json": "a50374dd01b96e14b7ee756a333a0c75c77f7a7a4d413b1fff535828bc520178",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00072301.json": "e8929dfdaee36571e83a72fccb07ec66eef244eb98774792a0ad711b9d0f35ba",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00073348.json": "ced3c122130b5b38aa887b5428708ee2bba25e76b47542ed876d1b1bf8546b0b",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087084.json": "f302601a973c4494594b9e968a549bb79cf379b89e3b1b6e91f163022b0cf7ac",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087086.json": "eebe9d16a7ea4d3e7c60808146bb852aa6fc5936c20f1dba3a281b3d4e975695",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00087117.json": "bda626be4cfa379372536f7defd7381f9bff29bb30c17053be8ba99fe82806db",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00121996.json": "6314fc58ac8d07f25143e79442a96f25d023ac74345f489a59b81d7f48f0e6f9",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00121999.json": "b9a6312d09914ca5d8ecaf97c37a2691ebd937372e05d418767b3d53aaab0c04",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122009.json": "c3d3c7e2ad2fd69b3d11626b4b478659fc2f5b4d9a9b73696eb4ce37d4f123d5",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00122031.json": "23108b2e976e08bb5140653b35546d518eea250089dea7f8fd77dc1799327943",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00166462.json": "66e37dc0dc6d0192600890f401ca54436cbf469a57d8ad8602364bfd031a993e",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00166466.json": "53efba2010ea1452431bc10fb22c090684096f371dd5f4441a763662169acea2",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00166469.json": "e623beb148614d926ffa0bc494c9d0323b7ba74d548db06cef232c8731e01f92",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183406.json": "e0cb04149390055ade28b4166f559f6d008dfe251ba716dc585a282a0b230f1d",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00183407.json": "c70043b9d4ef629fc222867671be0fd1dea00ddb1de0ac573229202328681f50",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00588704.json": "334311ab78f832f1a789549420bfce412e8eb3a9c02d63451e7c243d92369107",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00597048.json": "dc5397c8c0668861d53129ee994bc045428b589350c0e256c4451abbc25dbbdc",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00597116.json": "3b93240bedc8265f33285a5cb2161ee7ebcd4228ae2485c62dd12d2015ca0b9d",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00631597.json": "bcda962959c0de5d693445573128b569ab7ed78a9c7e973ed5071981126bd61b",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00634721.json": "6ad04b6e3029f437beb027dadf699c0804a32847297f8a0d7baf4f8bbefd96ce",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM00877640.json": "13441ca48709cacee5597e37ea68a6ff67f47ae0fe6fb02941f7b642ea1718f5",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM01259587.json": "70c3fc10c2ebf47f665849e2f6c3c65bbd5d74fca47035c3d73480de068e664d",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM01280574.json": "735e55b9fa2b1f736c4d9b4cfeae7c8e6a7c505414c5c2841fdfc04828766c05",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM01430555.json": "ce000f0145e55a233c3e957989fc2a3613564ad4e65645be8f3ec04debb3876f",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM01588169.json": "14b85a6c79c0777bc82548978a7ce98b5bde41195ca734baa1d71555471a6efa",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-choice/raw/EMM02326278.json": "4edf537e992e5c3acda5ad57e5b727cce483bd3ef3bcf8df4571ae00c1aa74ee",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-wind/raw/invest.json": "8a4b02a0861cb90ef33b55ae14a5eb2ce45938ed81a052710ec62bf181048a88",
+  "experiments/cross/2026-12-15-source-check/runs/20261215-wind/raw/rates.json": "db387d57cef4c371ee13c17ca16aca22263ff7a34e1305f3339492e445b7bbf3",
+  "experiments/cross/2026-12-15-source-check/runs/20261216-catalog-2/run.py": "890359a02a21c66f2488f19909628dc2bae7ca6fa44115809b1b3c7cea031c31",
+  "experiments/cross/2026-12-15-source-check/runs/20261216-update/run.py": "e2286dfc56958ec7d59143534137a59e9f33fc43e895573be024140ba2ddd1f3",
+  "experiments/cross/2026-12-15-source-check/runs/20261216-update/template.html": "0dc0cd0810fd6c3917e0e8fd8cb95c7ffced25094296b018e1f222176b6fba14",
+  "experiments/cross/2026-12-15-source-check/runs/20261223-choice/fetch.py": "9149c3aea0943121a15581d97398567b0c294ea770ef4c8479b8a8903742e7c4",
+  "experiments/cross/2026-12-15-source-check/runs/20261223-choice/fetch_edb.py": "1a129d3f48aaed78e590e08dee4652abcd19b37f07a793838fec9f52cb158273",
+  "experiments/cross/2026-12-15-source-check/runs/20261223-choice/run.py": "e781932816647f26865b03787d8defd6294babaa2ffc1ddf1a6e99db9e5fb3ca",
+  "experiments/cross/2026-12-15-source-check/runs/20261223-choice/verify.py": "39dc851ad03ef66893685ff1b6a3f0d5b956f935cdfa6242cc8ae63c0a459354"
+ },
+ "raw": [
+  {
+   "path": "raw/check-SP500.csv",
+   "sha256": "df00e21a7136bbda0f11dd12a9b4eac8cce231dd685dabc2ab2ab5005e7921f9",
+   "bytes": 29112
+  },
+  {
+   "path": "raw/check-VIXCLS.csv",
+   "sha256": "3ecab523a3f54d42e37c5fa6d3cd28029c73b0b30d6fc3aea72460d10d56a70f",
+   "bytes": 13096
+  },
+  {
+   "path": "raw/check-hithink.json",
+   "sha256": "39d16317764eba2e4d7330e04e5ee0526e571c1218b31c728ca411b558b0cde0",
+   "bytes": 394026
+  },
+  {
+   "path": "raw/edb-failed-1.json",
+   "sha256": "d369721a1a02e81006a5e746ef648522dbbac1982c73038f58cb78d17730c313",
+   "bytes": 451
+  },
+  {
+   "path": "raw/edb.json",
+   "sha256": "67e2b1e646bf293d910f23b8baabb99c14a188070e6e1a1222dcc288d91b58ac",
+   "bytes": 103646
+  },
+  {
+   "path": "raw/market_close.csv",
+   "sha256": "6aa8a50ae722f1746670f9a782ac710a05da4dc18d2ef88ef1a5cb7a2fa78e71",
+   "bytes": 338766
+  },
+  {
+   "path": "raw/request.json",
+   "sha256": "323aa6e87aba0561c6b98bf86de55290569536cd81259dd34e6fc84543ab4d14",
+   "bytes": 361
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/补充-choice.行情.csv",
+   "sha256": "e23db0ad33cd6a295034bbe653f944f408e6c63bb2b0f7039d0114a9d6c30e1c",
+   "bytes": 449783
+  },
+  {
+   "path": "../../reports/补充-choice.EDB.csv",
+   "sha256": "a08c2c8a4ab2538fd467f63f2e78359d6be9d1fdfa5e8bfca577177adbddd74b",
+   "bytes": 218686
+  },
+  {
+   "path": "../../reports/补充-choice.md",
+   "sha256": "3f1c8f32ad3012b323c1edc958efac7907ca45037bfc858384fb820140a3dba2",
+   "bytes": 3563
+  },
+  {
+   "path": "../../reports/数据台账.csv",
+   "sha256": "07c50b8404fd07d5dc74a838cdfad125b20024b36e012b916e93b89700c892fd",
+   "bytes": 102660
+  },
+  {
+   "path": "../../reports/数据总览.html",
+   "sha256": "64e8ef7b030a0f6e439d201f78ee05368fb9e5039f624cfa3bd3b611236e650a",
+   "bytes": 192408
+  },
+  {
+   "path": "../../reports/补充-update.md",
+   "sha256": "dca5663abe0c946a94ec015632593e13aeea4c622b414d2bfd5b460ed479d5d6",
+   "bytes": 1907
+  },
+  {
+   "path": "../../reports/补充-update.就业.csv",
+   "sha256": "95950155ab5ee42421c2e94498285f56c5d57df67e1ebe874bfe307df5e87d08",
+   "bytes": 490
+  },
+  {
+   "path": "../../reports/补充-update.美元进出口.csv",
+   "sha256": "e59b758571ce947e0fdc50e401b0e0921f538f2fa28abb53e02ded7964691c39",
+   "bytes": 1335
+  },
+  {
+   "path": "../../reports/补充-update.房价.csv",
+   "sha256": "0b8b8619ab5413a41527533fb35804feaa30c8f4e7fe1cc0dd599a4635622235",
+   "bytes": 3254
+  }
+ ]
+}

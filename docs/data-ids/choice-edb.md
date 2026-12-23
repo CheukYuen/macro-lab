@@ -17,6 +17,8 @@
 - `c.edb` / `c.edbquery` 一次只能放同一前缀的 ID（EMM、EMI、EMG、E1 不能混在一起），混用会报 `10003003 edbids can't be mixed`。
 - `edbquery` 返回的字段：ID、NAME、UNIT、SOURCE、REGION、FREQUENCY、STARTDATE、ENDDATE、UPDATETIME。
 - FREQUENCY 代码按返回的日期格式推断：1=日，5=月，6=季，8=年。这是推断，没有查到官方文档。
+- 2026-12-23 取 EMM00058124、EMG00002651、EMM01588169、EMI01778678 日线时，起点早于 2024 年的请求（整段或按年）都报 `10000013 service error`，2024 年起按年分段正常。原因未确定。见[补充说明](../../experiments/cross/2026-12-15-source-check/reports/补充-choice.md)。
+- EMI01778678（COMEX 黄金）2024 年以来有 19 日与前一日收盘相同，疑似沿用前值。EMM01588169（布油）与 Wind 连续合约在月末换月前后常有差异，不拼接。
 - skill 文档 `.agents/skills/choice-quantapi-skill` 没有 `edb` 的函数说明；用之前先看 SDK 自带的 docstring，或者试跑一次。
 
 ## 中国
