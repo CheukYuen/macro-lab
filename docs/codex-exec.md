@@ -4,12 +4,13 @@
 
 ```bash
 codex exec -m gpt-6.3-astra -s read-only -C "$PWD" \
-  -c 'service_tier="priority"' -c 'model_reasoning_effort="low"' \
+  -c 'service_tier="priority"' -c 'model_reasoning_effort="high"' \
   --ephemeral - <<'TASK'
 在这里填写任务、输入和输出要求。
 TASK
 ```
 
+- 推理档位默认 `high`，简单任务用 `medium`，深度研究和交叉评审用 `max`。
 - `service_tier="priority"` 请求 Fast 加速。仅凭调用成功或耗时无法确认实际档位。
 - 默认只读。需要修改文件时，将 `read-only` 改为 `workspace-write`，并写明允许修改的文件。
 - 在可信的非 Git 目录运行时，加 `--skip-git-repo-check`。

@@ -3,13 +3,14 @@
 商业文本、代码开发和金融分析共用同一命令。在目标工作目录运行，将任务、材料或文件路径及输出要求写入 `TASK` 块。
 
 ```bash
-agy --model gemini-4-neon-medium --output-format text --disable-slash-commands \
+agy --model gemini-4-neon-high --output-format text --disable-slash-commands \
   -p "$(cat <<'TASK'
 在这里填写任务、输入和输出要求。
 TASK
 )"
 ```
 
+- Neon 默认 `high`，简单任务用 `gemini-4-neon-medium`，深度研究和交叉评审用 `gemini-4-neon-xhigh`。
 - **可用模型（`agy models`）**：
   - 主力推理：`gemini-4-neon-low` / `gemini-4-neon-medium` / `gemini-4-neon-high` / `gemini-4-neon-xhigh`
   - 平衡/主力：`gemini-4-carbon-low` / `gemini-4-carbon-medium` / `gemini-4-carbon-high`
