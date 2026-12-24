@@ -1,0 +1,28 @@
+{
+ "run_id": "20261224-choice",
+ "experiment": "cross/2026-12-24-data-update",
+ "data_source": "choice",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-24 18:26 CST",
+ "limits": [
+  "DR007.IB、DR001.IB、USDCNY.IB 返回空；USDCNY.FX、USDCNYSP.IB、NHII.NHF、NHII.SPI 报 10003008",
+  "海外行情最新 12-23"
+ ],
+ "requests": "fetch.py、fetch_extra.py；共登录两次",
+ "failures": [
+  "首次登录漏取分合约布伦特与替代序列，故第二次登录补取"
+ ],
+ "raw": [
+  {
+   "path": "raw/choice.json",
+   "sha256": "590e39a6c485f350b907672c22d680691c1b17b10504b4f6e53f535afde989b0",
+   "bytes": 27533
+  },
+  {
+   "path": "raw/extra.json",
+   "sha256": "f61246b871613881c1ec1e83d13595411bb26b57c0cf35b2e8eaba76929f201c",
+   "bytes": 18677
+  }
+ ],
+ "outputs": []
+}

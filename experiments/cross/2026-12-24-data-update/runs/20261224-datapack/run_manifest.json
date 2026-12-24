@@ -1,0 +1,91 @@
+{
+ "run_id": "20261224-datapack",
+ "experiment": "cross/2026-12-24-data-update",
+ "data_source": "derived",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-24",
+ "requests": "无网络请求；旧 datapack + reports/新增观测.csv",
+ "limits": [
+  "11 条 Wind 序列停在 12-14 或 12-15",
+  "历史值差异沿用旧值",
+  "美债、全收益指数、估值没有独立来源核对"
+ ],
+ "raw": [],
+ "outputs": [
+  {
+   "path": "datapack/catalog.csv",
+   "sha256": "344efdd16b17dbb01af295eb5e3217752041980257ba3d706554773b9609b5dd",
+   "bytes": 53354
+  },
+  {
+   "path": "datapack/historical_monthly_snapshots.csv",
+   "sha256": "bf278621a6358e588a845d2a46df216fc3b889c01a0c97537fdc9811eb5020f0",
+   "bytes": 87654
+  },
+  {
+   "path": "datapack/metadata.md",
+   "sha256": "f09978dbec05d608f936874075e47f33b10b3bda029e0b0a153d081fa2b98c4a",
+   "bytes": 11878
+  },
+  {
+   "path": "datapack/series/01_growth_labor.csv",
+   "sha256": "b624900bf9aca49a88c241b1acf00e6234ab3d5253316e6317d9f20bd6c6512c",
+   "bytes": 44456
+  },
+  {
+   "path": "datapack/series/02_prices_pmi.csv",
+   "sha256": "d806c9e235d83d48e9f76d9111eac0c70b82178de0bf3d310a5cabfa5d830688",
+   "bytes": 42627
+  },
+  {
+   "path": "datapack/series/03_investment_property.csv",
+   "sha256": "9fe6bc31887e301d3f7479329d51b5ffb47085a1ffe54b5830f9131784174e02",
+   "bytes": 55750
+  },
+  {
+   "path": "datapack/series/04_fiscal_govbond.csv",
+   "sha256": "78b4bc7f3a30450c951c7ff3e0271990fc19d819979a80be850af14c8cc01179",
+   "bytes": 39518
+  },
+  {
+   "path": "datapack/series/05_money_credit.csv",
+   "sha256": "d51885eba5870b6a54a2ecb5491023694b3c5ae312f7f8445832924e873802e5",
+   "bytes": 106511
+  },
+  {
+   "path": "datapack/series/06_policy_liquidity.csv",
+   "sha256": "243158aaf6d550676361180cfd57e7d2b8d56adab7dc2074ce4b1b230262945a",
+   "bytes": 205717
+  },
+  {
+   "path": "datapack/series/07_bonds_spreads.csv",
+   "sha256": "5123110d3a863a383c44f08a7b9d12a9dcc92a1292a6469643aa67490d318c90",
+   "bytes": 2361171
+  },
+  {
+   "path": "datapack/series/08_equities_valuation.csv",
+   "sha256": "d6a03521a692b37d73af3e62ca33811db78b8643b712c323177a8dae3b291a73",
+   "bytes": 3141275
+  },
+  {
+   "path": "datapack/series/09_fx_overseas.csv",
+   "sha256": "2aa99499085f17670fbb1a55f02d6dfba791fd5372548d154da59f142335e9ad",
+   "bytes": 1518734
+  },
+  {
+   "path": "datapack/series/10_commodities_gold.csv",
+   "sha256": "bcc20a95aa18b5def2efe9d29e5c567e37fd48c1cb69aa685fb24da5ed975f5c",
+   "bytes": 2735925
+  },
+  {
+   "path": "datapack/series/11_housing_70cities_panel.csv",
+   "sha256": "01dc6e7feef9850fa4e0207f131c45a249048abf5340a9ce9a56af89b1b35ebc",
+   "bytes": 666675
+  },
+  {
+   "path": "datapack/summary_panel.csv",
+   "sha256": "cb02f51b02a72d79b3bd185a4e54879774f3cd476f3e824f27d79e06f156cd02",
+   "bytes": 76075
+  }
+ ]
+}

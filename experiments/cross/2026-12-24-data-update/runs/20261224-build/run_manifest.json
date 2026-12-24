@@ -1,0 +1,55 @@
+{
+ "run_id": "20261224-build",
+ "experiment": "cross/2026-12-24-data-update",
+ "data_source": "derived",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-24 18:45 CST",
+ "limits": [
+  "Wind 独有 11 条未续",
+  "美债、全收益指数、估值未做独立来源核对"
+ ],
+ "requests": "无网络请求；读取同级 run 的 raw 与旧 datapack",
+ "raw": [],
+ "outputs": [
+  {
+   "path": "../../reports/交叉核对.csv",
+   "sha256": "fa1f7513a405539786635acdee6f614e53baa1dc8cb541e1e91e06f1b0442feb",
+   "bytes": 2085
+  },
+  {
+   "path": "../../reports/对照表.csv",
+   "sha256": "cd7cba7b3782051247940e24fbdc7ae90f40af14039efcc8d2e5dbee42a1b907",
+   "bytes": 7164
+  },
+  {
+   "path": "../../reports/数据更新报告.md",
+   "sha256": "6dc82d9c70937d46984fa4f518c63d92c1baabd35a72dc42c36105dc8bbd882a",
+   "bytes": 7802
+  },
+  {
+   "path": "../../reports/新增观测.csv",
+   "sha256": "24e4aaa8b5b497fad9667c55ff5af2292f3d49bf949ef41874a753de860ec592",
+   "bytes": 38490
+  },
+  {
+   "path": "../../reports/盘点.csv",
+   "sha256": "8a34fc217def1c8a6d07e02bbd38067708e7422d852021d66c33bfd6f5c0e4ae",
+   "bytes": 27781
+  },
+  {
+   "path": "../../reports/补充序列.csv",
+   "sha256": "af9cf583f2ba8d9ef0b27e223cdbc0df0d5314d4167a8153d1396b460698b7dd",
+   "bytes": 29852
+  },
+  {
+   "path": "../../reports/重叠核对.csv",
+   "sha256": "4a4f2298215e964466f194310ab197c088690710ba132d45d9cb251442bcba1b",
+   "bytes": 9081
+  },
+  {
+   "path": "../../reports/重大事件表-20261217至1224.md",
+   "sha256": "081ee6cc4f0d2b030971e8a27d2ec56f2917566b45874a672824f2d2aa3db409",
+   "bytes": 8347
+  }
+ ]
+}

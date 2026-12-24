@@ -1,0 +1,27 @@
+{
+ "run_id": "20261224-hithink",
+ "experiment": "cross/2026-12-24-data-update",
+ "data_source": "hithink",
+ "status": "DONE",
+ "information_cutoff": "2026-12-24 收盘",
+ "limits": [],
+ "requests": "fetch.py",
+ "raw": [
+  {
+   "path": "raw/AUZL.SHF.json",
+   "sha256": "074ecea51a8cb32fb00af1a24019fc45b0a439495985cd4ddc9bc67e9e6d644d",
+   "bytes": 4800
+  },
+  {
+   "path": "raw/CUZL.SHF.json",
+   "sha256": "9228d25dcf899164a245da3cb1e8e1b9f482246014e37050b251e5835ba43337",
+   "bytes": 4484
+  },
+  {
+   "path": "raw/index.json",
+   "sha256": "67a325dd4136a812bd93e1e9c67afdbcc260bf98fed2f447c4077629df518c4b",
+   "bytes": 20709
+  }
+ ],
+ "outputs": []
+}

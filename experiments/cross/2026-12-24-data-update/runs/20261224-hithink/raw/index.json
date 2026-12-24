@@ -1,0 +1,689 @@
+{
+  "ok": true,
+  "command": "index.history-batch",
+  "data": {
+    "interval": "1d",
+    "adjust": null,
+    "item": [
+      {
+        "thscode": "000300.SH",
+        "timestamp": 1798041600000,
+        "item": [
+          {
+            "date_ms": 1796054400000,
+            "volume": 21047735000,
+            "turnover": 507622030000,
+            "open_price": 4075.4,
+            "high_price": 4096.17,
+            "low_price": 4066.61,
+            "close_price": 4082.27
+          },
+          {
+            "date_ms": 1796140800000,
+            "volume": 18320343000,
+            "turnover": 482426180000,
+            "open_price": 4080.88,
+            "high_price": 4093.55,
+            "low_price": 4053.87,
+            "close_price": 4076.09
+          },
+          {
+            "date_ms": 1796227200000,
+            "volume": 14888036000,
+            "turnover": 375097700000,
+            "open_price": 4058.42,
+            "high_price": 4075.64,
+            "low_price": 4045.48,
+            "close_price": 4059.93
+          },
+          {
+            "date_ms": 1796313600000,
+            "volume": 20337276000,
+            "turnover": 530201970000,
+            "open_price": 4085.97,
+            "high_price": 4085.97,
+            "low_price": 3992.69,
+            "close_price": 4005.79
+          },
+          {
+            "date_ms": 1796572800000,
+            "volume": 17621216000,
+            "turnover": 426995040000,
+            "open_price": 3994.77,
+            "high_price": 4007.48,
+            "low_price": 3968.62,
+            "close_price": 3994.11
+          },
+          {
+            "date_ms": 1796659200000,
+            "volume": 17447263000,
+            "turnover": 397348680000,
+            "open_price": 3994.35,
+            "high_price": 4025.92,
+            "low_price": 3969.47,
+            "close_price": 4013.84
+          },
+          {
+            "date_ms": 1796745600000,
+            "volume": 16135179000,
+            "turnover": 362830240000,
+            "open_price": 3999.21,
+            "high_price": 4004.77,
+            "low_price": 3981.29,
+            "close_price": 3995.85
+          },
+          {
+            "date_ms": 1796832000000,
+            "volume": 17905375000,
+            "turnover": 435742170000,
+            "open_price": 4009.06,
+            "high_price": 4053.65,
+            "low_price": 3993.71,
+            "close_price": 4016.95
+          },
+          {
+            "date_ms": 1796918400000,
+            "volume": 22779754000,
+            "turnover": 469911560000,
+            "open_price": 3976.23,
+            "high_price": 3995.91,
+            "low_price": 3952.37,
+            "close_price": 3989.75
+          },
+          {
+            "date_ms": 1797177600000,
+            "volume": 18739112000,
+            "turnover": 404644570000,
+            "open_price": 3993.1,
+            "high_price": 4021.09,
+            "low_price": 3986.73,
+            "close_price": 3998.25
+          },
+          {
+            "date_ms": 1797264000000,
+            "volume": 14458916000,
+            "turnover": 363857200000,
+            "open_price": 3976.16,
+            "high_price": 4002.57,
+            "low_price": 3976.16,
+            "close_price": 3991.33
+          },
+          {
+            "date_ms": 1797350400000,
+            "volume": 13801327000,
+            "turnover": 404373330000,
+            "open_price": 3967.76,
+            "high_price": 4013.08,
+            "low_price": 3965.31,
+            "close_price": 3995.2
+          },
+          {
+            "date_ms": 1797436800000,
+            "volume": 14173685000,
+            "turnover": 392092820000,
+            "open_price": 4003.41,
+            "high_price": 4015.23,
+            "low_price": 3987.81,
+            "close_price": 3992.54
+          },
+          {
+            "date_ms": 1797523200000,
+            "volume": 13970016000,
+            "turnover": 365652700000,
+            "open_price": 4008.44,
+            "high_price": 4018.04,
+            "low_price": 3974.1,
+            "close_price": 3990.7
+          },
+          {
+            "date_ms": 1797782400000,
+            "volume": 13698661000,
+            "turnover": 340187740000,
+            "open_price": 3989.07,
+            "high_price": 4007.47,
+            "low_price": 3984.25,
+            "close_price": 3987.46
+          },
+          {
+            "date_ms": 1797868800000,
+            "volume": 14843072000,
+            "turnover": 392555500000,
+            "open_price": 3980.92,
+            "high_price": 3992.63,
+            "low_price": 3947.67,
+            "close_price": 3956.55
+          },
+          {
+            "date_ms": 1797955200000,
+            "volume": 14492767000,
+            "turnover": 366023440000,
+            "open_price": 3948.95,
+            "high_price": 3964.73,
+            "low_price": 3915.95,
+            "close_price": 3929.45
+          },
+          {
+            "date_ms": 1798041600000,
+            "volume": 12737079700,
+            "turnover": 311025880000,
+            "open_price": 3933.5,
+            "high_price": 3936.96,
+            "low_price": 3915.14,
+            "close_price": 3929.5
+          }
+        ]
+      },
+      {
+        "thscode": "000906.SH",
+        "timestamp": 1798041600000,
+        "item": [
+          {
+            "date_ms": 1796054400000,
+            "volume": 37071560000,
+            "turnover": 853051030000,
+            "open_price": 4489.46,
+            "high_price": 4516.87,
+            "low_price": 4474.59,
+            "close_price": 4491.29
+          },
+          {
+            "date_ms": 1796140800000,
+            "volume": 33179965000,
+            "turnover": 817836240000,
+            "open_price": 4495.92,
+            "high_price": 4523.09,
+            "low_price": 4468.84,
+            "close_price": 4500.01
+          },
+          {
+            "date_ms": 1796227200000,
+            "volume": 29034680000,
+            "turnover": 690851100000,
+            "open_price": 4482.84,
+            "high_price": 4515.6,
+            "low_price": 4474.48,
+            "close_price": 4490.72
+          },
+          {
+            "date_ms": 1796313600000,
+            "volume": 38158077000,
+            "turnover": 924140680000,
+            "open_price": 4519.18,
+            "high_price": 4519.18,
+            "low_price": 4406.59,
+            "close_price": 4414.41
+          },
+          {
+            "date_ms": 1796572800000,
+            "volume": 32493825000,
+            "turnover": 731495290000,
+            "open_price": 4395.39,
+            "high_price": 4426.21,
+            "low_price": 4365.84,
+            "close_price": 4394.09
+          },
+          {
+            "date_ms": 1796659200000,
+            "volume": 32417305000,
+            "turnover": 696161300000,
+            "open_price": 4394.04,
+            "high_price": 4454.3,
+            "low_price": 4366.06,
+            "close_price": 4440.44
+          },
+          {
+            "date_ms": 1796745600000,
+            "volume": 30207413000,
+            "turnover": 625199330000,
+            "open_price": 4420.72,
+            "high_price": 4432.82,
+            "low_price": 4397.85,
+            "close_price": 4420.54
+          },
+          {
+            "date_ms": 1796832000000,
+            "volume": 32855789000,
+            "turnover": 759775880000,
+            "open_price": 4437.58,
+            "high_price": 4501.71,
+            "low_price": 4421.2,
+            "close_price": 4449.81
+          },
+          {
+            "date_ms": 1796918400000,
+            "volume": 40740419000,
+            "turnover": 806562070000,
+            "open_price": 4392.81,
+            "high_price": 4423.17,
+            "low_price": 4371.53,
+            "close_price": 4414.27
+          },
+          {
+            "date_ms": 1797177600000,
+            "volume": 34580043000,
+            "turnover": 659033890000,
+            "open_price": 4423.12,
+            "high_price": 4457.21,
+            "low_price": 4410.56,
+            "close_price": 4427.44
+          },
+          {
+            "date_ms": 1797264000000,
+            "volume": 27718533000,
+            "turnover": 591228640000,
+            "open_price": 4403.54,
+            "high_price": 4443.74,
+            "low_price": 4403.53,
+            "close_price": 4427.62
+          },
+          {
+            "date_ms": 1797350400000,
+            "volume": 26746534000,
+            "turnover": 651461680000,
+            "open_price": 4402.5,
+            "high_price": 4459.95,
+            "low_price": 4399.21,
+            "close_price": 4431.75
+          },
+          {
+            "date_ms": 1797436800000,
+            "volume": 25232566000,
+            "turnover": 614593470000,
+            "open_price": 4441.58,
+            "high_price": 4456.61,
+            "low_price": 4420.34,
+            "close_price": 4425.08
+          },
+          {
+            "date_ms": 1797523200000,
+            "volume": 26019466000,
+            "turnover": 576863010000,
+            "open_price": 4445.83,
+            "high_price": 4456.57,
+            "low_price": 4396.57,
+            "close_price": 4413.49
+          },
+          {
+            "date_ms": 1797782400000,
+            "volume": 26542896000,
+            "turnover": 565332910000,
+            "open_price": 4412.83,
+            "high_price": 4442.79,
+            "low_price": 4412.83,
+            "close_price": 4427.02
+          },
+          {
+            "date_ms": 1797868800000,
+            "volume": 27354446000,
+            "turnover": 625790090000,
+            "open_price": 4420.13,
+            "high_price": 4435.02,
+            "low_price": 4380.17,
+            "close_price": 4386.55
+          },
+          {
+            "date_ms": 1797955200000,
+            "volume": 26261374000,
+            "turnover": 572592280000,
+            "open_price": 4377.27,
+            "high_price": 4393.56,
+            "low_price": 4333.41,
+            "close_price": 4345.46
+          },
+          {
+            "date_ms": 1798041600000,
+            "volume": 24986214000,
+            "turnover": 506964680000,
+            "open_price": 4352.22,
+            "high_price": 4364.4,
+            "low_price": 4336.29,
+            "close_price": 4351.52
+          }
+        ]
+      },
+      {
+        "thscode": "883421.TI",
+        "timestamp": 1798041600000,
+        "item": [
+          {
+            "date_ms": 1796054400000,
+            "volume": 120515474000,
+            "turnover": 1899377100000,
+            "open_price": 1202.775,
+            "high_price": 1210.614,
+            "low_price": 1189.13,
+            "close_price": 1197.959
+          },
+          {
+            "date_ms": 1796140800000,
+            "volume": 109972981000,
+            "turnover": 1818124900000,
+            "open_price": 1201.683,
+            "high_price": 1218.586,
+            "low_price": 1199.74,
+            "close_price": 1213.21
+          },
+          {
+            "date_ms": 1796227200000,
+            "volume": 104666061000,
+            "turnover": 1628107500000,
+            "open_price": 1211.121,
+            "high_price": 1230.189,
+            "low_price": 1209.396,
+            "close_price": 1222.201
+          },
+          {
+            "date_ms": 1796313600000,
+            "volume": 124931016000,
+            "turnover": 2023037100000,
+            "open_price": 1225.615,
+            "high_price": 1230.625,
+            "low_price": 1173.992,
+            "close_price": 1173.992
+          },
+          {
+            "date_ms": 1796572800000,
+            "volume": 103479723000,
+            "turnover": 1574195600000,
+            "open_price": 1163.325,
+            "high_price": 1182.964,
+            "low_price": 1148.311,
+            "close_price": 1157.265
+          },
+          {
+            "date_ms": 1796659200000,
+            "volume": 104441376000,
+            "turnover": 1557598800000,
+            "open_price": 1158.186,
+            "high_price": 1197.83,
+            "low_price": 1151.679,
+            "close_price": 1197.83
+          },
+          {
+            "date_ms": 1796745600000,
+            "volume": 97410500000,
+            "turnover": 1421717900000,
+            "open_price": 1192.547,
+            "high_price": 1197.145,
+            "low_price": 1175.251,
+            "close_price": 1184.439
+          },
+          {
+            "date_ms": 1796832000000,
+            "volume": 105266482000,
+            "turnover": 1667151500000,
+            "open_price": 1190.589,
+            "high_price": 1211.997,
+            "low_price": 1182.348,
+            "close_price": 1202.591
+          },
+          {
+            "date_ms": 1796918400000,
+            "volume": 117182604000,
+            "turnover": 1714089800000,
+            "open_price": 1182.324,
+            "high_price": 1207.514,
+            "low_price": 1181.064,
+            "close_price": 1205.196
+          },
+          {
+            "date_ms": 1797177600000,
+            "volume": 110196688000,
+            "turnover": 1489373200000,
+            "open_price": 1213.051,
+            "high_price": 1224.463,
+            "low_price": 1203.096,
+            "close_price": 1214.071
+          },
+          {
+            "date_ms": 1797264000000,
+            "volume": 94713057000,
+            "turnover": 1351404600000,
+            "open_price": 1208.833,
+            "high_price": 1216.349,
+            "low_price": 1194.502,
+            "close_price": 1210.308
+          },
+          {
+            "date_ms": 1797350400000,
+            "volume": 90276154000,
+            "turnover": 1401642300000,
+            "open_price": 1202.106,
+            "high_price": 1213.545,
+            "low_price": 1192.644,
+            "close_price": 1202.126
+          },
+          {
+            "date_ms": 1797436800000,
+            "volume": 87327423000,
+            "turnover": 1351264300000,
+            "open_price": 1205.694,
+            "high_price": 1212.765,
+            "low_price": 1203.585,
+            "close_price": 1205.279
+          },
+          {
+            "date_ms": 1797523200000,
+            "volume": 94405638000,
+            "turnover": 1346478800000,
+            "open_price": 1214.268,
+            "high_price": 1221.311,
+            "low_price": 1193.118,
+            "close_price": 1197.628
+          },
+          {
+            "date_ms": 1797782400000,
+            "volume": 95542004000,
+            "turnover": 1359704900000,
+            "open_price": 1198.242,
+            "high_price": 1225.232,
+            "low_price": 1198.134,
+            "close_price": 1223.602
+          },
+          {
+            "date_ms": 1797868800000,
+            "volume": 94882387000,
+            "turnover": 1433866000000,
+            "open_price": 1223.195,
+            "high_price": 1227.035,
+            "low_price": 1202.781,
+            "close_price": 1204.271
+          },
+          {
+            "date_ms": 1797955200000,
+            "volume": 91807184000,
+            "turnover": 1310898450000,
+            "open_price": 1201.141,
+            "high_price": 1206.598,
+            "low_price": 1172.514,
+            "close_price": 1176.592
+          },
+          {
+            "date_ms": 1798041600000,
+            "volume": 85586327000,
+            "turnover": 1198109710000,
+            "open_price": 1179.559,
+            "high_price": 1190.29,
+            "low_price": 1173.512,
+            "close_price": 1182.328
+          }
+        ]
+      },
+      {
+        "thscode": "883957.TI",
+        "timestamp": 1798041600000,
+        "item": [
+          {
+            "date_ms": 1796054400000,
+            "volume": 121484801000,
+            "turnover": 1917469500000,
+            "open_price": 1622.639,
+            "high_price": 1632.658,
+            "low_price": 1602.576,
+            "close_price": 1614.341
+          },
+          {
+            "date_ms": 1796140800000,
+            "volume": 110819145000,
+            "turnover": 1834860000000,
+            "open_price": 1619.151,
+            "high_price": 1642.711,
+            "low_price": 1617.054,
+            "close_price": 1635.377
+          },
+          {
+            "date_ms": 1796227200000,
+            "volume": 105481986000,
+            "turnover": 1644281500000,
+            "open_price": 1632.5,
+            "high_price": 1658.417,
+            "low_price": 1630.069,
+            "close_price": 1646.865
+          },
+          {
+            "date_ms": 1796313600000,
+            "volume": 125806446000,
+            "turnover": 2040090300000,
+            "open_price": 1651.139,
+            "high_price": 1657.685,
+            "low_price": 1580.621,
+            "close_price": 1580.621
+          },
+          {
+            "date_ms": 1796572800000,
+            "volume": 104066122000,
+            "turnover": 1585116500000,
+            "open_price": 1566.461,
+            "high_price": 1591.625,
+            "low_price": 1544.783,
+            "close_price": 1556.608
+          },
+          {
+            "date_ms": 1796659200000,
+            "volume": 105057990000,
+            "turnover": 1568604400000,
+            "open_price": 1557.482,
+            "high_price": 1611.291,
+            "low_price": 1549.214,
+            "close_price": 1611.291
+          },
+          {
+            "date_ms": 1796745600000,
+            "volume": 97963153000,
+            "turnover": 1431240700000,
+            "open_price": 1604.112,
+            "high_price": 1610.428,
+            "low_price": 1580.454,
+            "close_price": 1592.517
+          },
+          {
+            "date_ms": 1796832000000,
+            "volume": 105883529000,
+            "turnover": 1678654500000,
+            "open_price": 1600.821,
+            "high_price": 1629.663,
+            "low_price": 1590,
+            "close_price": 1616.654
+          },
+          {
+            "date_ms": 1796918400000,
+            "volume": 117758003000,
+            "turnover": 1724715900000,
+            "open_price": 1589.441,
+            "high_price": 1622.175,
+            "low_price": 1587.617,
+            "close_price": 1619.087
+          },
+          {
+            "date_ms": 1797177600000,
+            "volume": 110738296000,
+            "turnover": 1498965200000,
+            "open_price": 1629.671,
+            "high_price": 1645.14,
+            "low_price": 1616.603,
+            "close_price": 1631.284
+          },
+          {
+            "date_ms": 1797264000000,
+            "volume": 95221529000,
+            "turnover": 1360499400000,
+            "open_price": 1624.407,
+            "high_price": 1634.227,
+            "low_price": 1605.635,
+            "close_price": 1626.116
+          },
+          {
+            "date_ms": 1797350400000,
+            "volume": 90761572000,
+            "turnover": 1410779000000,
+            "open_price": 1615.296,
+            "high_price": 1630.964,
+            "low_price": 1602.992,
+            "close_price": 1615.638
+          },
+          {
+            "date_ms": 1797436800000,
+            "volume": 87821523000,
+            "turnover": 1360414800000,
+            "open_price": 1620.681,
+            "high_price": 1629.972,
+            "low_price": 1617.677,
+            "close_price": 1619.86
+          },
+          {
+            "date_ms": 1797523200000,
+            "volume": 94970088000,
+            "turnover": 1356377400000,
+            "open_price": 1631.958,
+            "high_price": 1641.164,
+            "low_price": 1602.963,
+            "close_price": 1608.864
+          },
+          {
+            "date_ms": 1797782400000,
+            "volume": 96035166000,
+            "turnover": 1368456900000,
+            "open_price": 1609.483,
+            "high_price": 1645.405,
+            "low_price": 1609.26,
+            "close_price": 1642.945
+          },
+          {
+            "date_ms": 1797868800000,
+            "volume": 95406212000,
+            "turnover": 1443167700000,
+            "open_price": 1642.156,
+            "high_price": 1647.238,
+            "low_price": 1614.765,
+            "close_price": 1616.695
+          },
+          {
+            "date_ms": 1797955200000,
+            "volume": 92309185000,
+            "turnover": 1319017190000,
+            "open_price": 1612.553,
+            "high_price": 1619.652,
+            "low_price": 1573.784,
+            "close_price": 1579.15
+          },
+          {
+            "date_ms": 1798041600000,
+            "volume": 86058735000,
+            "turnover": 1205811650000,
+            "open_price": 1583.077,
+            "high_price": 1598.063,
+            "low_price": 1575.241,
+            "close_price": 1587.17
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "source": "remote",
+    "request_id": "28cd37293d534cd490ca95a28673de52",
+    "count": 4,
+    "truncated": false,
+    "schema_version": "1"
+  }
+}

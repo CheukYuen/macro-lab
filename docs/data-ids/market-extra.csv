@@ -1,0 +1,16 @@
+id,name,source,unit,frequency,query
+B00Y.ICE,ICE布伦特原油连续,Choice,美元/桶,日,csd CLOSE/CLEAR/VOLUME/HQOI/MAINFORCE
+B27G.ICE,ICE布伦特原油2027年2月合约,Choice,美元/桶,日,csd CLOSE/CLEAR/VOLUME/HQOI
+B27H.ICE,ICE布伦特原油2027年3月合约,Choice,美元/桶,日,csd CLOSE/CLEAR/VOLUME/HQOI
+NHII.NH,南华工业品指数,Choice,点,日,csd CLOSE
+AU9999.SGE,上金所Au99.99,Choice,元/克,日,csd CLOSE
+HSCEI.HI,恒生中国企业指数,Choice,点,日,csd CLOSE
+HSTECH.HI,恒生科技指数,Choice,点,日,csd CLOSE
+H00300.CSI,沪深300全收益,Choice,点,日,csd CLOSE
+H00922.CSI,中证红利全收益,Choice,点,日,csd CLOSE
+CYCC41B,同业存单AAA曲线,货币网,%,日,ClsYldCurvHis bondType
+CYCC82B,中短票AAA曲线,货币网,%,日,ClsYldCurvHis bondType
+CYCC82D,中短票AA+曲线,货币网,%,日,ClsYldCurvHis bondType
+CYCC82E,中短票AA曲线,货币网,%,日,ClsYldCurvHis bondType
+CYCC83E,无担保企业债AA(2)曲线,货币网,%,日,ClsYldCurvHis bondType
+CYCC000,国债曲线,货币网,%,日,ClsYldCurvHis bondType

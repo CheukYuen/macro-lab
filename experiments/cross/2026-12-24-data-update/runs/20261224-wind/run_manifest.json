@@ -1,0 +1,22 @@
+{
+ "run_id": "20261224-wind",
+ "experiment": "cross/2026-12-24-data-update",
+ "data_source": "wind",
+ "status": "BLOCKED",
+ "information_cutoff": "2026-12-24",
+ "limits": [
+  "积分余额不足，没有取得任何序列"
+ ],
+ "requests": "fetch.py",
+ "failures": [
+  "首个请求即返回积分不足，随后停止"
+ ],
+ "raw": [
+  {
+   "path": "raw/wind-rates-failed.json",
+   "sha256": "92f025c052e0053696ed815358f9cbf4b45e68f5a3416579798803e86ab31cf9",
+   "bytes": 267
+  }
+ ],
+ "outputs": []
+}
