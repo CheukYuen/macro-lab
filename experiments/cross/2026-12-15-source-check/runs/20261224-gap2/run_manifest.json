@@ -1,0 +1,292 @@
+{
+ "run_id": "20261224-gap2",
+ "experiment": "cross/2026-12-15-source-check",
+ "data_source": "wind+customs+nbs+csi",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-16",
+ "retrieved_at": "2026-12-24",
+ "requests": [
+  "中证官网 index-perf：H00922、000688CNY01，至 2026-12-15",
+  "Wind EDB：docs/data-ids/wind-trade-housing.csv 的 8 个 ID，2021-01-01 至 2026-12-15",
+  "海关总署英文站快讯表（美元）：主要进口商品 2024-02 至 2026-11，网址见 raw/customs/urls.csv；主要出口商品 2026-11，http://english.customs.gov.cn/Statics/98edefdd-71d1-439b-a706-bcbd581c80d3.html",
+  "统计局：https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html",
+  "统计局：https://www.stats.gov.cn/sj/zxfbhjd/202602/t20260228_1962662.html",
+  "统计局：https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965310.html",
+  "统计局：https://www.stats.gov.cn/sj/zxfbhjd/202610/t20261019_1965615.html",
+  "统计局：https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965840.html",
+  "统计局：https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html",
+  "人民网：http://finance.people.com.cn/n1/2026/0819/c1004-40782063.html"
+ ],
+ "history": [
+  "Wind 检索计算机进口时返回账户积分余额不足，改用海关英文站。",
+  "海关中文站网页对脚本访问返回 412，未绕过，改用英文站公开页面。",
+  "Gemini 联网搜索仅用于找来源，未打开原页面，其数字均未采用。",
+  "整理时曾把 2024、2025 年 2 月表的 1-2 月合计误作 2 月单月，交叉核对发现后已修正。"
+ ],
+ "limits": [
+  "二手房网签面积无官方月度历史，仅 2024、2025 全年及 2026 年 7-11 月累计值",
+  "计算机进出口无总数量，不能拆量价；集成电路单价为自算，受产品结构影响",
+  "Wind 商品序列更新于 2026-12-18，晚于信息截止日；11 月金额已与 12-08 快讯核对",
+  "未补出口分国别与最终用途拆分、第 85 章价格和数量指数",
+  "尚未并入数据台账"
+ ],
+ "raw": [
+  {
+   "path": "raw/csi-000688CNY01.json",
+   "sha256": "81b09b0e004d8911cca4997522d70c6ac6824bb67a7fb6e632e67cf58013b19f",
+   "bytes": 696348
+  },
+  {
+   "path": "raw/csi-H00922.json",
+   "sha256": "7145bbdfd7add45cdbb65f9610b2b4e5323633bbeb771d2f39cc257e81c180ab",
+   "bytes": 985661
+  },
+  {
+   "path": "raw/customs/export-2026-11.html",
+   "sha256": "0a8cd3056341c18a95860588db01c7441b7a9694e567c7363a59e44fc98636fb",
+   "bytes": 39755
+  },
+  {
+   "path": "raw/customs/import-2024-02.html",
+   "sha256": "2d282674343536f5d1e2cfa602a9f31fd587e63c53e095eb2a7e00a55a284a6c",
+   "bytes": 27305
+  },
+  {
+   "path": "raw/customs/import-2024-03.html",
+   "sha256": "4795775f18b4c95522a47364c28680f7bd157ba3f0b08fad27eee3be8be83e5c",
+   "bytes": 30453
+  },
+  {
+   "path": "raw/customs/import-2024-04.html",
+   "sha256": "6ac18e66d62277f15ee24231dab6a507db7647d17d732c82a713ea7af3c1e879",
+   "bytes": 30460
+  },
+  {
+   "path": "raw/customs/import-2024-05.html",
+   "sha256": "567c4aa1fef603c11619c6d233ae67a0ea910ccb90e11700752462d76f0f4a15",
+   "bytes": 30475
+  },
+  {
+   "path": "raw/customs/import-2024-06.html",
+   "sha256": "d86f9b344192b451fc12961ada860030f6af59fc1ae24642a0ceefc631892afe",
+   "bytes": 30490
+  },
+  {
+   "path": "raw/customs/import-2024-07.html",
+   "sha256": "07fcf5a60cbd09dd4d362b335537d7d910d27055425a6ffbbfc9de94a95d570a",
+   "bytes": 30491
+  },
+  {
+   "path": "raw/customs/import-2024-08.html",
+   "sha256": "82e2627a6cd08c82fd0e7e6a8d6b4879472f9c777f4bd5824f5d195e13080e36",
+   "bytes": 43680
+  },
+  {
+   "path": "raw/customs/import-2024-09.html",
+   "sha256": "91aa3ee3183a04f5eba218f92f46516a6f451f0c203bc178dc6fdda559a543fa",
+   "bytes": 42534
+  },
+  {
+   "path": "raw/customs/import-2024-10.html",
+   "sha256": "0192bc884b9055b370ef7615a60a71f2aa4e32b8a898033d454ec02708c2e273",
+   "bytes": 30524
+  },
+  {
+   "path": "raw/customs/import-2024-11.html",
+   "sha256": "85f31bfe85f8751051e9b71c38faff48520bb6d39253ab5105b8608506b64b4f",
+   "bytes": 42546
+  },
+  {
+   "path": "raw/customs/import-2024-12.html",
+   "sha256": "3151ab3459ec0c4c79c35a5592c4947b02e49e752f5338c61b0ad62f069c177c",
+   "bytes": 44073
+  },
+  {
+   "path": "raw/customs/import-2025-02.html",
+   "sha256": "c778e8467e08e5710a1833e4a4e5831cf0861669532fe368700f45b1b4c87555",
+   "bytes": 36605
+  },
+  {
+   "path": "raw/customs/import-2025-03.html",
+   "sha256": "cadd2ab5f2c1e797865ba9b3fb47b272fccca1b28d7b647e62f732c0970afd85",
+   "bytes": 43630
+  },
+  {
+   "path": "raw/customs/import-2025-04.html",
+   "sha256": "9a531c5c66f7bee2c77dc0e1f965239a65f4d05b0934170dcd36028c9ebb7a32",
+   "bytes": 43647
+  },
+  {
+   "path": "raw/customs/import-2025-05.html",
+   "sha256": "8dfa03063d4e278acbb3b67bc133ea64f963f759f854ca20d34fff5c5b8f5b96",
+   "bytes": 43637
+  },
+  {
+   "path": "raw/customs/import-2025-06.html",
+   "sha256": "b395d2c79d14e6a299fff643a0d12aa44ed48e0c5fc82aebcd7af98590c348ff",
+   "bytes": 42493
+  },
+  {
+   "path": "raw/customs/import-2025-07.html",
+   "sha256": "ab5690978196aa00ec2999ff6a39a491709c0dd3843a8414b520c18ade1f514f",
+   "bytes": 42491
+  },
+  {
+   "path": "raw/customs/import-2025-08.html",
+   "sha256": "0dc2f415e93ab048ab72c503d2b33a9d3a93c26081c1605619f71cd8974f2dec",
+   "bytes": 29300
+  },
+  {
+   "path": "raw/customs/import-2025-09.html",
+   "sha256": "c90379ceddaddfb234eab9729e628a386ec8fc102736c9153ec3cdecf5c6f747",
+   "bytes": 29307
+  },
+  {
+   "path": "raw/customs/import-2025-10.html",
+   "sha256": "bba42e7f6a4bc90eb6ad109918484722be235b89385192891bda12395e58456f",
+   "bytes": 43637
+  },
+  {
+   "path": "raw/customs/import-2025-11.html",
+   "sha256": "5e663fbaaa47bde04ba9cfad2f759b69cf22d3eea1dcff2009cf46e1c700d7ab",
+   "bytes": 42450
+  },
+  {
+   "path": "raw/customs/import-2025-12.html",
+   "sha256": "7b8c81534fcbe0d5c193672147e983dd83795224110e23a9632d8ddf24ac0757",
+   "bytes": 42659
+  },
+  {
+   "path": "raw/customs/import-2026-02.html",
+   "sha256": "8d6e4c45e3f0ec5674bf3d4ed25585f3479bf4d3ebed48cc29ea2cbbbb89aacc",
+   "bytes": 81752
+  },
+  {
+   "path": "raw/customs/import-2026-03.html",
+   "sha256": "c7d512c041c3c08c9dcf9c3fcd09def643681123c365b40b53a58280bbe76930",
+   "bytes": 81797
+  },
+  {
+   "path": "raw/customs/import-2026-04.html",
+   "sha256": "f3ca1c4587710e8b6ded476462d35c6268ceb2b3086c57e0679def0e3e9d47ca",
+   "bytes": 81817
+  },
+  {
+   "path": "raw/customs/import-2026-05.html",
+   "sha256": "07b5d54c850c42f418ff0fb82f6acd3dcecb0376abe4b2cb78dbedb2146a7693",
+   "bytes": 43669
+  },
+  {
+   "path": "raw/customs/import-2026-06.html",
+   "sha256": "1b6a28078dea94baac2d0ae6c82a11625fd4509a24fa81122f7254ee6bbe44d7",
+   "bytes": 43846
+  },
+  {
+   "path": "raw/customs/import-2026-07.html",
+   "sha256": "1b3d82be2a822dd55b33b3ce251f7857d49ffd3c261c3978f1625eca3a837416",
+   "bytes": 41940
+  },
+  {
+   "path": "raw/customs/import-2026-08.html",
+   "sha256": "cbf2a8d8f573d4b4e731cc039358448593ada8c1fe72ffbef08d3a57f78db101",
+   "bytes": 42177
+  },
+  {
+   "path": "raw/customs/import-2026-09.html",
+   "sha256": "0ddde28a173cb2cf352c655cd5a1575aa5c9923c99bfa836fb0e127fbaa6a75f",
+   "bytes": 42185
+  },
+  {
+   "path": "raw/customs/import-2026-10.html",
+   "sha256": "5303115b66829f4d4ca71626e3156721b3c93d585612823ec132334bff238290",
+   "bytes": 42190
+  },
+  {
+   "path": "raw/customs/import-2026-11.html",
+   "sha256": "ea07dab60b6af2bd68d06d67beaf5c0ee7c6993da4906a73ec48ed1410ddeab5",
+   "bytes": 42196
+  },
+  {
+   "path": "raw/customs/urls.csv",
+   "sha256": "4c651d1c45eae5fc1d2f3701feef3cc188c2f76ce2e4d66f8b1a5a13cc576c26",
+   "bytes": 2827
+  },
+  {
+   "path": "raw/nbs/2024-annual.html",
+   "sha256": "3e732426d3cbdb84b13168a3fa2daa7aa30663e05d7247e090abd4506aa03e39",
+   "bytes": 1131874
+  },
+  {
+   "path": "raw/nbs/2025-annual.html",
+   "sha256": "08da28a6c88328c324e04038911f24f9d66415c6db1893fc0fd9d8f5a6adc721",
+   "bytes": 1118852
+  },
+  {
+   "path": "raw/nbs/2026-07-people.html",
+   "sha256": "0b28cfd044301875458c1d0ca196c950dff5b5b040b28d3f9134efd517ae3fa3",
+   "bytes": 44557
+  },
+  {
+   "path": "raw/nbs/2026-08.html",
+   "sha256": "0345aa69391d4b0bb8beebf23d29915bbc41eb95fc070eaf9e760ded96548127",
+   "bytes": 251055
+  },
+  {
+   "path": "raw/nbs/2026-09.html",
+   "sha256": "af1856da1c5eaa7713800a0a1b88f91df1e546702cfc8a5d99e1008887015b8c",
+   "bytes": 250668
+  },
+  {
+   "path": "raw/nbs/2026-10.html",
+   "sha256": "7a1528e1624c4d317241539fd618a07b5b876b4b2a8686b12e928b94643715ea",
+   "bytes": 251630
+  },
+  {
+   "path": "raw/nbs/2026-11.html",
+   "sha256": "5a69c997c1f71944ac22d98f88d36b021c44d511703c1258ead86bbaeb3c25a2",
+   "bytes": 248323
+  },
+  {
+   "path": "raw/wind-housing.json",
+   "sha256": "111f5c9349ec5e63b3b92e71daa8f34a84216d8c5956bd5138e01dbad546dbeb",
+   "bytes": 756
+  },
+  {
+   "path": "raw/wind-index.json",
+   "sha256": "baafaf9cb1f7d9f9b376a0d8358dfeea30a10572bd1432acd74176c97833f783",
+   "bytes": 3551
+  },
+  {
+   "path": "raw/wind-trade.json",
+   "sha256": "0c1eb2f9f1c21ba74d7790ce5bbf9ade19086a67571bebb99e984818694eedb8",
+   "bytes": 10344
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/补充-gap2.md",
+   "sha256": "71bbb5fee6f028db5376452a73fd240a74f23cd74f08e5303faaa29974fdde90",
+   "bytes": 3996
+  },
+  {
+   "path": "../../reports/补充-gap2.商品量价.csv",
+   "sha256": "28817998023973e6f40f1c961bebf3a6b1bcf8eee7c52500fe4d4aaea96994f3",
+   "bytes": 16233
+  },
+  {
+   "path": "../../reports/补充-gap2.出口指数.csv",
+   "sha256": "c6db509a9441a61f2847797c4afc8440c82e0e8f17db487807a032bab10f4832",
+   "bytes": 1454
+  },
+  {
+   "path": "../../reports/补充-gap2.二手房网签.csv",
+   "sha256": "b0d1bb7ed05407e2fbde71552c0120b8caa02f78060c8132d751b8923b549d90",
+   "bytes": 493
+  },
+  {
+   "path": "../../reports/补充-gap2.全收益.csv",
+   "sha256": "a7035e44022c545d616b41609ab9d4290969a709acfccd477c6baae7d515fa96",
+   "bytes": 262310
+  }
+ ]
+}

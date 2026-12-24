@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "requestId": "f26f7d61eac2a7e9878d57d5751d5ace"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"metrics\":[{\"meta\":{\"code\":\"B9975881\",\"name\":\"中国:二手房交易网签面积:累计值\",\"unit\":\"万平方米\",\"source\":\"国家统计局\",\"magnitude\":\"万\",\"updateDate\":\"20261215\",\"beginDate\":\"20260831\",\"endDate\":\"20261130\",\"freq\":\"月\"},\"date\":[\"20260831\",\"20260930\",\"20261031\",\"20261130\"],\"value\":[54923,61746,67971,74689]}]}"
+    }
+  ],
+  "isError": false,
+  "cli_meta": {
+    "schema_version": "1.0",
+    "server_type": "economic_data",
+    "tool_name": "query_economic_indicator_data",
+    "completeness": "not_asserted",
+    "tables": [],
+    "warnings": []
+  }
+}
