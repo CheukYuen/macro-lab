@@ -1,0 +1,56 @@
+{
+ "run_id": "20261224-ine",
+ "experiment": "cross/2026-12-24-crude-proxy",
+ "data_source": "ine",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-24 Asia/Shanghai，行情统计截至 2026-12-15",
+ "requests": [
+  "https://www.ine.cn/data/tradedata/future/dailydata/kx{YYYYMMDD}.dat"
+ ],
+ "limits": [
+  "抽样，未逐日全取",
+  "raw 只存原油各合约行，另记整份响应的 sha256；不是完整原始响应"
+ ],
+ "history": [
+  "起初逐日全取，每次约 2 秒，两次主动中止后改为月末与换月日抽样，已取部分保留"
+ ],
+ "raw": [
+  {
+   "path": "raw/sc-2018.jsonl",
+   "sha256": "caa959760be48be4bb6a4e726f083280feb1ea114ce0938694757a7ce98d5692",
+   "bytes": 1001485
+  },
+  {
+   "path": "raw/sc-2021.jsonl",
+   "sha256": "267919eadcdb0f5eacba7bff0c4ffc824b9bcc3c8c774abdd39515f790168c46",
+   "bytes": 412744
+  },
+  {
+   "path": "raw/sc-2024.jsonl",
+   "sha256": "5ed5fefc9abf1ccb047481b12803c73b5b516c16af392ca9cc5c4fe5db00a0e3",
+   "bytes": 423028
+  },
+  {
+   "path": "raw/sc-sample-0.jsonl",
+   "sha256": "ca23ce1610e1098107ed6d85e96d56a99e53477f0613ab3b039dc83ff5f9b545",
+   "bytes": 820082
+  },
+  {
+   "path": "raw/sc-sample-1.jsonl",
+   "sha256": "4c4b8daffbcd83e74acae4c7a3da88b4f0f92f49d14065b59598df961bab14bd",
+   "bytes": 811198
+  },
+  {
+   "path": "raw/sc-sample-2.jsonl",
+   "sha256": "5005ec44028e78808181bd16c4934693ce90d19ca7dbe554821596ab812a5b9e",
+   "bytes": 812540
+  }
+ ],
+ "outputs": [
+  {
+   "path": "run.py",
+   "sha256": "a987e2833abf7516f61baebf413eb63ec036dcd42c37139bd09ff936978725bb",
+   "bytes": 2853
+  }
+ ]
+}

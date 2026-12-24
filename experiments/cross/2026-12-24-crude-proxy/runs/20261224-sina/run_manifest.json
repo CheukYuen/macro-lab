@@ -1,0 +1,35 @@
+{
+ "run_id": "20261224-sina",
+ "experiment": "cross/2026-12-24-crude-proxy",
+ "data_source": "sina",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-24 Asia/Shanghai，行情统计截至 2026-12-15",
+ "requests": [
+  "GlobalFuturesDailyKLine OIL",
+  "InnerFutures getDailyKLine SC0"
+ ],
+ "limits": [
+  "布伦特自 2016-12-26 起，无结算价和合约",
+  "取数时 2026-12-24 当日未收盘，比较只用到 12-15"
+ ],
+ "history": [],
+ "raw": [
+  {
+   "path": "raw/OIL.txt",
+   "sha256": "0bf414636998e1ae021717f4b82d7ac292a7c38367d07beb920aef4187ffeda6",
+   "bytes": 337568
+  },
+  {
+   "path": "raw/SC0.txt",
+   "sha256": "04f552f306e8c7cf32db3b981033dc2e267ef2496605dba9d86e22167f4badae",
+   "bytes": 241543
+  }
+ ],
+ "outputs": [
+  {
+   "path": "run.py",
+   "sha256": "ea3a691b2c2a48a029a8a2dfd9c88a9d14fcfc0439a1d547ddc3b0530f1ed732",
+   "bytes": 941
+  }
+ ]
+}

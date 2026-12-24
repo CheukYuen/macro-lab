@@ -1,0 +1,29 @@
+{
+ "run_id": "20261224-hithink",
+ "experiment": "cross/2026-12-24-crude-proxy",
+ "data_source": "hithink",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-24 Asia/Shanghai，行情统计截至 2026-12-15",
+ "requests": [
+  "futures daily SCZL.INE"
+ ],
+ "limits": [
+  "缺 5 日",
+  "已到期合约查不到，未找到布伦特"
+ ],
+ "history": [],
+ "raw": [
+  {
+   "path": "raw/SCZL.INE.json",
+   "sha256": "7577277e0189ac1eef1540ca5bf37e1087f1554e9287e9d65c69d553c21defa6",
+   "bytes": 544815
+  }
+ ],
+ "outputs": [
+  {
+   "path": "run.py",
+   "sha256": "3449c162afb5b8c6ba9e9ab6b1456d14ce49f2857e2c518e1856bd2df7e8fccc",
+   "bytes": 535
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "run_id": "20261224-choice-2",
+ "experiment": "cross/2026-12-24-crude-proxy",
+ "data_source": "choice",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-24 Asia/Shanghai，行情统计截至 2026-12-15",
+ "requests": [
+  "c.csd 逐合约 CLOSE,CLEAR,VOLUME,HQOI，每合约约 14 个月"
+ ],
+ "limits": [
+  "布伦特 2016-03 至 2018-04 交割的合约代码无效，2018-05 至 2019-08 交割的无数据",
+  "布伦特 2021 年 2–3 月、9 月等有缺日"
+ ],
+ "history": [],
+ "raw": [
+  {
+   "path": "raw/brent.json",
+   "sha256": "e071481547277ec4f64266a365f4b5a5589b588515727c8f07136a974998bb11",
+   "bytes": 956962
+  },
+  {
+   "path": "raw/sc.json",
+   "sha256": "dfb1a8bfc394627c6fe85d7c63cd59dd1ee0e9f11d82a557b7a3c41d3ecdb869",
+   "bytes": 886077
+  }
+ ],
+ "outputs": [
+  {
+   "path": "run.py",
+   "sha256": "d2d6650a147ef5a8a96a7220c73de921a918e9671b2403fe0b54211a2f96b3ff",
+   "bytes": 2274
+  }
+ ]
+}

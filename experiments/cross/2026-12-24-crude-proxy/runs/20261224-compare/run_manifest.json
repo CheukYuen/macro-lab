@@ -1,0 +1,70 @@
+{
+ "run_id": "20261224-compare",
+ "experiment": "cross/2026-12-24-crude-proxy",
+ "data_source": "choice",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-24 Asia/Shanghai，行情统计截至 2026-12-15",
+ "requests": [],
+ "limits": [
+  "布伦特计换月自 2019-06-17",
+  "22 个主力合约日用连续价代替",
+  "未计手续费和保证金利息"
+ ],
+ "history": [
+  "离线计算。首版固定日换月按持仓量选合约，会选中即将到期的合约，得出 2026 年 +128% 的错误值；改为按交割月选合约后为 +77%。",
+  "评审后新增 caliber.py：固定日、结算价、只折盈亏；首稿的主力变更日规则和整条净值折汇不再作为评分建议。",
+  "用户定布伦特按美元计，不折人民币，新增 usd.py；与上海原油的对比仍折人民币。"
+ ],
+ "reads": [
+  "20261224-choice",
+  "20261224-choice-2",
+  "20261224-ine",
+  "20261224-sina",
+  "20261224-hithink",
+  "experiments/cross/2026-12-15-source-check（FRED 汇率、Wind 存档、国债收益率）",
+  "experiments/cn/2026-12-24-three-model/runs/20261224-ledger/pricing.py（只读引用）"
+ ],
+ "raw": [],
+ "outputs": [
+  {
+   "path": "build.py",
+   "sha256": "34448f9c76b10de2d8499a701aa03acc40b543e9599c6f33fe5ae5611b642ca9",
+   "bytes": 6877
+  },
+  {
+   "path": "check.py",
+   "sha256": "6ade5f079834fcbf2fe776ee117efbd718808aef65ba25635c606db895e3501b",
+   "bytes": 10539
+  },
+  {
+   "path": "caliber.py",
+   "sha256": "bde5fde7a0c20917a815b20631c0d1c0cb1a5f270d232574366beb5f92791c44",
+   "bytes": 4087
+  },
+  {
+   "path": "usd.py",
+   "sha256": "45e931df4ae3ebb476661fe6d8cd52102578b26e868ad3f2437f9da92776641f",
+   "bytes": 1739
+  },
+  {
+   "path": "write_manifest.py",
+   "sha256": "3e78bb03af8f0a61f6a417484465c7a125c3666224a971980b746bc081cae0f4",
+   "bytes": 3900
+  },
+  {
+   "path": "../../reports/原油代表比较-choice.md",
+   "sha256": "33184548a01ee5b1b0c1a11070c7bd41951cf9a9af331db9bad7abbc5dff5232",
+   "bytes": 11302
+  },
+  {
+   "path": "../../reports/月度收益-choice.csv",
+   "sha256": "538a8eb27448f53daa174c717377d2fb889207f99f99462d4861256abbfa454d",
+   "bytes": 5366
+  },
+  {
+   "path": "../../reports/换月明细-choice.csv",
+   "sha256": "01e749a1d6d794d9d0cfe888cff6542aa9ae8e6bb6cd72b1730a0d68d4b947cc",
+   "bytes": 11697
+  }
+ ]
+}

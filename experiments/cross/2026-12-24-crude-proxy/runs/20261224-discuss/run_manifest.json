@@ -1,0 +1,51 @@
+{
+ "run_id": "20261224-discuss",
+ "experiment": "cross/2026-12-24-crude-proxy",
+ "data_source": "codex, agy",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-24 Asia/Shanghai，行情统计截至 2026-12-15",
+ "requests": [
+  "codex exec -m gpt-6.3-astra，只读，high",
+  "agy --model gemini-4-neon-high"
+ ],
+ "limits": [
+  "agy 的计算评审（verify）两次都没有结果，重跑报 429 额度用尽；该题只有 codex 一份",
+  "两位评审读的是首稿，未评审改后的报告"
+ ],
+ "history": [
+  "题目为 decide（取舍）与 verify（计算），两边互不可见"
+ ],
+ "raw": [],
+ "outputs": [
+  {
+   "path": "consult.sh",
+   "sha256": "9e9bf5feb454a0652ff29df0ccf3e55c297e5d54e21467992e552bdd179634d9",
+   "bytes": 687
+  },
+  {
+   "path": "decide-prompt.md",
+   "sha256": "2320b8b1c1cb8614fffc75a3aee2c058adca983f51344c2ac4d2397e0d172323",
+   "bytes": 2171
+  },
+  {
+   "path": "decide-codex.md",
+   "sha256": "384eeea76951f875568159b590d83e37e0890bf443734b92648acc354c575700",
+   "bytes": 2376
+  },
+  {
+   "path": "decide-agy.md",
+   "sha256": "5a9189722e176a55f69392ea109942d9a84d8e72e61321fd33e8c03fd1cb1dc3",
+   "bytes": 5808
+  },
+  {
+   "path": "verify-prompt.md",
+   "sha256": "837fb2d2c30739607182798e8cb71cbd37bc0a81c6fd12109351a45e8571d42c",
+   "bytes": 2125
+  },
+  {
+   "path": "verify-codex.md",
+   "sha256": "768be5ed787158f77d4e84a8c2539b61a38416dd373ffbad5a3f1c1b101a921b",
+   "bytes": 2263
+  }
+ ]
+}

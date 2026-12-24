@@ -1,0 +1,34 @@
+{
+ "run_id": "20261224-choice",
+ "experiment": "cross/2026-12-24-crude-proxy",
+ "data_source": "choice",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-24 Asia/Shanghai，行情统计截至 2026-12-15",
+ "requests": [
+  "c.edb EMM01588169 2016–2026 分年，失败改分季",
+  "c.secucode 9 个名称",
+  "c.csd 12 个候选代码，成功者取 2016-01-01 至 2026-12-15"
+ ],
+ "limits": [
+  "EMM01588169 在 2024 年以前仍报 10000013",
+  "B00Y.ICE 的主力字段 2019-06-17 起才有，此后 24 日为空",
+  "代码不在 docs/data-ids，由名称查询和试取得到，待用户确认后登记"
+ ],
+ "history": [
+  "有效代码 B00Y.ICE、SCM.INE、SC2701.INE，其余候选报 10003008"
+ ],
+ "raw": [
+  {
+   "path": "raw/choice.json",
+   "sha256": "ab001efe6c9a6e1f2f1312a17af4c32f1eda2aa6a81e3c55f85742864e80f5fa",
+   "bytes": 1092579
+  }
+ ],
+ "outputs": [
+  {
+   "path": "run.py",
+   "sha256": "c1748f51b9baca0e41d9314b4c714d1663538a7cd41413cb4e4e4da37b977ecc",
+   "bytes": 3132
+  }
+ ]
+}

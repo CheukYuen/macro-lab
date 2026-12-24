@@ -1,0 +1,22 @@
+{
+ "run_id": "20261224-wind",
+ "experiment": "cross/2026-12-24-crude-proxy",
+ "data_source": "wind",
+ "status": "BLOCKED",
+ "information_cutoff": "2026-12-24 Asia/Shanghai，行情统计截至 2026-12-15",
+ "requests": [
+  "economic_data.search_economic_indicator 三次"
+ ],
+ "limits": [
+  "账户积分不足，未取得数据"
+ ],
+ "history": [],
+ "raw": [
+  {
+   "path": "raw/attempt.json",
+   "sha256": "8800f7c2b8e5ce183bde433f6a3ac4953fab28c2c6430a089a21d9b572e30de6",
+   "bytes": 339
+  }
+ ],
+ "outputs": []
+}

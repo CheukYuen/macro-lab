@@ -1,0 +1,1 @@
+{"tool": "economic_data.search_economic_indicator", "questions": ["布伦特原油期货收盘价", "ICE布油期货结算价 连续", "上海原油期货主力合约收盘价"], "result": "三次均为 backend_error：账户积分余额不足，无法完成当前操作", "note": "人工转录的错误摘要，不是原始响应文件"}
