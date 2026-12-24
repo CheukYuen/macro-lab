@@ -1,0 +1,104 @@
+{
+ "run_id": "20261224-discuss",
+ "data_source": "codex-agy",
+ "status": "DONE",
+ "requests": [
+  "codex exec -m gpt-6.3-astra（max）、agy --model gemini-4-neon-xhigh，每题各一次"
+ ],
+ "limits": [
+  "两方意见是参考，取舍见总报告"
+ ],
+ "history": [
+  "题目：任务 1、3、4、6、7 与 8"
+ ],
+ "experiment": "cn/2026-12-24-three-model",
+ "information_cutoff": "2026-12-16 Asia/Shanghai",
+ "raw": [],
+ "outputs": [
+  {
+   "path": "consult.sh",
+   "sha256": "0db3a777e6d5f3470325242033ef05330546dace5e2b3be995716e782aa758b4",
+   "bytes": 646
+  },
+  {
+   "path": "preface.md",
+   "sha256": "637a3602896c64fbf6bf720536d5797b58147381f9309303008f0571a81734f3",
+   "bytes": 1264
+  },
+  {
+   "path": "task1-agy.md",
+   "sha256": "c2bd56b6b3e7de786f4bef98ee223a62ba33e2bfa4361237e9a1839841d9085f",
+   "bytes": 4218
+  },
+  {
+   "path": "task1-codex.md",
+   "sha256": "f1ec4865b33fb534359515b22db98aa79fbf3c2b36612f82f1656595af3f5280",
+   "bytes": 2044
+  },
+  {
+   "path": "task1-prompt.md",
+   "sha256": "e369f6db612ff45b78dfe3c83ac5e8a8a5084bdc7692d7b9dc381244e96660d2",
+   "bytes": 3699
+  },
+  {
+   "path": "task3-agy.md",
+   "sha256": "640d7361d8ab5419dc961a53fbe2ba48f07b71a2bcbda68c70368ff5f56bf2b4",
+   "bytes": 4872
+  },
+  {
+   "path": "task3-codex.md",
+   "sha256": "3f8b3afe099b8edb0d044eefd8b57f9e8fc78fb54a95f0cfbd8bcc795c50c454",
+   "bytes": 1998
+  },
+  {
+   "path": "task3-prompt.md",
+   "sha256": "62df62e71231254cc44b7a7e4b3829afa29272308f4cb687096ee256aadcef98",
+   "bytes": 2131
+  },
+  {
+   "path": "task4-agy.md",
+   "sha256": "7eec3fe3bbc638120c32d2202cb7f0de0af27edeaf4ac5a138a2a435ea8b2cb6",
+   "bytes": 6032
+  },
+  {
+   "path": "task4-codex.md",
+   "sha256": "d9a0b582418505a05664f2442cc0e3e027f0fc14ac76f1ab4823ae7dd2b04e7d",
+   "bytes": 2858
+  },
+  {
+   "path": "task4-prompt.md",
+   "sha256": "91b18040b38262fb15f45f3ae553723020c36dd01f728ab19cf726b86a274de2",
+   "bytes": 3399
+  },
+  {
+   "path": "task6-agy.md",
+   "sha256": "856e12925552531acbff3e70c4ff822c3e4b924c5ff81566f0905543d3b8ca17",
+   "bytes": 5754
+  },
+  {
+   "path": "task6-codex.md",
+   "sha256": "af3759286d7d829709c67e4b251c17bf2b852902f822d230a43e6e939bd6ab4a",
+   "bytes": 2058
+  },
+  {
+   "path": "task6-prompt.md",
+   "sha256": "3a2aaff43f81540f77b37b11c19876b164f0a119571280af137207d732a9df8b",
+   "bytes": 2509
+  },
+  {
+   "path": "task78-agy.md",
+   "sha256": "86a447aa904c166ed6a98d7090dfb03c012f83b1ada25bde964d4e88aae09fa7",
+   "bytes": 5798
+  },
+  {
+   "path": "task78-codex.md",
+   "sha256": "e5d405afaf1d2bb34974bdc4f019c9891792b6b7d2d26ecc29f83f35b33b394a",
+   "bytes": 2344
+  },
+  {
+   "path": "task78-prompt.md",
+   "sha256": "8756f6dcf2f852ce9921ea05e10e47eb5546341587b981e8b50ef5a7fd178264",
+   "bytes": 3669
+  }
+ ]
+}

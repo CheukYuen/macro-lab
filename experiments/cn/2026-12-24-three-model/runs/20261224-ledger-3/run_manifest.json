@@ -1,0 +1,73 @@
+{
+ "run_id": "20261224-ledger-3",
+ "experiment": "cn/2026-12-24-three-model",
+ "data_source": "ledger",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-16 Asia/Shanghai",
+ "requests": [],
+ "history": [
+  "离线计算，无网络调用。"
+ ],
+ "limits": [
+  "存档快照，未还原首发值",
+  "财政收支只到 2026-10",
+  "多数月度序列只有 23 个月，不算分位",
+  "二手房网签 2026-07 前无月度值"
+ ],
+ "inputs": {
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/catalog.csv": "ce8cc58631de8256c62f635e28f66a73f759298c2dc747c769558465368d224b",
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/series/01_growth_labor.csv": "09829cbbf939cfebcec091878d79d9d271ffe0861073ec19b135a72bc937c16a",
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/series/02_prices_pmi.csv": "d806c9e235d83d48e9f76d9111eac0c70b82178de0bf3d310a5cabfa5d830688",
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/series/03_investment_property.csv": "9fe6bc31887e301d3f7479329d51b5ffb47085a1ffe54b5830f9131784174e02",
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/series/04_fiscal_govbond.csv": "4d150f050e098424bcbe280eb40174022624ba2ec9edf0edc4cfb3c390c54731",
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/series/05_money_credit.csv": "d51885eba5870b6a54a2ecb5491023694b3c5ae312f7f8445832924e873802e5",
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/series/06_policy_liquidity.csv": "7debb62a321dd8a851572869cd7e2f23d6deafe0d212c57f82d328648b874339",
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/series/07_bonds_spreads.csv": "172de6244662b02a5d028d3d8f7ad98522e0cd62aa9897f705bcead7c39ac80d",
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/series/08_equities_valuation.csv": "b7d1d98ce9c774199735cfc548121a07992cdf4e9392047b06e4fcb64d3d60be",
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/series/09_fx_overseas.csv": "bef33ff3243223b30282f1a7564c48f04b6bb0128293c70908748d004dd0e706",
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/series/10_commodities_gold.csv": "928e8bb6b1f641ef30d90bf21534bbfc1a4122af00b54363e709d1e292e32483",
+  "experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/series/11_housing_70cities_panel.csv": "01dc6e7feef9850fa4e0207f131c45a249048abf5340a9ce9a56af89b1b35ebc",
+  "experiments/cross/2026-12-15-source-check/reports/补充-gap2.商品量价.csv": "28817998023973e6f40f1c961bebf3a6b1bcf8eee7c52500fe4d4aaea96994f3",
+  "experiments/cross/2026-12-15-source-check/reports/补充-gap2.出口指数.csv": "c6db509a9441a61f2847797c4afc8440c82e0e8f17db487807a032bab10f4832",
+  "experiments/cross/2026-12-15-source-check/reports/补充-gap2.二手房网签.csv": "b0d1bb7ed05407e2fbde71552c0120b8caa02f78060c8132d751b8923b549d90",
+  "experiments/cn/2026-12-24-three-model/runs/20261224-ledger-3/raw/发布稿摘录.csv": "817f2d99c8ca1217611817990f436dcaf18d570a868ac7ae3050be82df379f48",
+  "experiments/cn/2026-12-24-three-model/runs/20261224-ledger-3/raw/统计局-20261127-工业利润.txt": "c861baf5ea20d3531faf2284f94bad325fab900b28dd3b1d10d5595ce7d9674c",
+  "experiments/cn/2026-12-24-three-model/runs/20261224-ledger-3/raw/统计局-20261215-国民经济.txt": "6663df81bd51dd07b91e8db37a7665e5d4b1cca19e56c03505e287dd9a39ecef",
+  "experiments/cn/2026-12-24-three-model/runs/20261224-ledger-3/raw/统计局-20261215-房地产.txt": "2d91dc282a6e9bca2f806593f6096a2b82648b908c6249834f617cae154d7380",
+  "experiments/cn/2026-12-24-three-model/runs/20261224-ledger-3/build.py": "460d75d309b38abb1d3c9c9e53180c01f88c1e60aea5eeed53c0a8e8a31cdd20"
+ },
+ "raw": [
+  {
+   "path": "raw/发布稿摘录.csv",
+   "sha256": "817f2d99c8ca1217611817990f436dcaf18d570a868ac7ae3050be82df379f48",
+   "bytes": 3289
+  },
+  {
+   "path": "raw/统计局-20261127-工业利润.txt",
+   "sha256": "c861baf5ea20d3531faf2284f94bad325fab900b28dd3b1d10d5595ce7d9674c",
+   "bytes": 11388
+  },
+  {
+   "path": "raw/统计局-20261215-国民经济.txt",
+   "sha256": "6663df81bd51dd07b91e8db37a7665e5d4b1cca19e56c03505e287dd9a39ecef",
+   "bytes": 36599
+  },
+  {
+   "path": "raw/统计局-20261215-房地产.txt",
+   "sha256": "2d91dc282a6e9bca2f806593f6096a2b82648b908c6249834f617cae154d7380",
+   "bytes": 19198
+  }
+ ],
+ "outputs": [
+  {
+   "path": "../../reports/宏观面板-台账.md",
+   "sha256": "cb1c5a0e8fe0eeafc19ef32288fd1124a9d75d370f7fe2c4621c42ff5cf31ca2",
+   "bytes": 22463
+  },
+  {
+   "path": "../../reports/宏观面板-台账.csv",
+   "sha256": "93a9857dfda55f8038c82874643b9f4ab5e4f59605d57f60c7769eab03a20d45",
+   "bytes": 131022
+  }
+ ]
+}

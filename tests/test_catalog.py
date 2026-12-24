@@ -18,9 +18,9 @@ class CatalogTest(unittest.TestCase):
         cls.main = [r for r in cls.rows if r["来源排序"] == "1"]
 
     def test_snapshot(self):
-        self.assertEqual(len(self.main), 225)
+        self.assertEqual(len(self.main), 239)
         self.assertEqual(Counter(r["Wind依赖"] for r in self.main),
-                         {"无Wind": 183, "另有Wind": 4, "仅Wind": 35, "部分日期仅Wind": 3})
+                         {"无Wind": 188, "另有Wind": 4, "仅Wind": 44, "部分日期仅Wind": 3})
         self.assertEqual({r["指标"]: int(r["Wind独有期数"]) for r in self.main
                           if r["Wind依赖"] == "部分日期仅Wind"},
                          {"沪铜主连收盘": 1, "7天逆回购固定利率": 663, "布伦特原油连续期货收盘": 2})
@@ -57,7 +57,7 @@ class CatalogTest(unittest.TestCase):
             self.assertNotIn(row["单位"], ("", "未标", "原值"))
             values[row["指标"], row["来源"], row["频率"]] = (
                 float(row["样例值"]), row["单位"], row["样例城市"])
-        self.assertEqual(len(values), 256)
+        self.assertEqual(len(values), 270)
         self.assertEqual(values["实际GDP同比", "统计局", "季"], (4.5, "%", ""))
         self.assertEqual(values["70城二手住宅价格环比", "统计局", "月"], (-0.4, "%", "北京"))
         self.assertEqual(values["沪金主连收盘", "新浪期货", "日"], (798.66, "元/克", ""))
@@ -76,6 +76,13 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(sample("全国新建商品住宅累计成交均价"), ("2026-11", 10116.64, "元/平方米"))
         self.assertEqual(sample("70城二手住宅价格同比中位数"), ("2026-11", -4.1, "%"))
         self.assertEqual(sample("70城二手住宅价格环比中位数"), ("2026-11", -0.3, "%"))
+
+    def test_gap2_merged(self):
+        found = {r["指标"]: (r["起始"], r["截止"], float(r["样例值"]), r["来源"]) for r in self.main}
+        self.assertEqual(found["中证红利全收益收盘"], ("2015-12-16", "2026-12-15", 12249.83, "中证"))
+        self.assertEqual(found["科创50全收益收盘"], ("2019-12-31", "2026-12-15", 1388.74, "中证"))
+        self.assertEqual(found["全国二手房网签面积累计"], ("2024-12", "2026-11", 74689, "统计局"))
+        self.assertEqual(found["自动数据处理设备及其零部件进口金额"][3], "海关总署")
 
     def test_choice_daily_replaces_october(self):
         codes = {"000001.SH", "399006.SZ", "HSI.HI", "SPX.GI", "USDCNH.FX", "USDX.FX"}
@@ -101,7 +108,7 @@ class CatalogTest(unittest.TestCase):
             paths = [(self.reports / f).resolve() for f in item["证据路径"]]
             item["证据路径"] = " | ".join(str(p.relative_to(REPO)) for p in paths)
             self.assertEqual(item, row)
-        run = self.root / "runs/20261223-choice"
+        run = self.root / "runs/20261224-catalog"
         meta = json.loads((run / "run_manifest.json").read_text(encoding="utf8"))
         for output in meta["outputs"]:
             digest = hashlib.sha256((run / output["path"]).read_bytes()).hexdigest()

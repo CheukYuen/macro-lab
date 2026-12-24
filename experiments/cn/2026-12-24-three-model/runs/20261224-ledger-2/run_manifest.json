@@ -1,0 +1,46 @@
+{
+ "run_id": "20261224-ledger-2",
+ "experiment": "cn/2026-12-24-three-model",
+ "data_source": "ledger",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-16 Asia/Shanghai",
+ "requests": [],
+ "history": [
+  "离线计算，无网络调用。",
+  "首版经 codex、agy 评审后改版：删 1 年列、最长样本、现货油、12 月补表和十项相对收益，增两段对照、日度回撤和下跌月表现。"
+ ],
+ "limits": [
+  "布伦特期货仅自 2024 年",
+  "债券收益为曲线估算，AAA 未计骑乘、违约和变现损失",
+  "恒生为价格指数，自 2021 年起",
+  "期货为未复权连续价格",
+  "折人民币用纽约午间汇率"
+ ],
+ "inputs": {
+  "experiments/cn/2026-12-24-three-model/runs/20261224-ledger/pricing.py": "4b7f2c18e0d9bc8e73412891f56a993e59d77d4a3465e6bc9cd0137aa0d34f79",
+  "experiments/cn/2026-12-24-three-model/runs/20261224-ledger-2/build.py": "52c1c7ff188ff66077140aec968431f154432ce42c511cb26732c1806225f525",
+  "experiments/cross/2026-12-15-source-check/reports/数据台账.csv": "e37c89ef983bdf594c534b62fe04dba8ae0279d20a8cbfecf983808d6e33f87f",
+  "experiments/cross/2026-12-15-source-check/reports/补充-choice.EDB.csv": "a08c2c8a4ab2538fd467f63f2e78359d6be9d1fdfa5e8bfca577177adbddd74b",
+  "experiments/cross/2026-12-15-source-check/reports/补充-choice.行情.csv": "e23db0ad33cd6a295034bbe653f944f408e6c63bb2b0f7039d0114a9d6c30e1c",
+  "experiments/cross/2026-12-15-source-check/reports/补充-gap2.全收益.csv": "a7035e44022c545d616b41609ab9d4290969a709acfccd477c6baae7d515fa96",
+  "experiments/cross/2026-12-15-source-check/reports/补充-hithink.行情.csv": "a957720a5a73912baa0a9e2fd74a49c15e22e3c80deaabfc7b33012d793c91dc",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.FRED.csv": "c9d0098360aede7fb6f06014f160a503d7611c7c52b7a93e4d34a9d7bc7d5b13",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv": "dbaadfdaff1283cfcf60fc11edf2e310f99a52d4211e052a6636da6ed8a8d891",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.中债.csv": "5afa602dd9de5718f1fb989c23cde406b3ec9e4a875543562b925cb17dff6879",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.中证.csv": "037d6a158f7e5caac05bf7407efcbaed3be20bdc6314cd52e80bf8042b5c0359",
+  "experiments/cross/2026-12-15-source-check/reports/追补-gap.黄金主连.csv": "8da7afda52339e6f2f2c42d1befd26b4010a9b2946272165fb5f18359b0b3512"
+ },
+ "raw": [],
+ "outputs": [
+  {
+   "path": "../../reports/长期风险收益表-台账.md",
+   "sha256": "f57dadc324f7fe567c549ef3acf234834daba98b943e71ccb6ab48bfffec0606",
+   "bytes": 5828
+  },
+  {
+   "path": "../../reports/长期风险收益表-台账.csv",
+   "sha256": "bd0ff9d9befec7739684456cb3beae922b81234156c26648f6553c56502b451e",
+   "bytes": 15713
+  }
+ ]
+}

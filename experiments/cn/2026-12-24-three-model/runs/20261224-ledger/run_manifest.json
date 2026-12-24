@@ -1,0 +1,52 @@
+{
+ "run_id": "20261224-ledger",
+ "experiment": "cn/2026-12-24-three-model",
+ "data_source": "ledger",
+ "status": "DONE_WITH_LIMITS",
+ "information_cutoff": "2026-12-16 Asia/Shanghai",
+ "requests": [],
+ "history": [
+  "离线计算，无网络调用。"
+ ],
+ "limits": [
+  "恒生无估值、股息率、全收益和港元汇率",
+  "中证红利、科创50估值算法未核对",
+  "债券收益为曲线估算",
+  "期货为未复权连续价格",
+  "股票估值样本自 2021 年起"
+ ],
+ "inputs": {
+  "experiments/cn/2026-12-24-three-model/runs/20261224-ledger/build.py": "8010e7dd4f3ba14d7b577aab0d896b33800a96e1d56a3776347087af5f2f4169",
+  "experiments/cn/2026-12-24-three-model/runs/20261224-ledger/pricing.py": "4b7f2c18e0d9bc8e73412891f56a993e59d77d4a3465e6bc9cd0137aa0d34f79",
+  "experiments/cross/2026-12-15-source-check/reports/数据台账.csv": "e37c89ef983bdf594c534b62fe04dba8ae0279d20a8cbfecf983808d6e33f87f",
+  "experiments/cross/2026-12-15-source-check/reports/补充-choice.EDB.csv": "a08c2c8a4ab2538fd467f63f2e78359d6be9d1fdfa5e8bfca577177adbddd74b",
+  "experiments/cross/2026-12-15-source-check/reports/补充-choice.行情.csv": "e23db0ad33cd6a295034bbe653f944f408e6c63bb2b0f7039d0114a9d6c30e1c",
+  "experiments/cross/2026-12-15-source-check/reports/补充-gap2.全收益.csv": "a7035e44022c545d616b41609ab9d4290969a709acfccd477c6baae7d515fa96",
+  "experiments/cross/2026-12-15-source-check/reports/补充-hithink.行情.csv": "a957720a5a73912baa0a9e2fd74a49c15e22e3c80deaabfc7b33012d793c91dc",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.FRED.csv": "c9d0098360aede7fb6f06014f160a503d7611c7c52b7a93e4d34a9d7bc7d5b13",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.Wind.csv": "dbaadfdaff1283cfcf60fc11edf2e310f99a52d4211e052a6636da6ed8a8d891",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.中债.csv": "5afa602dd9de5718f1fb989c23cde406b3ec9e4a875543562b925cb17dff6879",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.中证.csv": "037d6a158f7e5caac05bf7407efcbaed3be20bdc6314cd52e80bf8042b5c0359",
+  "experiments/cross/2026-12-15-source-check/reports/补充-market.估值.csv": "b5186552430a2219ef4cbd60c50d6920174730782cc130e2f572867883c2e8d2",
+  "experiments/cross/2026-12-15-source-check/reports/追补-gap.指数.csv": "1016fbc6415eac2fdc25e955c01b8ba04940be1e47b39ab5d4416a746b229e33",
+  "experiments/cross/2026-12-15-source-check/reports/追补-gap.黄金主连.csv": "8da7afda52339e6f2f2c42d1befd26b4010a9b2946272165fb5f18359b0b3512"
+ },
+ "raw": [],
+ "outputs": [
+  {
+   "path": "../../reports/资产定价表-台账.md",
+   "sha256": "d64f744c4ade1b6cf509102cd7d96e0ba60538779a67bb67958a77929ad08e63",
+   "bytes": 8589
+  },
+  {
+   "path": "../../reports/资产定价表-台账.csv",
+   "sha256": "d55023487fcf1ced0bbf86c01341ec770049e5056079f5ca472f66c839009a32",
+   "bytes": 16309
+  },
+  {
+   "path": "../../reports/评分界线-台账.csv",
+   "sha256": "efb26de4f6c93f76ab7da45c456447c6bac785a6fd7d8cc4b365dc727caaf9dc",
+   "bytes": 640
+  }
+ ]
+}

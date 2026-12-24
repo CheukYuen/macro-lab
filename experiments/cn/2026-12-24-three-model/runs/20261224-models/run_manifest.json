@@ -1,0 +1,40 @@
+{
+ "run_id": "20261224-models",
+ "data_source": "ledger+web",
+ "status": "DONE_WITH_LIMITS",
+ "requests": [
+  "三家命令行各一次，命令见 ../20261224-prompt/run.sh"
+ ],
+ "limits": [
+  "各跑一次，不能区分模型水平与运气",
+  "思考档位名称不同，不能证明等量",
+  "仓库全开放，旧材料可读，读了什么有日志",
+  "联网搜索摘要混有截止日后的网页",
+  "核数的 Gemini 一方两次（18:19、20:36）都因每周额度用尽中断，2026-12-29 12:28 恢复"
+ ],
+ "history": [
+  "2026-12-24 17:25 同时开跑，均正常退出",
+  "两方核数后只改有原始来源证明的硬伤，原稿保留",
+  "评判前勿看/ 含对应关系、原稿、日志、核数与修改对照"
+ ],
+ "experiment": "cn/2026-12-24-three-model",
+ "information_cutoff": "2026-12-16 Asia/Shanghai",
+ "raw": [],
+ "outputs": [
+  {
+   "path": "../../reports/中国宏观分析-202612-甲-台账.md",
+   "sha256": "8da0389d0a3b0a7d8deb2489fcd4b308d8cf728bfdb51880ae154efbb912ab10",
+   "bytes": 44029
+  },
+  {
+   "path": "../../reports/中国宏观分析-202612-乙-台账.md",
+   "sha256": "e48d1d0f97fa8b8ce60a9f08edfde09f49232ae85ae9359e10bc3502e2084807",
+   "bytes": 50553
+  },
+  {
+   "path": "../../reports/中国宏观分析-202612-丙-台账.md",
+   "sha256": "212bf80e03fcb3d4f7268f5d67ba3beb09b315e31b21d05f7e48941ab28acc62",
+   "bytes": 41106
+  }
+ ]
+}

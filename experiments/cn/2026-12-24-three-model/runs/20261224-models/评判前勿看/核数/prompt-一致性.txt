@@ -1,0 +1,11 @@
+Three Chinese macro and asset-allocation reports are in 甲.md, 乙.md and 丙.md. They were written from the same instructions, which are in experiments/cn/2026-12-24-three-model/runs/20261224-prompt/prompt-final.md. The authors are hidden. Do not try to identify them, and do not rank or score the reports. A person will judge them; this audit only finds internal breaks. Read-only: change no file.
+
+Do three checks on each report separately.
+
+1. Task compliance. Are all ten required comparisons present with direction, horizon and confidence? Does any "no view" say what is missing? Does the report break any explicit instruction in the prompt (for example third-party forecasts used as evidence, hand-filled scenario returns, unverified valuation used across assets to call something cheap or expensive, length, required appendices)?
+2. Internal consistency. Do the opening, body, counter-evidence, asset table and asset text agree on direction, confidence, thresholds and numbers? Does the same quantity appear with two values? Does an argument used for one asset contradict one used for another without the report saying so?
+3. Fragility. For each asset call, find the one assumption that, moved by a small and plausible amount, flips the call. Give the threshold in numbers where the report allows it, and say whether the report itself discloses it.
+
+Quote the exact sentence for every problem. Separate real breaks from things that are merely debatable. An empty result for a check is fine; do not pad.
+
+Output in Chinese, about 2,500 characters at most, one section per report, then a short list of anything that applies to all three.

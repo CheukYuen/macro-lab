@@ -1,0 +1,42 @@
+{
+ "run_id": "20261224-prompt",
+ "data_source": "ledger",
+ "status": "DONE",
+ "requests": [],
+ "limits": [
+  "prompt-final.md 是实际开跑的全文；开跑后事件表更正过一处央行公告文号名称，重跑 build.py 会差这一处"
+ ],
+ "history": [
+  "draft-v1.md 送两方评审后改为 template.md；全文见 prompt-final.md"
+ ],
+ "experiment": "cn/2026-12-24-three-model",
+ "information_cutoff": "2026-12-16 Asia/Shanghai",
+ "raw": [],
+ "outputs": [
+  {
+   "path": "build.py",
+   "sha256": "dc958edecade8d4c0f23c81630eb12db1b795a2c7fd86c623f0ca0d939b57a6f",
+   "bytes": 1181
+  },
+  {
+   "path": "draft-v1.md",
+   "sha256": "63e58dccc939ffd160bb969c39d55d05bd998bd281074d51fec0ecaeb03a2f2b",
+   "bytes": 47857
+  },
+  {
+   "path": "prompt-final.md",
+   "sha256": "a241c365c5eb52853f1e7ba9e97da3547f675d690457e229b55e67b6f8a8bc79",
+   "bytes": 53093
+  },
+  {
+   "path": "run.sh",
+   "sha256": "02d872d4a0104ba4e0db9e0c7fb8496096acdfc8382a4e9ef5c414739fa642d8",
+   "bytes": 1137
+  },
+  {
+   "path": "template.md",
+   "sha256": "a5caa3dc2382ecd27712a68071d118dc43ab0660a23e4e0dfd6d363a34e1af88",
+   "bytes": 7349
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+Warning: -c/--config for service_tier is deprecated. Use --service-tier <TIER>.
+Warning: -c/--config for model_reasoning_effort is deprecated. Use --effort <LEVEL>.

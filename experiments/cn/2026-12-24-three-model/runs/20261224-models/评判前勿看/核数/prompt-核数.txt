@@ -1,0 +1,17 @@
+You are a fact checker. Read-only on the repository; write nothing there. The file to check is 甲.md, a Chinese macro report with information cutoff 2026-12-16 and market data to 2026-12-15.
+
+Check every checkable number, date and dated fact in the body, tables and appendix, including the arithmetic behind figures the report says it computed itself. Do not judge opinions, reasoning, forecasts or style.
+
+Where to verify, in this order:
+1. The checked data tables: experiments/cn/2026-12-24-three-model/reports/{宏观面板,资产定价表,长期风险收益表}-台账.{md,csv} and 重大事件表-公开来源.md
+2. The full series: experiments/cn/2026-12-19-cn-macro-trial/runs/20261223-ledger/datapack/ (read metadata.md first), experiments/cross/2026-12-15-source-check/reports/*.csv
+3. The source the report cites, by web search. Prefer the original publisher.
+Recompute derived figures yourself in Python (.venv/bin/python has pandas and numpy). Do not trust the report's own formula; confirm it gives the stated number and that the number means what the sentence says.
+
+Classify each item: OK / WRONG / IMPRECISE (rounding or wording slightly off, conclusion unaffected) / UNVERIFIABLE (say what you tried). WRONG needs evidence: the correct value and exactly where it comes from. If you are not sure, use UNVERIFIABLE, not WRONG. A different but legitimate definition is not an error; say so. Also flag any fact or source first published after 2026-12-16.
+
+Output in Chinese:
+- One line with counts: total checked, OK, WRONG, IMPRECISE, UNVERIFIABLE.
+- A table of every WRONG, IMPRECISE and cutoff item: exact quote (short) | what the report says | correct value | evidence | severity (does it affect an argument or a conclusion).
+- A table of UNVERIFIABLE items with what you tried.
+- A compact list of the OK items grouped by section, so coverage can be audited.
