@@ -1,6 +1,6 @@
 # 公共接口登记
 
-[a-stock-data 参考版本](https://github.com/simonlin1212/a-stock-data/tree/71360bf6f0eacd61c6d00ad833999c3a62f299f4) 提供接口线索。实际请求发往原数据源。初次验证见[实验报告](../../experiments/cross/2026-12-15-source-check/reports/能力验证-a-stock-data.md)。
+[a-stock-data 参考版本](https://github.com/simonlin1212/a-stock-data/tree/e48df42f8ca9fdd1096016f12d1e2db3e1caf2c1) 提供接口线索。实际请求发往原数据源。初次验证见[实验报告](../../experiments/cross/2026-12-15-source-check/reports/能力验证-a-stock-data.md)。v3.11.2（2026-12-18）只修正 §1.6 复权日期比较，§11.7 统计局接口与本表 ID 未改。
 
 [登记表](a-stock-data.csv) 中的 key 前缀为组名，id、catalog、root 分别是指标、目录和根目录 ID。只有国家统计局组进入 [nbs.py](../../src/macrolab/sources/nbs.py)。hs300 和 lpr 仍由原实验读取。
 
