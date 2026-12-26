@@ -62,3 +62,11 @@ uv run --no-project --python "$HOME/.local/share/hithink-financial-api/.venv/bin
 ```
 
 以上安装仅限本机用户。其他机器需按[官方说明](https://github.com/Hithink-Tech-Org/Financial-API)安装并授权，确保 Python 能导入 `python/toolkit/fuyao/scripts/` 下的 `fuyao_client`。
+
+## 外部视频提取（YouTube / B站）
+
+- **YouTube 视频（优先直读，不下载原片）**：
+  - 使用项目 `.env` 中的 `GEMINI_API_KEY`（不要输出密钥），调用 Gemini API（如 `gemini-3-flash-preview` / `gemini-3.5-flash-lite`），在 `file_data.file_uri` 中直接传入 YouTube URL 分段直读语音与画面（长视频建议按 15–20 分钟分段并保留 30 秒重叠，避免漏段）。
+  - 若含 PPT 或图表，用 `uvx yt-dlp` 获取高清流地址并配合 `ffmpeg` 仅抽取关键帧（不下载、不入库完整视频），经视觉逐张核对数值与日期后压缩为 JPEG 存入 `frames/`。
+- **B 站等其他平台**：Gemini API 不支持直接传 B 站 URL，且未登录态通常无法拉取 AI 软字幕。无 PPT/图表时，用 `uvx yt-dlp --playlist-items 1 -f "bestaudio[ext=m4a]/bestaudio"` 仅拉取纯音频到临时目录（不入库），经 **Gemini File API** 上传并分段解析，完成后删除远端临时文件。
+- **核对与归档**：对关键数字、人名、节点做一轮交叉核听或原帧核对；归档至 `docs/imports/<平台>-<主讲人>-<YYYYMMDD>/`（含总结文档、`IMPORT.md` 及可选 `frames/`），并在 `docs/imports/README.md` 登记。未经本项目数据回测的预测、因果判断与阈值一律标为**待验证假设**。范例见 `docs/imports/youtube-jinweiping-20261214/` 与 `docs/imports/bilibili-xingziqiang-20261221/`。
